@@ -28,6 +28,8 @@ DAZN_REGION_LINKS = {
 
 # Official fixture confirmation takes precedence over a conflicting listing time.
 VERIFIED_KICKOFFS = {
+    'https://fussballgucken.info/match/196210/frauen-regionalliga-west/borussia-dortmund-frauen-bayer-leverkusen-frauen-u23': (
+        '2026-12-06', '12:30', 'https://www.bvb.de/de/de/aktuelles/news/news.html/Alle-BVB-Uebertragungen-auf-einen-Blick.html'),
     'https://fussballgucken.info/match/193673/premier-league-england/fc-chelsea-fc-liverpool': (
         '2026-12-05', '13:30', 'https://www.chelseafc.com/en/news/article/four-chelsea-december-fixtures-moved-for-tv?ssoc=1'),
     'https://fussballgucken.info/match/193678/premier-league-england/nottingham-forest-brighton-and-hove-albion': (
@@ -1085,6 +1087,33 @@ VERIFIED_ADDITIONAL_FIXTURES += [
          sources=WOMENS_PLAYOFF_SOURCES, channelLinks={"FIFA+": "https://www.dazn.com/fifaplus"})
     for date, time, home, away in WOMENS_PLAYOFF_FIXTURES
 ]
+
+
+# Official streaming portal confirms both December 6 women's fixtures.
+VERIFIED_ADDITIONAL_FIXTURES += [{'date': '2026-12-06',
+  'time': '12:00',
+  'competition': 'Frauen-Regionalliga Nordost',
+  'country': 'Deutschland',
+  'home': 'FC Hansa Rostock ♀',
+  'away': 'RB Leipzig ♀ (U23)',
+  'channels': ['Mediengruppe Mitteldeutschland'],
+  'sources': [{'url': 'https://mediathek.mediengruppe-mitteldeutschland.de/event/89626/fc-hansa-rostock-rb-leipzig',
+               'name': 'Mediengruppe Mitteldeutschland: bestätigter Livestream am 6. Dezember ab '
+                       '12 Uhr'},
+              {'url': 'https://www.fussball.de/mannschaft/rasenballsport-leipzig-2-rasenballsport-leipzig-sachsen/-/saison/2627/team-id/023KDVP5K0000000VS548984VTFV1I8K',
+               'name': 'FUSSBALL.DE: Frauen-Regionalliga, RB Leipzig II, Anstoß 12 Uhr'}],
+  'channelLinks': {'Mediengruppe Mitteldeutschland': 'https://mediathek.mediengruppe-mitteldeutschland.de/event/89626/fc-hansa-rostock-rb-leipzig'}},
+ {'date': '2026-12-06',
+  'time': '14:00',
+  'competition': 'Frauen-Regionalliga Nordost',
+  'country': 'Deutschland',
+  'home': 'SV Eintracht Leipzig-Süd ♀',
+  'away': '1. FC Magdeburg ♀',
+  'channels': ['Mediengruppe Mitteldeutschland'],
+  'sources': [{'url': 'https://mediathek.mediengruppe-mitteldeutschland.de/event/85822/sv-eintracht-leipzig-sud-1-fc-magdeburg',
+               'name': 'Mediengruppe Mitteldeutschland: bestätigter kostenpflichtiger Livestream '
+                       'am 6. Dezember ab 14 Uhr'}],
+  'channelLinks': {'Mediengruppe Mitteldeutschland': 'https://mediathek.mediengruppe-mitteldeutschland.de/event/85822/sv-eintracht-leipzig-sud-1-fc-magdeburg'}}]
 
 
 def main():
