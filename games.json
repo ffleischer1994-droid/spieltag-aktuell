@@ -1,637 +1,5 @@
 [
   {
-    "date": "2026-11-30",
-    "time": "00:15",
-    "competition": "Länderspiel (Frauen)",
-    "country": "International",
-    "home": "Argentinien ♀",
-    "away": "Deutschland ♀",
-    "channels": [
-      "ZDF",
-      "ZDF-Streaming",
-      "ZDF-Streaming (iOS)",
-      "ZDF (Joyn)",
-      "ZDF HD (Joyn)",
-      "ZDF HD (MagentaTV)",
-      "ZDF-Streaming (MagentaTV)",
-      "ZDF-Streaming (HbbTV)"
-    ],
-    "groups": [
-      "free"
-    ],
-    "sources": [
-      {
-        "url": "https://fussballgucken.info/fussball-heute?date=2026-11-30",
-        "name": "fußballgucken.info – Tagesplan 2026-11-30"
-      },
-      {
-        "url": "https://fussballgucken.info/match/198870/laenderspiel-frauen/argentinien-frauen-deutschland-frauen",
-        "name": "Übertragungsdetails"
-      },
-      {
-        "url": "https://www.dfb.de/frauen/nationalmannschaften/nationalmannschaft/spiele-und-termine",
-        "name": "DFB: bestätigter Spieltermin und ZDF-Übertragung"
-      },
-      {
-        "url": "https://www.zdf.de/video/kurzfassungen/fussball-laenderspiele-frauen-live-livestream-highlights-100/frauenfussball-test-laenderspiel-argentinien-deutschland-30-november-2026-live-100",
-        "name": "ZDF: bestätigter Livestream Argentinien–Deutschland"
-      }
-    ],
-    "verifiedAt": "2026-11-30T21:22:22.293843+00:00"
-  },
-  {
-    "date": "2026-11-30",
-    "time": "00:30",
-    "competition": "Liga Profesional (Argentinien)",
-    "country": "Argentinien",
-    "home": "Boca Juniors",
-    "away": "Gimnasia La Plata",
-    "channels": [
-      "Sportdigital Fussball",
-      "Sportdigital.de (Livestream)",
-      "Sportdigital+",
-      "Sportdigital Fussball (MagentaSport)",
-      "Sportdigital Fussball (MagentaTV)",
-      "Sportdigital Fussball (via DAZN)",
-      "Sportdigital Fussball HD (Sky)"
-    ],
-    "groups": [
-      "other",
-      "dazn",
-      "sky"
-    ],
-    "sources": [
-      {
-        "url": "https://fussballgucken.info/fussball-heute?date=2026-11-30",
-        "name": "fußballgucken.info – Tagesplan 2026-11-30"
-      },
-      {
-        "url": "https://fussballgucken.info/match/199757/liga-profesional-argentinien/boca-juniors-gimnasia-la-plata",
-        "name": "Übertragungsdetails"
-      },
-      {
-        "url": "https://start.sportdigital.de/mediathek/37034/Boca%2BJuniors%2B-%2BGimnasia%2BLa%2BPlata",
-        "name": "Sportdigital: bestätigte Liveübertragung und Anstoßzeit"
-      }
-    ],
-    "verifiedAt": "2026-11-30T21:22:22.216175+00:00",
-    "channelLinks": {
-      "Sportdigital+": "https://start.sportdigital.de/mediathek/37034/Boca%2BJuniors%2B-%2BGimnasia%2BLa%2BPlata",
-      "Sportdigital.de (Livestream)": "https://start.sportdigital.de/mediathek/37034/Boca%2BJuniors%2B-%2BGimnasia%2BLa%2BPlata"
-    }
-  },
-  {
-    "date": "2026-11-30",
-    "time": "12:00",
-    "competition": "Premjer Liha (Ukraine)",
-    "country": "Ukraine",
-    "home": "FC Kudrivka",
-    "away": "Metalist Charkiw",
-    "channels": [
-      "OneFootball"
-    ],
-    "groups": [
-      "other"
-    ],
-    "sources": [
-      {
-        "url": "https://fussballgucken.info/fussball-heute?date=2026-11-30",
-        "name": "fußballgucken.info – Tagesplan 2026-11-30"
-      },
-      {
-        "url": "https://fussballgucken.info/match/198941/premjer-liha-ukraine/fc-kudrivka-metalist-charkiw",
-        "name": "Übertragungsdetails"
-      }
-    ],
-    "verifiedAt": "2026-11-30T21:22:22.288124+00:00"
-  },
-  {
-    "date": "2026-11-30",
-    "time": "13:30",
-    "competition": "U17-WM",
-    "country": "International",
-    "home": "Italien (U17)",
-    "away": "Tadschikistan (U17)",
-    "channels": [
-      "DAZN",
-      "FIFA+"
-    ],
-    "groups": [
-      "dazn",
-      "free"
-    ],
-    "sources": [
-      {
-        "url": "https://fussballgucken.info/fussball-heute?date=2026-11-30",
-        "name": "fußballgucken.info – Tagesplan 2026-11-30"
-      },
-      {
-        "url": "https://fussballgucken.info/match/199801/u17-wm/italien-u17-tadschikistan-u17",
-        "name": "Übertragungsdetails"
-      }
-    ],
-    "verifiedAt": "2026-11-30T21:22:22.255018+00:00"
-  },
-  {
-    "date": "2026-11-30",
-    "time": "13:30",
-    "competition": "U17-WM",
-    "country": "International",
-    "home": "Kroatien (U17)",
-    "away": "Uruguay (U17)",
-    "channels": [
-      "DAZN",
-      "FIFA+"
-    ],
-    "groups": [
-      "dazn",
-      "free"
-    ],
-    "sources": [
-      {
-        "url": "https://fussballgucken.info/fussball-heute?date=2026-11-30",
-        "name": "fußballgucken.info – Tagesplan 2026-11-30"
-      },
-      {
-        "url": "https://fussballgucken.info/match/199796/u17-wm/kroatien-u17-uruguay-u17",
-        "name": "Übertragungsdetails"
-      }
-    ],
-    "verifiedAt": "2026-11-30T21:22:22.328442+00:00"
-  },
-  {
-    "date": "2026-11-30",
-    "time": "14:00",
-    "competition": "U17-WM",
-    "country": "International",
-    "home": "Brasilien (U17)",
-    "away": "Mosambik (U17)",
-    "channels": [
-      "DAZN",
-      "FIFA+"
-    ],
-    "groups": [
-      "dazn",
-      "free"
-    ],
-    "sources": [
-      {
-        "url": "https://fussballgucken.info/fussball-heute?date=2026-11-30",
-        "name": "fußballgucken.info – Tagesplan 2026-11-30"
-      },
-      {
-        "url": "https://fussballgucken.info/match/199794/u17-wm/brasilien-u17-mosambik-u17",
-        "name": "Übertragungsdetails"
-      }
-    ],
-    "verifiedAt": "2026-11-30T21:22:22.311444+00:00"
-  },
-  {
-    "date": "2026-11-30",
-    "time": "14:30",
-    "competition": "U17-WM",
-    "country": "International",
-    "home": "Belgien (U17)",
-    "away": "Saudi Arabien (U17)",
-    "channels": [
-      "DAZN",
-      "FIFA+"
-    ],
-    "groups": [
-      "dazn",
-      "free"
-    ],
-    "sources": [
-      {
-        "url": "https://fussballgucken.info/fussball-heute?date=2026-11-30",
-        "name": "fußballgucken.info – Tagesplan 2026-11-30"
-      },
-      {
-        "url": "https://fussballgucken.info/match/199795/u17-wm/belgien-u17-saudi-arabien-u17",
-        "name": "Übertragungsdetails"
-      }
-    ],
-    "verifiedAt": "2026-11-30T21:22:23.039779+00:00"
-  },
-  {
-    "date": "2026-11-30",
-    "time": "15:30",
-    "competition": "U17-WM",
-    "country": "International",
-    "home": "Irland (U17)",
-    "away": "Elfenbeinküste (U17)",
-    "channels": [
-      "DAZN",
-      "FIFA+"
-    ],
-    "groups": [
-      "dazn",
-      "free"
-    ],
-    "sources": [
-      {
-        "url": "https://fussballgucken.info/fussball-heute?date=2026-11-30",
-        "name": "fußballgucken.info – Tagesplan 2026-11-30"
-      },
-      {
-        "url": "https://fussballgucken.info/match/199803/u17-wm/irland-u17-elfenbeinkueste-u17",
-        "name": "Übertragungsdetails"
-      }
-    ],
-    "verifiedAt": "2026-11-30T21:22:23.248845+00:00"
-  },
-  {
-    "date": "2026-11-30",
-    "time": "16:00",
-    "competition": "U17-WM",
-    "country": "International",
-    "home": "Mexiko (U17)",
-    "away": "Argentinien (U17)",
-    "channels": [
-      "DAZN",
-      "FIFA+"
-    ],
-    "groups": [
-      "dazn",
-      "free"
-    ],
-    "sources": [
-      {
-        "url": "https://fussballgucken.info/fussball-heute?date=2026-11-30",
-        "name": "fußballgucken.info – Tagesplan 2026-11-30"
-      },
-      {
-        "url": "https://fussballgucken.info/match/199798/u17-wm/mexiko-u17-argentinien-u17",
-        "name": "Übertragungsdetails"
-      }
-    ],
-    "verifiedAt": "2026-11-30T21:22:23.270832+00:00"
-  },
-  {
-    "date": "2026-11-30",
-    "time": "16:30",
-    "competition": "U17-WM",
-    "country": "International",
-    "home": "Chile (U17)",
-    "away": "Marokko (U17)",
-    "channels": [
-      "DAZN",
-      "FIFA+"
-    ],
-    "groups": [
-      "dazn",
-      "free"
-    ],
-    "sources": [
-      {
-        "url": "https://fussballgucken.info/fussball-heute?date=2026-11-30",
-        "name": "fußballgucken.info – Tagesplan 2026-11-30"
-      },
-      {
-        "url": "https://fussballgucken.info/match/199799/u17-wm/chile-u17-marokko-u17",
-        "name": "Übertragungsdetails"
-      }
-    ],
-    "verifiedAt": "2026-11-30T21:22:23.199715+00:00"
-  },
-  {
-    "date": "2026-11-30",
-    "time": "16:30",
-    "competition": "U17-WM",
-    "country": "International",
-    "home": "Spanien (U17)",
-    "away": "Usbekistan (U17)",
-    "channels": [
-      "DAZN",
-      "FIFA+"
-    ],
-    "groups": [
-      "dazn",
-      "free"
-    ],
-    "sources": [
-      {
-        "url": "https://fussballgucken.info/fussball-heute?date=2026-11-30",
-        "name": "fußballgucken.info – Tagesplan 2026-11-30"
-      },
-      {
-        "url": "https://fussballgucken.info/match/199802/u17-wm/spanien-u17-usbekistan-u17",
-        "name": "Übertragungsdetails"
-      }
-    ],
-    "verifiedAt": "2026-11-30T21:22:23.115045+00:00"
-  },
-  {
-    "date": "2026-11-30",
-    "time": "17:00",
-    "competition": "Premjer Liha (Ukraine)",
-    "country": "Ukraine",
-    "home": "Schachtjor Donezk",
-    "away": "Bukowina Czernowitz",
-    "channels": [
-      "OneFootball"
-    ],
-    "groups": [
-      "other"
-    ],
-    "sources": [
-      {
-        "url": "https://fussballgucken.info/fussball-heute?date=2026-11-30",
-        "name": "fußballgucken.info – Tagesplan 2026-11-30"
-      },
-      {
-        "url": "https://fussballgucken.info/match/198944/premjer-liha-ukraine/schachtjor-donezk-bukowina-czernowitz",
-        "name": "Übertragungsdetails"
-      }
-    ],
-    "verifiedAt": "2026-11-30T21:22:23.291011+00:00"
-  },
-  {
-    "date": "2026-11-30",
-    "time": "18:15",
-    "competition": "Länderspiel (U23 Frauen)",
-    "country": "International",
-    "home": "Deutschland ♀ (U23)",
-    "away": "USA ♀ (U23)",
-    "channels": [
-      "DF1",
-      "DFB.TV",
-      "DAZN",
-      "DF1 (Livestream)",
-      "DFB (YouTube)",
-      "DFB.TV+"
-    ],
-    "groups": [
-      "other",
-      "dazn",
-      "free"
-    ],
-    "sources": [
-      {
-        "url": "https://fussballgucken.info/fussball-heute?date=2026-11-30",
-        "name": "fußballgucken.info – Tagesplan 2026-11-30"
-      },
-      {
-        "url": "https://fussballgucken.info/match/192597/laenderspiel-u23-frauen/deutschland-frauen-u23-usa-frauen-u23",
-        "name": "Übertragungsdetails"
-      },
-      {
-        "url": "https://www.dfb.de/frauen/nationalmannschaften/u-23/spiele-und-termine",
-        "name": "DFB: bestätigter Termin und Übertragung auf DF1 und DFB.TV"
-      },
-      {
-        "url": "https://de.linkedin.com/company/df1-medien-gmbh",
-        "name": "DF1: bestätigte kostenlose Liveübertragung der U23-Frauen"
-      }
-    ],
-    "verifiedAt": "2026-11-30T21:22:23.863204+00:00"
-  },
-  {
-    "date": "2026-11-30",
-    "time": "18:30",
-    "competition": "Serie A (Italien)",
-    "country": "Italien",
-    "home": "US Lecce",
-    "away": "Atalanta Bergamo",
-    "channels": [
-      "DAZN"
-    ],
-    "groups": [
-      "dazn"
-    ],
-    "sources": [
-      {
-        "url": "https://fussballgucken.info/fussball-heute?date=2026-11-30",
-        "name": "fußballgucken.info – Tagesplan 2026-11-30"
-      },
-      {
-        "url": "https://fussballgucken.info/match/198859/serie-a-italien/us-lecce-atalanta-bergamo",
-        "name": "Übertragungsdetails"
-      }
-    ],
-    "verifiedAt": "2026-11-30T21:22:23.886928+00:00"
-  },
-  {
-    "date": "2026-11-30",
-    "time": "19:00",
-    "competition": "SuperLiga (Rumänien)",
-    "country": "Rumänien",
-    "home": "CS Universitatea Craiova",
-    "away": "Dynamo Bukarest",
-    "channels": [
-      "blue Sport (CH)",
-      "Sportdigital Fussball",
-      "OneFootball",
-      "Sportdigital.de (Livestream)",
-      "Sportdigital+",
-      "Sportdigital Fussball (MagentaSport)",
-      "Sportdigital Fussball (MagentaTV)",
-      "Sportdigital Fussball (via DAZN)",
-      "Sportdigital Fussball HD (Sky)"
-    ],
-    "groups": [
-      "other",
-      "dazn",
-      "sky"
-    ],
-    "sources": [
-      {
-        "url": "https://fussballgucken.info/fussball-heute?date=2026-11-30",
-        "name": "fußballgucken.info – Tagesplan 2026-11-30"
-      },
-      {
-        "url": "https://fussballgucken.info/match/199495/superliga-rumaenien/cs-universitatea-craiova-dynamo-bukarest",
-        "name": "Übertragungsdetails"
-      }
-    ],
-    "verifiedAt": "2026-11-30T21:22:24.115053+00:00"
-  },
-  {
-    "date": "2026-11-30",
-    "time": "20:30",
-    "competition": "La Liga 2 (Spanien)",
-    "country": "Spanien",
-    "home": "Real Oviedo",
-    "away": "R.C. Celta de Vigo II",
-    "channels": [
-      "DAZN"
-    ],
-    "groups": [
-      "dazn"
-    ],
-    "sources": [
-      {
-        "url": "https://fussballgucken.info/fussball-heute?date=2026-11-30",
-        "name": "fußballgucken.info – Tagesplan 2026-11-30"
-      },
-      {
-        "url": "https://fussballgucken.info/match/199793/la-liga-2-spanien/real-oviedo-r-c-celta-de-vigo-ii",
-        "name": "Übertragungsdetails"
-      }
-    ],
-    "verifiedAt": "2026-11-30T21:22:24.086207+00:00"
-  },
-  {
-    "date": "2026-11-30",
-    "time": "20:30",
-    "competition": "Serie B (Italien)",
-    "country": "Italien",
-    "home": "US Catanzaro",
-    "away": "US Avellino 1912",
-    "channels": [
-      "OneFootball"
-    ],
-    "groups": [
-      "other"
-    ],
-    "sources": [
-      {
-        "url": "https://fussballgucken.info/fussball-heute?date=2026-11-30",
-        "name": "fußballgucken.info – Tagesplan 2026-11-30"
-      },
-      {
-        "url": "https://fussballgucken.info/match/199544/serie-b-italien/us-catanzaro-us-avellino-1912",
-        "name": "Übertragungsdetails"
-      },
-      {
-        "url": "https://promo.onefootball.com/serie-b",
-        "name": "OneFootball: bestätigte Liveübertragung aller Serie-BKT-Spiele 2026/27 in Deutschland"
-      }
-    ],
-    "verifiedAt": "2026-11-30T21:22:23.929689+00:00"
-  },
-  {
-    "date": "2026-11-30",
-    "time": "20:45",
-    "competition": "Serie C (Italien)",
-    "country": "Italien",
-    "home": "AC Reggiana 1919",
-    "away": "AS Ostia Mare",
-    "channels": [
-      "Rai Sport",
-      "Rai Sport (Livestream)"
-    ],
-    "groups": [
-      "other"
-    ],
-    "sources": [
-      {
-        "url": "https://fussballgucken.info/fussball-heute?date=2026-11-30",
-        "name": "fußballgucken.info – Tagesplan 2026-11-30"
-      },
-      {
-        "url": "https://fussballgucken.info/match/198565/serie-c-italien/ac-reggiana-1919-as-ostia-mare",
-        "name": "Übertragungsdetails"
-      }
-    ],
-    "verifiedAt": "2026-11-30T21:22:24.508898+00:00"
-  },
-  {
-    "date": "2026-11-30",
-    "time": "20:45",
-    "competition": "Serie A (Italien)",
-    "country": "Italien",
-    "home": "Cagliari Calcio",
-    "away": "AC Mailand",
-    "channels": [
-      "DAZN"
-    ],
-    "groups": [
-      "dazn"
-    ],
-    "sources": [
-      {
-        "url": "https://fussballgucken.info/fussball-heute?date=2026-11-30",
-        "name": "fußballgucken.info – Tagesplan 2026-11-30"
-      },
-      {
-        "url": "https://fussballgucken.info/match/198855/serie-a-italien/cagliari-calcio-ac-mailand",
-        "name": "Übertragungsdetails"
-      }
-    ],
-    "verifiedAt": "2026-11-30T21:22:24.103144+00:00"
-  },
-  {
-    "date": "2026-11-30",
-    "time": "21:00",
-    "competition": "La Liga (Spanien)",
-    "country": "Spanien",
-    "home": "Espanyol Barcelona",
-    "away": "FC Getafe",
-    "channels": [
-      "DAZN"
-    ],
-    "groups": [
-      "dazn"
-    ],
-    "sources": [
-      {
-        "url": "https://fussballgucken.info/fussball-heute?date=2026-11-30",
-        "name": "fußballgucken.info – Tagesplan 2026-11-30"
-      },
-      {
-        "url": "https://fussballgucken.info/match/198451/la-liga-spanien/espanyol-barcelona-fc-getafe",
-        "name": "Übertragungsdetails"
-      }
-    ],
-    "verifiedAt": "2026-11-30T21:22:24.626761+00:00"
-  },
-  {
-    "date": "2026-11-30",
-    "time": "21:15",
-    "competition": "Liga Portugal",
-    "country": "Portugal",
-    "home": "Benfica Lissabon",
-    "away": "FC Famalicao",
-    "channels": [
-      "OneFootball",
-      "Sportdigital.de (Livestream)",
-      "Sportdigital+"
-    ],
-    "groups": [
-      "other"
-    ],
-    "sources": [
-      {
-        "url": "https://fussballgucken.info/fussball-heute?date=2026-11-30",
-        "name": "fußballgucken.info – Tagesplan 2026-11-30"
-      },
-      {
-        "url": "https://fussballgucken.info/match/198763/liga-portugal/benfica-lissabon-fc-famalicao",
-        "name": "Übertragungsdetails"
-      }
-    ],
-    "verifiedAt": "2026-11-30T21:22:24.855512+00:00"
-  },
-  {
-    "date": "2026-11-30",
-    "time": "21:15",
-    "competition": "Liga Portugal",
-    "country": "Portugal",
-    "home": "Casa Pia AC",
-    "away": "Sporting Braga",
-    "channels": [
-      "blue Sport (CH)",
-      "Sportdigital Fussball 2",
-      "Sportdigital.de (Livestream)",
-      "Sportdigital+"
-    ],
-    "groups": [
-      "other"
-    ],
-    "sources": [
-      {
-        "url": "https://fussballgucken.info/fussball-heute?date=2026-11-30",
-        "name": "fußballgucken.info – Tagesplan 2026-11-30"
-      },
-      {
-        "url": "https://fussballgucken.info/match/198764/liga-portugal/casa-pia-ac-sporting-braga",
-        "name": "Übertragungsdetails"
-      }
-    ],
-    "verifiedAt": "2026-11-30T21:22:24.665365+00:00"
-  },
-  {
     "date": "2026-12-01",
     "time": "11:00",
     "competition": "AFC Champions League Elite",
@@ -660,7 +28,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:22.145621+00:00"
+    "verifiedAt": "2026-12-01T10:28:34.663749+00:00"
   },
   {
     "date": "2026-12-01",
@@ -687,7 +55,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:22.134021+00:00"
+    "verifiedAt": "2026-12-01T10:28:34.578142+00:00"
   },
   {
     "date": "2026-12-01",
@@ -714,7 +82,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:22.206091+00:00"
+    "verifiedAt": "2026-12-01T10:28:34.588640+00:00"
   },
   {
     "date": "2026-12-01",
@@ -741,7 +109,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:22.140276+00:00"
+    "verifiedAt": "2026-12-01T10:28:34.646243+00:00"
   },
   {
     "date": "2026-12-01",
@@ -768,7 +136,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:22.195449+00:00"
+    "verifiedAt": "2026-12-01T10:28:34.612036+00:00"
   },
   {
     "date": "2026-12-01",
@@ -819,7 +187,7 @@
         "name": "TV-Spielplan: FIFA-Playoffs am 5. Dezember um 17 Uhr UTC"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:23.087115+00:00",
+    "verifiedAt": "2026-12-01T10:28:35.253693+00:00",
     "channelLinks": {
       "FIFA+": "https://www.dazn.com/fifaplus"
     }
@@ -849,7 +217,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:23.317762+00:00"
+    "verifiedAt": "2026-12-01T10:28:35.484520+00:00"
   },
   {
     "date": "2026-12-01",
@@ -876,7 +244,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:23.216090+00:00"
+    "verifiedAt": "2026-12-01T10:28:35.471640+00:00"
   },
   {
     "date": "2026-12-01",
@@ -903,7 +271,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:23.326569+00:00"
+    "verifiedAt": "2026-12-01T10:28:35.412285+00:00"
   },
   {
     "date": "2026-12-01",
@@ -930,7 +298,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:23.286468+00:00"
+    "verifiedAt": "2026-12-01T10:28:35.542588+00:00"
   },
   {
     "date": "2026-12-01",
@@ -972,7 +340,7 @@
       "dazn",
       "free"
     ],
-    "verifiedAt": "2026-11-30T21:22:39.736399+00:00"
+    "verifiedAt": "2026-12-01T10:28:51.128572+00:00"
   },
   {
     "date": "2026-12-01",
@@ -1014,7 +382,7 @@
         "name": "OneFootball: alle 63 DFB-Pokalspiele als Pay-per-View in Deutschland"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:23.273969+00:00"
+    "verifiedAt": "2026-12-01T10:28:35.545588+00:00"
   },
   {
     "date": "2026-12-01",
@@ -1062,7 +430,7 @@
         "name": "OneFootball: alle 63 DFB-Pokalspiele als Pay-per-View in Deutschland"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:23.939131+00:00"
+    "verifiedAt": "2026-12-01T10:28:36.009742+00:00"
   },
   {
     "date": "2026-12-01",
@@ -1106,7 +474,7 @@
         "name": "DFB: EM-Qualifikation statt Endrunde"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:22.086458+00:00"
+    "verifiedAt": "2026-12-01T10:28:34.470250+00:00"
   },
   {
     "date": "2026-12-01",
@@ -1131,7 +499,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:23.960073+00:00"
+    "verifiedAt": "2026-12-01T10:28:35.983723+00:00"
   },
   {
     "date": "2026-12-01",
@@ -1164,7 +532,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:24.024367+00:00"
+    "verifiedAt": "2026-12-01T10:28:36.195024+00:00"
   },
   {
     "date": "2026-12-01",
@@ -1206,7 +574,7 @@
       "dazn",
       "free"
     ],
-    "verifiedAt": "2026-11-30T21:22:39.736410+00:00"
+    "verifiedAt": "2026-12-01T10:28:51.128587+00:00"
   },
   {
     "date": "2026-12-01",
@@ -1232,7 +600,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:23.995010+00:00"
+    "verifiedAt": "2026-12-01T10:28:36.236604+00:00"
   },
   {
     "date": "2026-12-01",
@@ -1275,7 +643,7 @@
         "name": "OneFootball: alle 63 DFB-Pokalspiele als Pay-per-View in Deutschland"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:24.064519+00:00"
+    "verifiedAt": "2026-12-01T10:28:36.441162+00:00"
   },
   {
     "date": "2026-12-01",
@@ -1324,7 +692,7 @@
         "name": "OneFootball: alle 63 DFB-Pokalspiele als Pay-per-View in Deutschland"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:24.143095+00:00"
+    "verifiedAt": "2026-12-01T10:28:36.392518+00:00"
   },
   {
     "date": "2026-12-01",
@@ -1354,7 +722,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:24.722244+00:00"
+    "verifiedAt": "2026-12-01T10:28:36.667202+00:00"
   },
   {
     "date": "2026-12-01",
@@ -1382,7 +750,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:24.698938+00:00"
+    "verifiedAt": "2026-12-01T10:28:36.834840+00:00"
   },
   {
     "date": "2026-12-02",
@@ -1410,7 +778,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:26.784385+00:00"
+    "verifiedAt": "2026-12-01T10:28:34.658485+00:00"
   },
   {
     "date": "2026-12-02",
@@ -1435,7 +803,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:26.806481+00:00"
+    "verifiedAt": "2026-12-01T10:28:34.573425+00:00"
   },
   {
     "date": "2026-12-02",
@@ -1466,7 +834,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:26.916097+00:00"
+    "verifiedAt": "2026-12-01T10:28:34.492961+00:00"
   },
   {
     "date": "2026-12-02",
@@ -1509,7 +877,7 @@
         "name": "OneFootball: alle 63 DFB-Pokalspiele als Pay-per-View in Deutschland"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:26.899359+00:00"
+    "verifiedAt": "2026-12-01T10:28:34.666725+00:00"
   },
   {
     "date": "2026-12-02",
@@ -1567,7 +935,7 @@
         "name": "OneFootball: alle 63 DFB-Pokalspiele als Pay-per-View in Deutschland"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:26.911119+00:00"
+    "verifiedAt": "2026-12-01T10:28:34.695781+00:00"
   },
   {
     "date": "2026-12-02",
@@ -1592,7 +960,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:26.650270+00:00"
+    "verifiedAt": "2026-12-01T10:28:34.391940+00:00"
   },
   {
     "date": "2026-12-02",
@@ -1625,7 +993,7 @@
         "name": "Offizieller Spielplan: bestätigter Wettbewerb"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:27.256497+00:00"
+    "verifiedAt": "2026-12-01T10:28:35.183651+00:00"
   },
   {
     "date": "2026-12-02",
@@ -1650,7 +1018,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:27.365657+00:00"
+    "verifiedAt": "2026-12-01T10:28:35.159167+00:00"
   },
   {
     "date": "2026-12-02",
@@ -1675,7 +1043,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:27.401659+00:00"
+    "verifiedAt": "2026-12-01T10:28:35.275955+00:00"
   },
   {
     "date": "2026-12-02",
@@ -1704,7 +1072,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:27.686500+00:00"
+    "verifiedAt": "2026-12-01T10:28:35.428139+00:00"
   },
   {
     "date": "2026-12-02",
@@ -1729,7 +1097,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:27.486695+00:00"
+    "verifiedAt": "2026-12-01T10:28:35.296290+00:00"
   },
   {
     "date": "2026-12-02",
@@ -1756,7 +1124,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:28.229829+00:00"
+    "verifiedAt": "2026-12-01T10:28:36.030904+00:00"
   },
   {
     "date": "2026-12-02",
@@ -1785,7 +1153,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:28.150170+00:00"
+    "verifiedAt": "2026-12-01T10:28:35.964663+00:00"
   },
   {
     "date": "2026-12-02",
@@ -1820,7 +1188,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:27.983148+00:00"
+    "verifiedAt": "2026-12-01T10:28:35.900649+00:00"
   },
   {
     "date": "2026-12-02",
@@ -1849,7 +1217,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:28.126754+00:00"
+    "verifiedAt": "2026-12-01T10:28:35.923142+00:00"
   },
   {
     "date": "2026-12-02",
@@ -1879,7 +1247,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:27.693656+00:00"
+    "verifiedAt": "2026-12-01T10:28:35.553857+00:00"
   },
   {
     "date": "2026-12-02",
@@ -1914,7 +1282,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:28.408467+00:00"
+    "verifiedAt": "2026-12-01T10:28:36.215349+00:00"
   },
   {
     "date": "2026-12-02",
@@ -1971,7 +1339,7 @@
         "name": "OneFootball: alle 63 DFB-Pokalspiele als Pay-per-View in Deutschland"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:28.770975+00:00"
+    "verifiedAt": "2026-12-01T10:28:36.603542+00:00"
   },
   {
     "date": "2026-12-02",
@@ -2014,7 +1382,7 @@
         "name": "OneFootball: alle 63 DFB-Pokalspiele als Pay-per-View in Deutschland"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:28.380745+00:00"
+    "verifiedAt": "2026-12-01T10:28:36.416090+00:00"
   },
   {
     "date": "2026-12-02",
@@ -2042,7 +1410,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:28.871170+00:00"
+    "verifiedAt": "2026-12-01T10:28:36.618579+00:00"
   },
   {
     "date": "2026-12-02",
@@ -2071,7 +1439,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:29.122287+00:00"
+    "verifiedAt": "2026-12-01T10:28:37.083250+00:00"
   },
   {
     "date": "2026-12-02",
@@ -2096,7 +1464,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:28.945255+00:00"
+    "verifiedAt": "2026-12-01T10:28:36.795185+00:00"
   },
   {
     "date": "2026-12-02",
@@ -2125,7 +1493,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:28.962500+00:00"
+    "verifiedAt": "2026-12-01T10:28:36.815396+00:00"
   },
   {
     "date": "2026-12-02",
@@ -2155,7 +1523,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:28.892455+00:00"
+    "verifiedAt": "2026-12-01T10:28:36.645610+00:00"
   },
   {
     "date": "2026-12-03",
@@ -2189,7 +1557,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:26.758379+00:00"
+    "verifiedAt": "2026-12-01T10:28:38.320587+00:00"
   },
   {
     "date": "2026-12-03",
@@ -2215,7 +1583,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:26.709007+00:00"
+    "verifiedAt": "2026-12-01T10:28:38.308607+00:00"
   },
   {
     "date": "2026-12-03",
@@ -2243,7 +1611,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:26.764430+00:00"
+    "verifiedAt": "2026-12-01T10:28:38.276346+00:00"
   },
   {
     "date": "2026-12-03",
@@ -2272,7 +1640,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:26.721349+00:00"
+    "verifiedAt": "2026-12-01T10:28:38.213289+00:00"
   },
   {
     "date": "2026-12-03",
@@ -2298,7 +1666,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:26.578473+00:00"
+    "verifiedAt": "2026-12-01T10:28:38.060206+00:00"
   },
   {
     "date": "2026-12-03",
@@ -2333,7 +1701,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:27.515698+00:00"
+    "verifiedAt": "2026-12-01T10:28:39.099157+00:00"
   },
   {
     "date": "2026-12-03",
@@ -2361,7 +1729,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:27.382842+00:00"
+    "verifiedAt": "2026-12-01T10:28:38.770280+00:00"
   },
   {
     "date": "2026-12-03",
@@ -2394,7 +1762,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:26.877326+00:00"
+    "verifiedAt": "2026-12-01T10:28:38.329914+00:00"
   },
   {
     "date": "2026-12-04",
@@ -2421,7 +1789,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:29.429535+00:00"
+    "verifiedAt": "2026-12-01T10:28:39.026338+00:00"
   },
   {
     "date": "2026-12-04",
@@ -2449,7 +1817,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:29.434838+00:00"
+    "verifiedAt": "2026-12-01T10:28:39.067156+00:00"
   },
   {
     "date": "2026-12-04",
@@ -2486,7 +1854,7 @@
         "name": "DFB: EM-Qualifikation statt Endrunde"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:29.243138+00:00",
+    "verifiedAt": "2026-12-01T10:28:38.874980+00:00",
     "channelLinks": {
       "DFB.TV+": "https://watch.dfbtvplus.de/"
     }
@@ -2524,7 +1892,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:29.457811+00:00"
+    "verifiedAt": "2026-12-01T10:28:38.961437+00:00"
   },
   {
     "date": "2026-12-04",
@@ -2555,7 +1923,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:30.218423+00:00"
+    "verifiedAt": "2026-12-01T10:28:39.617229+00:00"
   },
   {
     "date": "2026-12-04",
@@ -2586,7 +1954,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:29.986256+00:00"
+    "verifiedAt": "2026-12-01T10:28:39.585986+00:00"
   },
   {
     "date": "2026-12-04",
@@ -2612,7 +1980,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:29.372541+00:00"
+    "verifiedAt": "2026-12-01T10:28:39.082052+00:00"
   },
   {
     "date": "2026-12-04",
@@ -2638,7 +2006,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:29.408726+00:00"
+    "verifiedAt": "2026-12-01T10:28:39.040792+00:00"
   },
   {
     "date": "2026-12-04",
@@ -2668,7 +2036,7 @@
     "groups": [
       "other"
     ],
-    "verifiedAt": "2026-11-30T21:22:39.736347+00:00"
+    "verifiedAt": "2026-12-01T10:28:51.128521+00:00"
   },
   {
     "date": "2026-12-04",
@@ -2694,7 +2062,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:30.211137+00:00"
+    "verifiedAt": "2026-12-01T10:28:39.788952+00:00"
   },
   {
     "date": "2026-12-04",
@@ -2721,7 +2089,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:30.238345+00:00"
+    "verifiedAt": "2026-12-01T10:28:39.749126+00:00"
   },
   {
     "date": "2026-12-04",
@@ -2747,7 +2115,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:30.135526+00:00"
+    "verifiedAt": "2026-12-01T10:28:39.793286+00:00"
   },
   {
     "date": "2026-12-04",
@@ -2773,7 +2141,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:30.188148+00:00"
+    "verifiedAt": "2026-12-01T10:28:39.778473+00:00"
   },
   {
     "date": "2026-12-04",
@@ -2806,7 +2174,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:31.036375+00:00"
+    "verifiedAt": "2026-12-01T10:28:40.563949+00:00"
   },
   {
     "date": "2026-12-04",
@@ -2834,7 +2202,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:30.908361+00:00"
+    "verifiedAt": "2026-12-01T10:28:40.395371+00:00"
   },
   {
     "date": "2026-12-04",
@@ -2860,7 +2228,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:30.812348+00:00"
+    "verifiedAt": "2026-12-01T10:28:40.372780+00:00"
   },
   {
     "date": "2026-12-04",
@@ -2885,7 +2253,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:30.989698+00:00"
+    "verifiedAt": "2026-12-01T10:28:40.554194+00:00"
   },
   {
     "date": "2026-12-04",
@@ -2910,7 +2278,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:30.966149+00:00"
+    "verifiedAt": "2026-12-01T10:28:40.545251+00:00"
   },
   {
     "date": "2026-12-04",
@@ -2945,7 +2313,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:31.043547+00:00"
+    "verifiedAt": "2026-12-01T10:28:40.541443+00:00"
   },
   {
     "date": "2026-12-04",
@@ -2983,7 +2351,7 @@
         "name": "fußballgucken.info – Tagesplan 2026-11-30"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:31.535449+00:00"
+    "verifiedAt": "2026-12-01T10:28:41.092299+00:00"
   },
   {
     "date": "2026-12-05",
@@ -3017,7 +2385,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:31.242263+00:00"
+    "verifiedAt": "2026-12-01T10:28:41.318042+00:00"
   },
   {
     "date": "2026-12-05",
@@ -3049,7 +2417,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:31.284520+00:00"
+    "verifiedAt": "2026-12-01T10:28:41.223800+00:00"
   },
   {
     "date": "2026-12-05",
@@ -3081,7 +2449,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:31.224848+00:00"
+    "verifiedAt": "2026-12-01T10:28:41.251923+00:00"
   },
   {
     "date": "2026-12-05",
@@ -3113,7 +2481,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:31.249393+00:00"
+    "verifiedAt": "2026-12-01T10:28:41.336415+00:00"
   },
   {
     "date": "2026-12-05",
@@ -3141,7 +2509,7 @@
     "groups": [
       "other"
     ],
-    "verifiedAt": "2026-11-30T21:22:39.736319+00:00"
+    "verifiedAt": "2026-12-01T10:28:51.128497+00:00"
   },
   {
     "date": "2026-12-05",
@@ -3179,7 +2547,7 @@
         "name": "Offiziell bestätigte Spielverlegung; Uhrzeit Europe/Berlin"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:34.212560+00:00"
+    "verifiedAt": "2026-12-01T10:28:44.038337+00:00"
   },
   {
     "date": "2026-12-05",
@@ -3208,7 +2576,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:31.258446+00:00"
+    "verifiedAt": "2026-12-01T10:28:41.284934+00:00"
   },
   {
     "date": "2026-12-05",
@@ -3234,7 +2602,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:31.910463+00:00"
+    "verifiedAt": "2026-12-01T10:28:41.876138+00:00"
   },
   {
     "date": "2026-12-05",
@@ -3259,7 +2627,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:31.961276+00:00"
+    "verifiedAt": "2026-12-01T10:28:42.103245+00:00"
   },
   {
     "date": "2026-12-05",
@@ -3285,7 +2653,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:31.978025+00:00"
+    "verifiedAt": "2026-12-01T10:28:41.956777+00:00"
   },
   {
     "date": "2026-12-05",
@@ -3317,7 +2685,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:31.163706+00:00"
+    "verifiedAt": "2026-12-01T10:28:41.292233+00:00"
   },
   {
     "date": "2026-12-05",
@@ -3343,7 +2711,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:31.998944+00:00"
+    "verifiedAt": "2026-12-01T10:28:41.932228+00:00"
   },
   {
     "date": "2026-12-05",
@@ -3368,7 +2736,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:32.572480+00:00"
+    "verifiedAt": "2026-12-01T10:28:42.570886+00:00"
   },
   {
     "date": "2026-12-05",
@@ -3393,7 +2761,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:32.397269+00:00"
+    "verifiedAt": "2026-12-01T10:28:42.421184+00:00"
   },
   {
     "date": "2026-12-05",
@@ -3418,7 +2786,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:31.859956+00:00"
+    "verifiedAt": "2026-12-01T10:28:41.997017+00:00"
   },
   {
     "date": "2026-12-05",
@@ -3443,7 +2811,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:31.824085+00:00"
+    "verifiedAt": "2026-12-01T10:28:41.992851+00:00"
   },
   {
     "date": "2026-12-05",
@@ -3474,7 +2842,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:32.812504+00:00"
+    "verifiedAt": "2026-12-01T10:28:42.793438+00:00"
   },
   {
     "date": "2026-12-05",
@@ -3505,7 +2873,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:33.364316+00:00"
+    "verifiedAt": "2026-12-01T10:28:43.365706+00:00"
   },
   {
     "date": "2026-12-05",
@@ -3536,7 +2904,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:33.101331+00:00"
+    "verifiedAt": "2026-12-01T10:28:43.216221+00:00"
   },
   {
     "date": "2026-12-05",
@@ -3562,7 +2930,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:32.595378+00:00"
+    "verifiedAt": "2026-12-01T10:28:42.660131+00:00"
   },
   {
     "date": "2026-12-05",
@@ -3588,7 +2956,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:32.767338+00:00"
+    "verifiedAt": "2026-12-01T10:28:42.696074+00:00"
   },
   {
     "date": "2026-12-05",
@@ -3619,7 +2987,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:33.446315+00:00"
+    "verifiedAt": "2026-12-01T10:28:43.395466+00:00"
   },
   {
     "date": "2026-12-05",
@@ -3650,7 +3018,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:33.395377+00:00"
+    "verifiedAt": "2026-12-01T10:28:43.279838+00:00"
   },
   {
     "date": "2026-12-05",
@@ -3676,7 +3044,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:32.721061+00:00"
+    "verifiedAt": "2026-12-01T10:28:42.710187+00:00"
   },
   {
     "date": "2026-12-05",
@@ -3705,7 +3073,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:34.393784+00:00"
+    "verifiedAt": "2026-12-01T10:28:44.446760+00:00"
   },
   {
     "date": "2026-12-05",
@@ -3730,7 +3098,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:34.098506+00:00"
+    "verifiedAt": "2026-12-01T10:28:43.979299+00:00"
   },
   {
     "date": "2026-12-05",
@@ -3755,7 +3123,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:34.007644+00:00"
+    "verifiedAt": "2026-12-01T10:28:43.915645+00:00"
   },
   {
     "date": "2026-12-05",
@@ -3780,7 +3148,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:33.886835+00:00"
+    "verifiedAt": "2026-12-01T10:28:43.798415+00:00"
   },
   {
     "date": "2026-12-05",
@@ -3810,7 +3178,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:34.650412+00:00"
+    "verifiedAt": "2026-12-01T10:28:44.516823+00:00"
   },
   {
     "date": "2026-12-05",
@@ -3836,7 +3204,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:34.831967+00:00"
+    "verifiedAt": "2026-12-01T10:28:44.647167+00:00"
   },
   {
     "date": "2026-12-05",
@@ -3870,7 +3238,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:34.804010+00:00"
+    "verifiedAt": "2026-12-01T10:28:44.580461+00:00"
   },
   {
     "date": "2026-12-05",
@@ -3896,7 +3264,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:34.875692+00:00"
+    "verifiedAt": "2026-12-01T10:28:44.679370+00:00"
   },
   {
     "date": "2026-12-05",
@@ -3922,7 +3290,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:35.118507+00:00"
+    "verifiedAt": "2026-12-01T10:28:45.120501+00:00"
   },
   {
     "date": "2026-12-05",
@@ -3947,7 +3315,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:34.947489+00:00"
+    "verifiedAt": "2026-12-01T10:28:44.694852+00:00"
   },
   {
     "date": "2026-12-05",
@@ -3973,7 +3341,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:35.362850+00:00"
+    "verifiedAt": "2026-12-01T10:28:45.267654+00:00"
   },
   {
     "date": "2026-12-05",
@@ -3998,7 +3366,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:35.668395+00:00"
+    "verifiedAt": "2026-12-01T10:28:45.684880+00:00"
   },
   {
     "date": "2026-12-05",
@@ -4023,7 +3391,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:35.545954+00:00"
+    "verifiedAt": "2026-12-01T10:28:45.225628+00:00"
   },
   {
     "date": "2026-12-05",
@@ -4048,7 +3416,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:35.512365+00:00"
+    "verifiedAt": "2026-12-01T10:28:45.393198+00:00"
   },
   {
     "date": "2026-12-05",
@@ -4073,7 +3441,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:35.581322+00:00"
+    "verifiedAt": "2026-12-01T10:28:45.398945+00:00"
   },
   {
     "date": "2026-12-05",
@@ -4098,7 +3466,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:35.569755+00:00"
+    "verifiedAt": "2026-12-01T10:28:45.325734+00:00"
   },
   {
     "date": "2026-12-05",
@@ -4140,7 +3508,7 @@
       "dazn",
       "free"
     ],
-    "verifiedAt": "2026-11-30T21:22:39.736436+00:00"
+    "verifiedAt": "2026-12-01T10:28:51.128613+00:00"
   },
   {
     "date": "2026-12-05",
@@ -4182,7 +3550,7 @@
       "dazn",
       "free"
     ],
-    "verifiedAt": "2026-11-30T21:22:39.736419+00:00"
+    "verifiedAt": "2026-12-01T10:28:51.128597+00:00"
   },
   {
     "date": "2026-12-05",
@@ -4224,7 +3592,7 @@
       "dazn",
       "free"
     ],
-    "verifiedAt": "2026-11-30T21:22:39.736427+00:00"
+    "verifiedAt": "2026-12-01T10:28:51.128605+00:00"
   },
   {
     "date": "2026-12-05",
@@ -4256,7 +3624,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:36.305477+00:00"
+    "verifiedAt": "2026-12-01T10:28:45.993830+00:00"
   },
   {
     "date": "2026-12-05",
@@ -4289,7 +3657,7 @@
         "name": "Offiziell bestätigte Spielverlegung; Uhrzeit Europe/Berlin"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:33.416550+00:00"
+    "verifiedAt": "2026-12-01T10:28:43.340840+00:00"
   },
   {
     "date": "2026-12-05",
@@ -4317,7 +3685,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:36.122471+00:00"
+    "verifiedAt": "2026-12-01T10:28:45.941597+00:00"
   },
   {
     "date": "2026-12-05",
@@ -4343,7 +3711,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:36.322095+00:00"
+    "verifiedAt": "2026-12-01T10:28:46.093457+00:00"
   },
   {
     "date": "2026-12-05",
@@ -4368,7 +3736,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:36.165319+00:00"
+    "verifiedAt": "2026-12-01T10:28:45.875529+00:00"
   },
   {
     "date": "2026-12-05",
@@ -4403,7 +3771,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:36.355931+00:00"
+    "verifiedAt": "2026-12-01T10:28:46.088474+00:00"
   },
   {
     "date": "2026-12-05",
@@ -4435,7 +3803,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:36.477136+00:00"
+    "verifiedAt": "2026-12-01T10:28:46.365790+00:00"
   },
   {
     "date": "2026-12-05",
@@ -4475,7 +3843,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:36.903484+00:00"
+    "verifiedAt": "2026-12-01T10:28:46.661169+00:00"
   },
   {
     "date": "2026-12-05",
@@ -4500,7 +3868,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:37.061197+00:00"
+    "verifiedAt": "2026-12-01T10:28:46.817224+00:00"
   },
   {
     "date": "2026-12-05",
@@ -4525,7 +3893,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:37.606448+00:00"
+    "verifiedAt": "2026-12-01T10:28:47.394159+00:00"
   },
   {
     "date": "2026-12-05",
@@ -4554,7 +3922,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:37.084390+00:00"
+    "verifiedAt": "2026-12-01T10:28:46.714530+00:00"
   },
   {
     "date": "2026-12-05",
@@ -4579,7 +3947,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:37.139281+00:00"
+    "verifiedAt": "2026-12-01T10:28:46.822705+00:00"
   },
   {
     "date": "2026-12-05",
@@ -4604,7 +3972,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:36.929078+00:00"
+    "verifiedAt": "2026-12-01T10:28:46.672110+00:00"
   },
   {
     "date": "2026-12-05",
@@ -4629,7 +3997,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:37.213052+00:00"
+    "verifiedAt": "2026-12-01T10:28:47.074178+00:00"
   },
   {
     "date": "2026-12-05",
@@ -4660,7 +4028,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:37.533680+00:00"
+    "verifiedAt": "2026-12-01T10:28:47.374635+00:00"
   },
   {
     "date": "2026-12-05",
@@ -4686,7 +4054,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:37.647787+00:00"
+    "verifiedAt": "2026-12-01T10:28:47.402306+00:00"
   },
   {
     "date": "2026-12-05",
@@ -4714,7 +4082,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:37.816924+00:00"
+    "verifiedAt": "2026-12-01T10:28:47.496752+00:00"
   },
   {
     "date": "2026-12-06",
@@ -4748,7 +4116,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:33.565414+00:00"
+    "verifiedAt": "2026-12-01T10:28:43.033192+00:00"
   },
   {
     "date": "2026-12-06",
@@ -4774,7 +4142,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:33.530130+00:00"
+    "verifiedAt": "2026-12-01T10:28:43.075758+00:00"
   },
   {
     "date": "2026-12-06",
@@ -4800,7 +4168,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:33.608701+00:00"
+    "verifiedAt": "2026-12-01T10:28:43.272053+00:00"
   },
   {
     "date": "2026-12-06",
@@ -4826,7 +4194,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:33.648527+00:00"
+    "verifiedAt": "2026-12-01T10:28:43.256490+00:00"
   },
   {
     "date": "2026-12-06",
@@ -4854,7 +4222,7 @@
     "groups": [
       "other"
     ],
-    "verifiedAt": "2026-11-30T21:22:39.736446+00:00"
+    "verifiedAt": "2026-12-01T10:28:51.128624+00:00"
   },
   {
     "date": "2026-12-06",
@@ -4887,7 +4255,7 @@
         "name": "BVB: bestätigte Anstoßzeit und Pluto-TV-Übertragung am 6. Dezember um 12:30 Uhr"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:35.646745+00:00"
+    "verifiedAt": "2026-12-01T10:28:45.093561+00:00"
   },
   {
     "date": "2026-12-06",
@@ -4912,7 +4280,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:33.588313+00:00"
+    "verifiedAt": "2026-12-01T10:28:43.304185+00:00"
   },
   {
     "date": "2026-12-06",
@@ -4944,7 +4312,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:34.319980+00:00"
+    "verifiedAt": "2026-12-01T10:28:43.843755+00:00"
   },
   {
     "date": "2026-12-06",
@@ -4970,7 +4338,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:33.647934+00:00"
+    "verifiedAt": "2026-12-01T10:28:43.176837+00:00"
   },
   {
     "date": "2026-12-06",
@@ -5002,7 +4370,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:34.311068+00:00"
+    "verifiedAt": "2026-12-01T10:28:43.738774+00:00"
   },
   {
     "date": "2026-12-06",
@@ -5034,7 +4402,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:34.344683+00:00"
+    "verifiedAt": "2026-12-01T10:28:43.877525+00:00"
   },
   {
     "date": "2026-12-06",
@@ -5059,7 +4427,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:34.365907+00:00"
+    "verifiedAt": "2026-12-01T10:28:43.940563+00:00"
   },
   {
     "date": "2026-12-06",
@@ -5084,7 +4452,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:34.246520+00:00"
+    "verifiedAt": "2026-12-01T10:28:43.965377+00:00"
   },
   {
     "date": "2026-12-06",
@@ -5109,7 +4477,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:34.268016+00:00"
+    "verifiedAt": "2026-12-01T10:28:43.847884+00:00"
   },
   {
     "date": "2026-12-06",
@@ -5138,7 +4506,7 @@
         "name": "Mediengruppe Mitteldeutschland: bestätigter kostenpflichtiger Livestream am 6. Dezember ab 14 Uhr"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:34.858556+00:00",
+    "verifiedAt": "2026-12-01T10:28:44.303587+00:00",
     "channelLinks": {
       "Mediengruppe Mitteldeutschland": "https://mediathek.mediengruppe-mitteldeutschland.de/event/85822/sv-eintracht-leipzig-sud-1-fc-magdeburg"
     }
@@ -5175,7 +4543,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:35.026247+00:00"
+    "verifiedAt": "2026-12-01T10:28:44.538726+00:00"
   },
   {
     "date": "2026-12-06",
@@ -5203,7 +4571,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:34.970010+00:00"
+    "verifiedAt": "2026-12-01T10:28:44.492902+00:00"
   },
   {
     "date": "2026-12-06",
@@ -5229,7 +4597,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:35.086214+00:00"
+    "verifiedAt": "2026-12-01T10:28:44.600254+00:00"
   },
   {
     "date": "2026-12-06",
@@ -5255,7 +4623,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:35.081424+00:00"
+    "verifiedAt": "2026-12-01T10:28:44.559056+00:00"
   },
   {
     "date": "2026-12-06",
@@ -5280,7 +4648,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:35.123389+00:00"
+    "verifiedAt": "2026-12-01T10:28:44.703679+00:00"
   },
   {
     "date": "2026-12-06",
@@ -5309,7 +4677,7 @@
         "name": "Offizielle Anstoßzeit (Europe/Berlin)"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:34.080066+00:00"
+    "verifiedAt": "2026-12-01T10:28:43.911364+00:00"
   },
   {
     "date": "2026-12-06",
@@ -5334,7 +4702,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:35.772328+00:00"
+    "verifiedAt": "2026-12-01T10:28:45.303914+00:00"
   },
   {
     "date": "2026-12-06",
@@ -5363,7 +4731,7 @@
         "name": "Offizielle Anstoßzeit (Europe/Berlin)"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:33.671103+00:00"
+    "verifiedAt": "2026-12-01T10:28:43.757841+00:00"
   },
   {
     "date": "2026-12-06",
@@ -5388,7 +4756,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:35.692752+00:00"
+    "verifiedAt": "2026-12-01T10:28:45.246689+00:00"
   },
   {
     "date": "2026-12-06",
@@ -5413,7 +4781,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:35.496817+00:00"
+    "verifiedAt": "2026-12-01T10:28:44.837547+00:00"
   },
   {
     "date": "2026-12-06",
@@ -5440,7 +4808,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:35.803312+00:00"
+    "verifiedAt": "2026-12-01T10:28:45.342664+00:00"
   },
   {
     "date": "2026-12-06",
@@ -5466,7 +4834,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:36.444651+00:00"
+    "verifiedAt": "2026-12-01T10:28:45.981402+00:00"
   },
   {
     "date": "2026-12-06",
@@ -5494,7 +4862,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:35.915336+00:00"
+    "verifiedAt": "2026-12-01T10:28:45.388032+00:00"
   },
   {
     "date": "2026-12-06",
@@ -5519,7 +4887,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:36.242093+00:00"
+    "verifiedAt": "2026-12-01T10:28:45.642126+00:00"
   },
   {
     "date": "2026-12-06",
@@ -5544,7 +4912,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:36.277775+00:00"
+    "verifiedAt": "2026-12-01T10:28:45.481208+00:00"
   },
   {
     "date": "2026-12-06",
@@ -5570,7 +4938,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:36.514387+00:00"
+    "verifiedAt": "2026-12-01T10:28:46.009714+00:00"
   },
   {
     "date": "2026-12-06",
@@ -5596,7 +4964,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:36.654137+00:00"
+    "verifiedAt": "2026-12-01T10:28:46.076346+00:00"
   },
   {
     "date": "2026-12-06",
@@ -5621,7 +4989,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:36.535878+00:00"
+    "verifiedAt": "2026-12-01T10:28:46.040246+00:00"
   },
   {
     "date": "2026-12-06",
@@ -5655,7 +5023,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:37.019306+00:00"
+    "verifiedAt": "2026-12-01T10:28:46.304734+00:00"
   },
   {
     "date": "2026-12-06",
@@ -5682,7 +5050,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:36.975448+00:00"
+    "verifiedAt": "2026-12-01T10:28:46.139377+00:00"
   },
   {
     "date": "2026-12-06",
@@ -5711,7 +5079,7 @@
         "name": "Offizielle Anstoßzeit (Europe/Berlin)"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:33.329859+00:00"
+    "verifiedAt": "2026-12-01T10:28:43.336920+00:00"
   },
   {
     "date": "2026-12-06",
@@ -5736,7 +5104,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:37.168659+00:00"
+    "verifiedAt": "2026-12-01T10:28:46.703227+00:00"
   },
   {
     "date": "2026-12-06",
@@ -5771,7 +5139,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:37.288558+00:00"
+    "verifiedAt": "2026-12-01T10:28:46.771428+00:00"
   },
   {
     "date": "2026-12-06",
@@ -5796,7 +5164,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:37.149991+00:00"
+    "verifiedAt": "2026-12-01T10:28:46.611650+00:00"
   },
   {
     "date": "2026-12-06",
@@ -5822,7 +5190,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:37.385019+00:00"
+    "verifiedAt": "2026-12-01T10:28:46.739987+00:00"
   },
   {
     "date": "2026-12-06",
@@ -5847,7 +5215,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:37.554234+00:00"
+    "verifiedAt": "2026-12-01T10:28:46.804213+00:00"
   },
   {
     "date": "2026-12-06",
@@ -5872,7 +5240,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:37.875002+00:00"
+    "verifiedAt": "2026-12-01T10:28:47.365918+00:00"
   },
   {
     "date": "2026-12-06",
@@ -5897,7 +5265,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:37.696961+00:00"
+    "verifiedAt": "2026-12-01T10:28:46.963509+00:00"
   },
   {
     "date": "2026-12-07",
@@ -5922,7 +5290,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:39.719534+00:00"
+    "verifiedAt": "2026-12-01T10:28:49.315683+00:00"
   },
   {
     "date": "2026-12-07",
@@ -5953,7 +5321,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:39.695164+00:00"
+    "verifiedAt": "2026-12-01T10:28:49.269319+00:00"
   },
   {
     "date": "2026-12-07",
@@ -5978,7 +5346,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:39.734338+00:00"
+    "verifiedAt": "2026-12-01T10:28:49.333317+00:00"
   },
   {
     "date": "2026-12-07",
@@ -6004,7 +5372,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:39.532027+00:00"
+    "verifiedAt": "2026-12-01T10:28:49.184170+00:00"
   },
   {
     "date": "2026-12-07",
@@ -6038,6 +5406,516 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-11-30T21:22:39.680811+00:00"
+    "verifiedAt": "2026-12-01T10:28:49.326145+00:00"
+  },
+  {
+    "date": "2026-12-08",
+    "time": "12:30",
+    "competition": "Serie B (Italien)",
+    "country": "Italien",
+    "home": "Benevento Calcio",
+    "away": "Calcio Padova",
+    "channels": [
+      "OneFootball"
+    ],
+    "groups": [
+      "other"
+    ],
+    "sources": [
+      {
+        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-08",
+        "name": "fußballgucken.info – Tagesplan 2026-12-08"
+      },
+      {
+        "url": "https://fussballgucken.info/match/199563/serie-b-italien/benevento-calcio-calcio-padova",
+        "name": "Übertragungsdetails"
+      }
+    ],
+    "verifiedAt": "2026-12-01T10:28:49.240178+00:00"
+  },
+  {
+    "date": "2026-12-08",
+    "time": "12:30",
+    "competition": "Frauen-Bundesliga (Österreich)",
+    "country": "Österreich",
+    "home": "SCR Altach ♀",
+    "away": "FK Austria Wien ♀",
+    "channels": [
+      "LAOLA1 (Livestream)",
+      "ÖFB TV (AT)"
+    ],
+    "groups": [
+      "other"
+    ],
+    "sources": [
+      {
+        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-08",
+        "name": "fußballgucken.info – Tagesplan 2026-12-08"
+      },
+      {
+        "url": "https://fussballgucken.info/match/191050/oefb-frauen-bundesliga/scr-altach-frauen-fk-austria-wien-frauen",
+        "name": "Übertragungsdetails"
+      }
+    ],
+    "verifiedAt": "2026-12-01T10:28:49.393893+00:00"
+  },
+  {
+    "date": "2026-12-08",
+    "time": "14:00",
+    "competition": "UEFA Youth League",
+    "country": "International",
+    "home": "SSC Neapel (U19)",
+    "away": "Club Brügge (U19)",
+    "channels": [
+      "UEFA.tv"
+    ],
+    "groups": [
+      "other"
+    ],
+    "sources": [
+      {
+        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-08",
+        "name": "fußballgucken.info – Tagesplan 2026-12-08"
+      },
+      {
+        "url": "https://fussballgucken.info/match/198643/uefa-youth-league/ssc-neapel-u19-club-bruegge-u19",
+        "name": "Übertragungsdetails"
+      }
+    ],
+    "verifiedAt": "2026-12-01T10:28:49.203521+00:00"
+  },
+  {
+    "date": "2026-12-08",
+    "time": "15:00",
+    "competition": "Serie B (Italien)",
+    "country": "Italien",
+    "home": "Carrarese Calcio",
+    "away": "Pisa Sporting Club",
+    "channels": [
+      "OneFootball"
+    ],
+    "groups": [
+      "other"
+    ],
+    "sources": [
+      {
+        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-08",
+        "name": "fußballgucken.info – Tagesplan 2026-12-08"
+      },
+      {
+        "url": "https://fussballgucken.info/match/199564/serie-b-italien/carrarese-calcio-pisa-sporting-club",
+        "name": "Übertragungsdetails"
+      }
+    ],
+    "verifiedAt": "2026-12-01T10:28:49.361565+00:00"
+  },
+  {
+    "date": "2026-12-08",
+    "time": "15:00",
+    "competition": "Serie B (Italien)",
+    "country": "Italien",
+    "home": "L.R. Vicenza",
+    "away": "Mantova 1911",
+    "channels": [
+      "OneFootball"
+    ],
+    "groups": [
+      "other"
+    ],
+    "sources": [
+      {
+        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-08",
+        "name": "fußballgucken.info – Tagesplan 2026-12-08"
+      },
+      {
+        "url": "https://fussballgucken.info/match/199568/serie-b-italien/l-r-vicenza-mantova-1911",
+        "name": "Übertragungsdetails"
+      }
+    ],
+    "verifiedAt": "2026-12-01T10:28:49.249408+00:00"
+  },
+  {
+    "date": "2026-12-08",
+    "time": "17:00",
+    "competition": "AFC Champions League Elite",
+    "country": "International",
+    "home": "Al Gharafa SC",
+    "away": "Al-Nassr FC",
+    "channels": [
+      "blue Sport (CH)",
+      "Sportdigital1+",
+      "Sportdigital1+ (Livestream)",
+      "Sportdigital+",
+      "Sportdigital1+ HD (MagentaTV)",
+      "Sportdigital1+ HD (Sky)"
+    ],
+    "groups": [
+      "other",
+      "sky"
+    ],
+    "sources": [
+      {
+        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-08",
+        "name": "fußballgucken.info – Tagesplan 2026-12-08"
+      },
+      {
+        "url": "https://fussballgucken.info/match/199499/afc-champions-league-elite/al-gharafa-sc-al-nassr-fc",
+        "name": "Übertragungsdetails"
+      }
+    ],
+    "verifiedAt": "2026-12-01T10:28:49.926045+00:00"
+  },
+  {
+    "date": "2026-12-08",
+    "time": "17:00",
+    "competition": "AFC Champions League Two",
+    "country": "International",
+    "home": "Al Hussein SC",
+    "away": "Al-Seeb Club",
+    "channels": [
+      "blue Sport (CH)",
+      "Sportdigital Fussball 2",
+      "Sportdigital.de (Livestream)",
+      "Sportdigital+"
+    ],
+    "groups": [
+      "other"
+    ],
+    "sources": [
+      {
+        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-08",
+        "name": "fußballgucken.info – Tagesplan 2026-12-08"
+      },
+      {
+        "url": "https://fussballgucken.info/match/199503/afc-champions-league-two/al-hussein-sc-al-seeb-club",
+        "name": "Übertragungsdetails"
+      }
+    ],
+    "verifiedAt": "2026-12-01T10:28:49.371287+00:00"
+  },
+  {
+    "date": "2026-12-08",
+    "time": "17:15",
+    "competition": "Serie B (Italien)",
+    "country": "Italien",
+    "home": "Ascoli Calcio",
+    "away": "SS Juve Stabia",
+    "channels": [
+      "OneFootball"
+    ],
+    "groups": [
+      "other"
+    ],
+    "sources": [
+      {
+        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-08",
+        "name": "fußballgucken.info – Tagesplan 2026-12-08"
+      },
+      {
+        "url": "https://fussballgucken.info/match/199562/serie-b-italien/ascoli-calcio-ss-juve-stabia",
+        "name": "Übertragungsdetails"
+      }
+    ],
+    "verifiedAt": "2026-12-01T10:28:49.774780+00:00"
+  },
+  {
+    "date": "2026-12-08",
+    "time": "18:45",
+    "competition": "UEFA Champions League",
+    "country": "International",
+    "home": "FC Villarreal",
+    "away": "Sabah FK",
+    "channels": [
+      "blue Sport (CH)",
+      "DAZN"
+    ],
+    "groups": [
+      "other",
+      "dazn"
+    ],
+    "sources": [
+      {
+        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-08",
+        "name": "fußballgucken.info – Tagesplan 2026-12-08"
+      },
+      {
+        "url": "https://fussballgucken.info/match/192223/uefa-champions-league/fc-villarreal-sabah-fk",
+        "name": "Übertragungsdetails"
+      }
+    ],
+    "verifiedAt": "2026-12-01T10:28:49.910293+00:00"
+  },
+  {
+    "date": "2026-12-08",
+    "time": "18:45",
+    "competition": "UEFA Champions League",
+    "country": "International",
+    "home": "Viking Stavanger FK",
+    "away": "Feyenoord Rotterdam",
+    "channels": [
+      "blue Sport (CH)",
+      "DAZN"
+    ],
+    "groups": [
+      "other",
+      "dazn"
+    ],
+    "sources": [
+      {
+        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-08",
+        "name": "fußballgucken.info – Tagesplan 2026-12-08"
+      },
+      {
+        "url": "https://fussballgucken.info/match/192222/uefa-champions-league/viking-stavanger-fk-feyenoord-rotterdam",
+        "name": "Übertragungsdetails"
+      }
+    ],
+    "verifiedAt": "2026-12-01T10:28:50.050638+00:00"
+  },
+  {
+    "date": "2026-12-08",
+    "time": "19:15",
+    "competition": "AFC Champions League Elite",
+    "country": "International",
+    "home": "Al-Ahli SFC",
+    "away": "Shabab Al-Ahli Dubai",
+    "channels": [
+      "blue Sport (CH)",
+      "Sportdigital1+",
+      "Sportdigital1+ (Livestream)",
+      "Sportdigital+",
+      "Sportdigital1+ HD (MagentaTV)",
+      "Sportdigital1+ HD (Sky)"
+    ],
+    "groups": [
+      "other",
+      "sky"
+    ],
+    "sources": [
+      {
+        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-08",
+        "name": "fußballgucken.info – Tagesplan 2026-12-08"
+      },
+      {
+        "url": "https://fussballgucken.info/match/199497/afc-champions-league-elite/al-ahli-sfc-shabab-al-ahli-dubai",
+        "name": "Übertragungsdetails"
+      }
+    ],
+    "verifiedAt": "2026-12-01T10:28:50.028618+00:00"
+  },
+  {
+    "date": "2026-12-08",
+    "time": "19:30",
+    "competition": "Serie B (Italien)",
+    "country": "Italien",
+    "home": "Sampdoria Genua",
+    "away": "Modena FC",
+    "channels": [
+      "OneFootball"
+    ],
+    "groups": [
+      "other"
+    ],
+    "sources": [
+      {
+        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-08",
+        "name": "fußballgucken.info – Tagesplan 2026-12-08"
+      },
+      {
+        "url": "https://fussballgucken.info/match/199570/serie-b-italien/sampdoria-genua-modena-fc",
+        "name": "Übertragungsdetails"
+      }
+    ],
+    "verifiedAt": "2026-12-01T10:28:49.950156+00:00"
+  },
+  {
+    "date": "2026-12-08",
+    "time": "21:00",
+    "competition": "UEFA Champions League",
+    "country": "International",
+    "home": "AEK Athen",
+    "away": "Galatasaray Istanbul",
+    "channels": [
+      "blue Sport (CH)",
+      "DAZN"
+    ],
+    "groups": [
+      "other",
+      "dazn"
+    ],
+    "sources": [
+      {
+        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-08",
+        "name": "fußballgucken.info – Tagesplan 2026-12-08"
+      },
+      {
+        "url": "https://fussballgucken.info/match/192224/uefa-champions-league/aek-athen-galatasaray-istanbul",
+        "name": "Übertragungsdetails"
+      }
+    ],
+    "verifiedAt": "2026-12-01T10:28:51.126444+00:00"
+  },
+  {
+    "date": "2026-12-08",
+    "time": "21:00",
+    "competition": "UEFA Champions League",
+    "country": "International",
+    "home": "AS Rom",
+    "away": "Sporting Lissabon",
+    "channels": [
+      "blue Sport (CH)",
+      "DAZN"
+    ],
+    "groups": [
+      "other",
+      "dazn"
+    ],
+    "sources": [
+      {
+        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-08",
+        "name": "fußballgucken.info – Tagesplan 2026-12-08"
+      },
+      {
+        "url": "https://fussballgucken.info/match/192225/uefa-champions-league/as-rom-sporting-lissabon",
+        "name": "Übertragungsdetails"
+      }
+    ],
+    "verifiedAt": "2026-12-01T10:28:50.711940+00:00"
+  },
+  {
+    "date": "2026-12-08",
+    "time": "21:00",
+    "competition": "UEFA Champions League",
+    "country": "International",
+    "home": "Aston Villa",
+    "away": "Paris St. Germain",
+    "channels": [
+      "blue Sport (CH)",
+      "DAZN"
+    ],
+    "groups": [
+      "other",
+      "dazn"
+    ],
+    "sources": [
+      {
+        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-08",
+        "name": "fußballgucken.info – Tagesplan 2026-12-08"
+      },
+      {
+        "url": "https://fussballgucken.info/match/192226/uefa-champions-league/aston-villa-paris-st-germain",
+        "name": "Übertragungsdetails"
+      }
+    ],
+    "verifiedAt": "2026-12-01T10:28:50.725990+00:00"
+  },
+  {
+    "date": "2026-12-08",
+    "time": "21:00",
+    "competition": "UEFA Champions League",
+    "country": "International",
+    "home": "FC Barcelona",
+    "away": "Manchester City",
+    "channels": [
+      "blue Sport (CH)",
+      "DAZN"
+    ],
+    "groups": [
+      "other",
+      "dazn"
+    ],
+    "sources": [
+      {
+        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-08",
+        "name": "fußballgucken.info – Tagesplan 2026-12-08"
+      },
+      {
+        "url": "https://fussballgucken.info/match/192227/uefa-champions-league/fc-barcelona-manchester-city",
+        "name": "Übertragungsdetails"
+      }
+    ],
+    "verifiedAt": "2026-12-01T10:28:50.622969+00:00"
+  },
+  {
+    "date": "2026-12-08",
+    "time": "21:00",
+    "competition": "UEFA Champions League",
+    "country": "International",
+    "home": "FC Bayern München",
+    "away": "Slavia Prag",
+    "channels": [
+      "blue Sport (CH)",
+      "Amazon Prime Video",
+      "Amazon Prime Video (MagentaTV)"
+    ],
+    "groups": [
+      "other",
+      "prime"
+    ],
+    "sources": [
+      {
+        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-08",
+        "name": "fußballgucken.info – Tagesplan 2026-12-08"
+      },
+      {
+        "url": "https://fussballgucken.info/match/192228/uefa-champions-league/fc-bayern-muenchen-slavia-prag",
+        "name": "Übertragungsdetails"
+      }
+    ],
+    "verifiedAt": "2026-12-01T10:28:50.597109+00:00"
+  },
+  {
+    "date": "2026-12-08",
+    "time": "21:00",
+    "competition": "UEFA Champions League",
+    "country": "International",
+    "home": "Manchester United",
+    "away": "RB Leipzig",
+    "channels": [
+      "blue Sport (CH)",
+      "DAZN"
+    ],
+    "groups": [
+      "other",
+      "dazn"
+    ],
+    "sources": [
+      {
+        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-08",
+        "name": "fußballgucken.info – Tagesplan 2026-12-08"
+      },
+      {
+        "url": "https://fussballgucken.info/match/192229/uefa-champions-league/manchester-united-rb-leipzig",
+        "name": "Übertragungsdetails"
+      }
+    ],
+    "verifiedAt": "2026-12-01T10:28:50.583637+00:00"
+  },
+  {
+    "date": "2026-12-08",
+    "time": "21:00",
+    "competition": "UEFA Champions League",
+    "country": "International",
+    "home": "SSC Neapel",
+    "away": "Club Brügge",
+    "channels": [
+      "blue Sport (CH)",
+      "DAZN"
+    ],
+    "groups": [
+      "other",
+      "dazn"
+    ],
+    "sources": [
+      {
+        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-08",
+        "name": "fußballgucken.info – Tagesplan 2026-12-08"
+      },
+      {
+        "url": "https://fussballgucken.info/match/192230/uefa-champions-league/ssc-neapel-club-bruegge",
+        "name": "Übertragungsdetails"
+      }
+    ],
+    "verifiedAt": "2026-12-01T10:28:50.477276+00:00"
   }
 ]
