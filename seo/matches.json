@@ -1,41 +1,4 @@
 {
-  "2026-11-25|San Jose Earthquakes|Houston Dynamo": {
-    "path": "spiel/san-jose-earthquakes-houston-dynamo-2026-11-25",
-    "game": {
-      "date": "2026-11-25",
-      "time": "04:00",
-      "competition": "Major League Soccer (MLS)",
-      "country": "USA",
-      "home": "San Jose Earthquakes",
-      "away": "Houston Dynamo",
-      "channels": [
-        "Apple TV"
-      ],
-      "groups": [
-        "other"
-      ],
-      "sources": [
-        {
-          "url": "https://fussballgucken.info/fussball-heute?date=2026-11-25",
-          "name": "fußballgucken.info – Tagesplan 2026-11-25"
-        },
-        {
-          "url": "https://fussballgucken.info/match/198841/major-league-soccer-mls/san-jose-earthquakes-houston-dynamo",
-          "name": "Übertragungsdetails"
-        },
-        {
-          "url": "https://www.mlssoccer.com/news/mls-announces-schedule-for-audi-2026-mls-cup-playoffs-round-one-best-of-3-series",
-          "name": "Offizielle Anstoßzeit (Europe/Berlin)"
-        },
-        {
-          "url": "https://fussballgucken.info/fussball-heute?date=2026-11-20",
-          "name": "fußballgucken.info – Tagesplan 2026-11-20"
-        }
-      ],
-      "verifiedAt": "2026-11-25T14:16:11.512386+00:00"
-    },
-    "dataUpdated": "2026-11-25"
-  },
   "2026-11-25|Kashima Antlers|Jeonbuk Hyundai Motors": {
     "path": "spiel/kashima-antlers-jeonbuk-hyundai-motors-2026-11-25",
     "game": {
@@ -17198,6 +17161,431 @@
         }
       ],
       "verifiedAt": "2026-12-02T04:54:47.117342+00:00"
+    },
+    "dataUpdated": "2026-12-02"
+  },
+  "2026-12-02|Real Sociedad|Real Madrid": {
+    "path": "spiel/real-sociedad-real-madrid-2026-12-02",
+    "game": {
+      "date": "2026-12-02",
+      "time": "19:00",
+      "competition": "La Liga (Spanien)",
+      "country": "Spanien",
+      "home": "Real Sociedad",
+      "away": "Real Madrid",
+      "channels": [
+        "DAZN"
+      ],
+      "groups": [
+        "dazn"
+      ],
+      "sources": [
+        {
+          "url": "https://fussballgucken.info/fussball-heute?date=2026-12-02",
+          "name": "fußballgucken.info – Tagesplan 2026-12-02"
+        },
+        {
+          "url": "https://fussballgucken.info/match/200070/la-liga-spanien/real-sociedad-real-madrid",
+          "name": "Übertragungsdetails"
+        },
+        {
+          "url": "https://dazngroup.com/press-room/laliga-doppelheader-auf-dazn-real-madrid-barcelona-atletico/",
+          "name": "DAZN – bestätigte Liveübertragung und Anstoßzeit"
+        }
+      ],
+      "verifiedAt": "2026-12-02T11:12:07.898292+00:00"
+    },
+    "dataUpdated": "2026-12-02"
+  },
+  "2026-12-02|FC Barcelona|Atletico Madrid": {
+    "path": "spiel/fc-barcelona-atletico-madrid-2026-12-02",
+    "game": {
+      "date": "2026-12-02",
+      "time": "21:30",
+      "competition": "La Liga (Spanien)",
+      "country": "Spanien",
+      "home": "FC Barcelona",
+      "away": "Atletico Madrid",
+      "channels": [
+        "DAZN"
+      ],
+      "groups": [
+        "dazn"
+      ],
+      "sources": [
+        {
+          "url": "https://fussballgucken.info/fussball-heute?date=2026-12-02",
+          "name": "fußballgucken.info – Tagesplan 2026-12-02"
+        },
+        {
+          "url": "https://fussballgucken.info/match/200069/la-liga-spanien/fc-barcelona-atletico-madrid",
+          "name": "Übertragungsdetails"
+        },
+        {
+          "url": "https://dazngroup.com/press-room/laliga-doppelheader-auf-dazn-real-madrid-barcelona-atletico/",
+          "name": "DAZN – bestätigte Liveübertragung und Anstoßzeit"
+        }
+      ],
+      "verifiedAt": "2026-12-02T11:12:26.716130+00:00"
+    },
+    "dataUpdated": "2026-12-02"
+  },
+  "2026-12-04|Deportivo Alaves|Espanyol Barcelona": {
+    "path": "spiel/deportivo-alaves-espanyol-barcelona-2026-12-04",
+    "game": {
+      "date": "2026-12-04",
+      "time": "21:00",
+      "competition": "La Liga (Spanien)",
+      "country": "Spanien",
+      "home": "Deportivo Alaves",
+      "away": "Espanyol Barcelona",
+      "channels": [
+        "DAZN"
+      ],
+      "groups": [
+        "dazn"
+      ],
+      "sources": [
+        {
+          "url": "https://fussballgucken.info/fussball-heute?date=2026-12-04",
+          "name": "fußballgucken.info – Tagesplan 2026-12-04"
+        },
+        {
+          "url": "https://fussballgucken.info/match/200071/la-liga-spanien/deportivo-alaves-espanyol-barcelona",
+          "name": "Übertragungsdetails"
+        },
+        {
+          "url": "https://www.laliga.com/laliga-easports/resultados/2026-27/jornada-15",
+          "name": "LALIGA – offizieller Spielplan des 15. Spieltags"
+        }
+      ],
+      "verifiedAt": "2026-12-02T11:12:38.482406+00:00"
+    },
+    "dataUpdated": "2026-12-02"
+  },
+  "2026-12-05|Racing Santander|Deportivo La Coruña": {
+    "path": "spiel/racing-santander-deportivo-la-coruna-2026-12-05",
+    "game": {
+      "date": "2026-12-05",
+      "time": "14:00",
+      "competition": "La Liga (Spanien)",
+      "country": "Spanien",
+      "home": "Racing Santander",
+      "away": "Deportivo La Coruña",
+      "channels": [
+        "DAZN"
+      ],
+      "groups": [
+        "dazn"
+      ],
+      "sources": [
+        {
+          "url": "https://fussballgucken.info/fussball-heute?date=2026-12-05",
+          "name": "fußballgucken.info – Tagesplan 2026-12-05"
+        },
+        {
+          "url": "https://fussballgucken.info/match/200077/la-liga-spanien/racing-santander-deportivo-la-coruna",
+          "name": "Übertragungsdetails"
+        },
+        {
+          "url": "https://www.laliga.com/laliga-easports/resultados/2026-27/jornada-15",
+          "name": "LALIGA – offizieller Spielplan des 15. Spieltags"
+        }
+      ],
+      "verifiedAt": "2026-12-02T11:12:48.487925+00:00"
+    },
+    "dataUpdated": "2026-12-02"
+  },
+  "2026-12-05|Rayo Vallecano|UD Levante": {
+    "path": "spiel/rayo-vallecano-ud-levante-2026-12-05",
+    "game": {
+      "date": "2026-12-05",
+      "time": "16:15",
+      "competition": "La Liga (Spanien)",
+      "country": "Spanien",
+      "home": "Rayo Vallecano",
+      "away": "UD Levante",
+      "channels": [
+        "DAZN"
+      ],
+      "groups": [
+        "dazn"
+      ],
+      "sources": [
+        {
+          "url": "https://fussballgucken.info/fussball-heute?date=2026-12-05",
+          "name": "fußballgucken.info – Tagesplan 2026-12-05"
+        },
+        {
+          "url": "https://fussballgucken.info/match/200078/la-liga-spanien/rayo-vallecano-ud-levante",
+          "name": "Übertragungsdetails"
+        },
+        {
+          "url": "https://www.laliga.com/laliga-easports/resultados/2026-27/jornada-15",
+          "name": "LALIGA – offizieller Spielplan des 15. Spieltags"
+        }
+      ],
+      "verifiedAt": "2026-12-02T11:13:37.869106+00:00"
+    },
+    "dataUpdated": "2026-12-02"
+  },
+  "2026-12-05|FC Villarreal|Real Sociedad": {
+    "path": "spiel/fc-villarreal-real-sociedad-2026-12-05",
+    "game": {
+      "date": "2026-12-05",
+      "time": "18:30",
+      "competition": "La Liga (Spanien)",
+      "country": "Spanien",
+      "home": "FC Villarreal",
+      "away": "Real Sociedad",
+      "channels": [
+        "DAZN"
+      ],
+      "groups": [
+        "dazn"
+      ],
+      "sources": [
+        {
+          "url": "https://fussballgucken.info/fussball-heute?date=2026-12-05",
+          "name": "fußballgucken.info – Tagesplan 2026-12-05"
+        },
+        {
+          "url": "https://fussballgucken.info/match/200080/la-liga-spanien/fc-villarreal-real-sociedad",
+          "name": "Übertragungsdetails"
+        },
+        {
+          "url": "https://www.laliga.com/laliga-easports/resultados/2026-27/jornada-15",
+          "name": "LALIGA – offizieller Spielplan des 15. Spieltags"
+        }
+      ],
+      "verifiedAt": "2026-12-02T11:13:51.870431+00:00"
+    },
+    "dataUpdated": "2026-12-02"
+  },
+  "2026-12-05|FC Barcelona|R.C. Celta de Vigo": {
+    "path": "spiel/fc-barcelona-r-c-celta-de-vigo-2026-12-05",
+    "game": {
+      "date": "2026-12-05",
+      "time": "21:00",
+      "competition": "La Liga (Spanien)",
+      "country": "Spanien",
+      "home": "FC Barcelona",
+      "away": "R.C. Celta de Vigo",
+      "channels": [
+        "DAZN"
+      ],
+      "groups": [
+        "dazn"
+      ],
+      "sources": [
+        {
+          "url": "https://fussballgucken.info/fussball-heute?date=2026-12-05",
+          "name": "fußballgucken.info – Tagesplan 2026-12-05"
+        },
+        {
+          "url": "https://fussballgucken.info/match/200074/la-liga-spanien/fc-barcelona-r-c-celta-de-vigo",
+          "name": "Übertragungsdetails"
+        },
+        {
+          "url": "https://www.laliga.com/laliga-easports/resultados/2026-27/jornada-15",
+          "name": "LALIGA – offizieller Spielplan des 15. Spieltags"
+        }
+      ],
+      "verifiedAt": "2026-12-02T11:14:11.435107+00:00"
+    },
+    "dataUpdated": "2026-12-02"
+  },
+  "2026-12-06|CA Osasuna|Elche C.F.": {
+    "path": "spiel/ca-osasuna-elche-c-f-2026-12-06",
+    "game": {
+      "date": "2026-12-06",
+      "time": "14:00",
+      "competition": "La Liga (Spanien)",
+      "country": "Spanien",
+      "home": "CA Osasuna",
+      "away": "Elche C.F.",
+      "channels": [
+        "DAZN"
+      ],
+      "groups": [
+        "dazn"
+      ],
+      "sources": [
+        {
+          "url": "https://fussballgucken.info/fussball-heute?date=2026-12-06",
+          "name": "fußballgucken.info – Tagesplan 2026-12-06"
+        },
+        {
+          "url": "https://fussballgucken.info/match/200076/la-liga-spanien/ca-osasuna-elche-c-f",
+          "name": "Übertragungsdetails"
+        },
+        {
+          "url": "https://www.laliga.com/laliga-easports/resultados/2026-27/jornada-15",
+          "name": "LALIGA – offizieller Spielplan des 15. Spieltags"
+        }
+      ],
+      "verifiedAt": "2026-12-02T11:13:14.188619+00:00"
+    },
+    "dataUpdated": "2026-12-02"
+  },
+  "2026-12-06|Athletic Bilbao|Real Madrid": {
+    "path": "spiel/athletic-bilbao-real-madrid-2026-12-06",
+    "game": {
+      "date": "2026-12-06",
+      "time": "16:15",
+      "competition": "La Liga (Spanien)",
+      "country": "Spanien",
+      "home": "Athletic Bilbao",
+      "away": "Real Madrid",
+      "channels": [
+        "DAZN"
+      ],
+      "groups": [
+        "dazn"
+      ],
+      "sources": [
+        {
+          "url": "https://fussballgucken.info/fussball-heute?date=2026-12-06",
+          "name": "fußballgucken.info – Tagesplan 2026-12-06"
+        },
+        {
+          "url": "https://fussballgucken.info/match/200072/la-liga-spanien/athletic-bilbao-real-madrid",
+          "name": "Übertragungsdetails"
+        },
+        {
+          "url": "https://www.laliga.com/laliga-easports/resultados/2026-27/jornada-15",
+          "name": "LALIGA – offizieller Spielplan des 15. Spieltags"
+        }
+      ],
+      "verifiedAt": "2026-12-02T11:13:37.997232+00:00"
+    },
+    "dataUpdated": "2026-12-02"
+  },
+  "2026-12-06|FC Getafe|FC Valencia": {
+    "path": "spiel/fc-getafe-fc-valencia-2026-12-06",
+    "game": {
+      "date": "2026-12-06",
+      "time": "18:30",
+      "competition": "La Liga (Spanien)",
+      "country": "Spanien",
+      "home": "FC Getafe",
+      "away": "FC Valencia",
+      "channels": [
+        "DAZN"
+      ],
+      "groups": [
+        "dazn"
+      ],
+      "sources": [
+        {
+          "url": "https://fussballgucken.info/fussball-heute?date=2026-12-06",
+          "name": "fußballgucken.info – Tagesplan 2026-12-06"
+        },
+        {
+          "url": "https://fussballgucken.info/match/200075/la-liga-spanien/fc-getafe-fc-valencia",
+          "name": "Übertragungsdetails"
+        },
+        {
+          "url": "https://www.laliga.com/laliga-easports/resultados/2026-27/jornada-15",
+          "name": "LALIGA – offizieller Spielplan des 15. Spieltags"
+        }
+      ],
+      "verifiedAt": "2026-12-02T11:13:52.151067+00:00"
+    },
+    "dataUpdated": "2026-12-02"
+  },
+  "2026-12-06|Atletico Madrid|Real Betis Balompié": {
+    "path": "spiel/atletico-madrid-real-betis-balompie-2026-12-06",
+    "game": {
+      "date": "2026-12-06",
+      "time": "21:00",
+      "competition": "La Liga (Spanien)",
+      "country": "Spanien",
+      "home": "Atletico Madrid",
+      "away": "Real Betis Balompié",
+      "channels": [
+        "DAZN"
+      ],
+      "groups": [
+        "dazn"
+      ],
+      "sources": [
+        {
+          "url": "https://fussballgucken.info/fussball-heute?date=2026-12-06",
+          "name": "fußballgucken.info – Tagesplan 2026-12-06"
+        },
+        {
+          "url": "https://fussballgucken.info/match/200073/la-liga-spanien/atletico-madrid-real-betis-balompie",
+          "name": "Übertragungsdetails"
+        },
+        {
+          "url": "https://www.laliga.com/laliga-easports/resultados/2026-27/jornada-15",
+          "name": "LALIGA – offizieller Spielplan des 15. Spieltags"
+        }
+      ],
+      "verifiedAt": "2026-12-02T11:13:58.676727+00:00"
+    },
+    "dataUpdated": "2026-12-02"
+  },
+  "2026-12-07|FC Sevilla|FC Malaga": {
+    "path": "spiel/fc-sevilla-fc-malaga-2026-12-07",
+    "game": {
+      "date": "2026-12-07",
+      "time": "21:00",
+      "competition": "La Liga (Spanien)",
+      "country": "Spanien",
+      "home": "FC Sevilla",
+      "away": "FC Malaga",
+      "channels": [
+        "DAZN"
+      ],
+      "groups": [
+        "dazn"
+      ],
+      "sources": [
+        {
+          "url": "https://fussballgucken.info/fussball-heute?date=2026-12-07",
+          "name": "fußballgucken.info – Tagesplan 2026-12-07"
+        },
+        {
+          "url": "https://fussballgucken.info/match/200079/la-liga-spanien/fc-sevilla-fc-malaga",
+          "name": "Übertragungsdetails"
+        },
+        {
+          "url": "https://www.laliga.com/laliga-easports/resultados/2026-27/jornada-15",
+          "name": "LALIGA – offizieller Spielplan des 15. Spieltags"
+        }
+      ],
+      "verifiedAt": "2026-12-02T11:14:18.231435+00:00"
+    },
+    "dataUpdated": "2026-12-02"
+  },
+  "2026-12-09|Rayo Vallecano|Athletic Bilbao": {
+    "path": "spiel/rayo-vallecano-athletic-bilbao-2026-12-09",
+    "game": {
+      "date": "2026-12-09",
+      "time": "20:00",
+      "competition": "La Liga (Spanien)",
+      "country": "Spanien",
+      "home": "Rayo Vallecano",
+      "away": "Athletic Bilbao",
+      "channels": [
+        "DAZN"
+      ],
+      "groups": [
+        "dazn"
+      ],
+      "sources": [
+        {
+          "url": "https://fussballgucken.info/fussball-heute?date=2026-12-09",
+          "name": "fußballgucken.info – Tagesplan 2026-12-09"
+        },
+        {
+          "url": "https://fussballgucken.info/match/194782/la-liga-spanien/rayo-vallecano-athletic-bilbao",
+          "name": "Übertragungsdetails"
+        }
+      ],
+      "verifiedAt": "2026-12-02T11:14:30.455008+00:00"
     },
     "dataUpdated": "2026-12-02"
   }
