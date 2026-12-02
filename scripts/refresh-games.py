@@ -810,6 +810,10 @@ AUSTRIAN_WOMEN_TEAM_NAMES = {
     'SK Rapid Wien ♀': 'SK Rapid ♀',
 }
 POSTPONED_FIXTURES = {
+    # https://www.vfb-oldenburg.de/artikel/117101/pokalspiel-faellt-aus
+    # Date-scoped exclusion: the replacement date has not been announced.
+    ('2026-12-02', 'https://fussballgucken.info/match/198724/landespokal-niederrhein/vfb-oldenburg-tsv-havelse'),
+    ('2026-12-02', 'https://fussballgucken.info/match/198724/landespokal-niedersachsen/vfb-oldenburg-tsv-havelse'),
     # https://www.fussball.de/spiel/eimsbuetteler-tv-fc-eintracht-norderstedt/-/spiel/031D409KTO000000VS5489BTVUS470OH
     ('2026-11-28', 'https://fussballgucken.info/match/198738/regionalliga-nord/eimsbuetteler-tv-eintracht-norderstedt'),
     # https://weiche-liga.de/
