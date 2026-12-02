@@ -301,6 +301,8 @@ VERIFIED_BROADCASTS = {
 
 # Match-specific listings contradicted by official broadcaster information.
 EXCLUDED_BROADCASTS = {
+    # DFB explicitly limits this match to its paid app, excluding linear carriage.
+    ('2026-12-04', 'https://fussballgucken.info/match/199540/u19-em-frauen/niederlande-frauen-u19-deutschland-frauen-u19'): {'DFB.TV', 'DAZN'},
     # UEFA and Sky confirm German CL rights belong to DAZN/Prime, not Sky Sport 4.
     # https://www.sky.de/sport/fussball/uefa-champions-league
     ('2026-11-24', 'https://fussballgucken.info/match/192208/uefa-champions-league/feyenoord-rotterdam-fc-porto'): {'Sky Sport 4'},
