@@ -1122,6 +1122,32 @@ VERIFIED_ADDITIONAL_FIXTURES += [{'date': '2026-12-06',
   'channelLinks': {'Mediengruppe Mitteldeutschland': 'https://mediathek.mediengruppe-mitteldeutschland.de/event/85822/sv-eintracht-leipzig-sud-1-fc-magdeburg'}}]
 
 
+# RTL+ event pages confirm these December 10 streams before the schedule source.
+# Provider event times include pre-match coverage; DFL confirms the kickoff times.
+VERIFIED_ADDITIONAL_FIXTURES += [
+    dict(date='2026-12-10', time='18:45', competition='UEFA Conference League',
+         country='International', home='SC Freiburg', away='Panathinaikos Athen',
+         channels=['RTL+'],
+         channelLinks={'RTL+': 'https://plus.rtl.de/rtlplus-root/sc-freiburg-panathinaikos-athen-rtl-f_248'},
+         sources=[
+             {'url': 'https://plus.rtl.de/rtlplus-root/sc-freiburg-panathinaikos-athen-rtl-f_248',
+              'name': 'RTL+ – bestätigter Livestream am 10. Dezember'},
+             {'url': 'https://media.bundesliga-gruppe.de/sites/3/2026/11/6dGjDeP9_BL_Spieltage-12-18_barrierefrei.pdf',
+              'name': 'DFL – offizielle Anstoßzeit 18:45 Uhr'},
+         ]),
+    dict(date='2026-12-10', time='21:00', competition='UEFA Europa League',
+         country='International', home='Bayer Leverkusen', away='Besiktas Istanbul',
+         channels=['RTL+'],
+         channelLinks={'RTL+': 'https://plus.rtl.de/rtlplus-root/bayer-leverkusen-besiktas-istanbul-rtl-f_253'},
+         sources=[
+             {'url': 'https://plus.rtl.de/rtlplus-root/bayer-leverkusen-besiktas-istanbul-rtl-f_253',
+              'name': 'RTL+ – bestätigter Livestream am 10. Dezember'},
+             {'url': 'https://media.bundesliga-gruppe.de/sites/3/2026/11/6dGjDeP9_BL_Spieltage-12-18_barrierefrei.pdf',
+              'name': 'DFL – offizielle Anstoßzeit 21 Uhr'},
+         ]),
+]
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--today')
