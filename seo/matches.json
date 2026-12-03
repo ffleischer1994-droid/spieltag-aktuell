@@ -7564,18 +7564,11 @@
       "away": "Corinthians Sao Paulo",
       "channels": [
         "blue Sport (CH)",
-        "Sportdigital Fussball",
         "Sportdigital.de (Livestream)",
-        "Sportdigital+",
-        "Sportdigital Fussball (MagentaSport)",
-        "Sportdigital Fussball (MagentaTV)",
-        "Sportdigital Fussball (via DAZN)",
-        "Sportdigital Fussball HD (Sky)"
+        "Sportdigital+"
       ],
       "groups": [
-        "other",
-        "dazn",
-        "sky"
+        "other"
       ],
       "sources": [
         {
@@ -7585,9 +7578,13 @@
         {
           "url": "https://fussballgucken.info/match/199422/campeonato-brasileiro-serie-a-brasilien/clube-do-remo-corinthians-sao-paulo",
           "name": "Übertragungsdetails"
+        },
+        {
+          "url": "https://start.sportdigital.de/tvprogramm",
+          "name": "Sportdigital-EPG: Gremio gegen Mirassol am 3. Dezember live im linearen Programm; Remo gegen Corinthians im separaten Stream"
         }
       ],
-      "verifiedAt": "2026-12-03T22:08:16.715281+00:00"
+      "verifiedAt": "2026-12-03T22:33:59.658129+00:00"
     },
     "dataUpdated": "2026-12-03"
   },
@@ -12451,11 +12448,18 @@
       "home": "Gremio Porto Alegre",
       "away": "Mirassol FC",
       "channels": [
+        "Sportdigital Fussball",
         "Sportdigital.de (Livestream)",
-        "Sportdigital+"
+        "Sportdigital+",
+        "Sportdigital Fussball (MagentaSport)",
+        "Sportdigital Fussball (MagentaTV)",
+        "Sportdigital Fussball (via DAZN)",
+        "Sportdigital Fussball HD (Sky)"
       ],
       "groups": [
-        "other"
+        "other",
+        "dazn",
+        "sky"
       ],
       "sources": [
         {
@@ -12465,9 +12469,13 @@
         {
           "url": "https://fussballgucken.info/match/199419/campeonato-brasileiro-serie-a-brasilien/gremio-porto-alegre-mirassol-fc",
           "name": "Übertragungsdetails"
+        },
+        {
+          "url": "https://start.sportdigital.de/tvprogramm",
+          "name": "Sportdigital-EPG: Gremio gegen Mirassol am 3. Dezember live im linearen Programm; Remo gegen Corinthians im separaten Stream"
         }
       ],
-      "verifiedAt": "2026-12-03T22:08:16.697521+00:00"
+      "verifiedAt": "2026-12-03T22:33:59.683654+00:00"
     },
     "dataUpdated": "2026-12-03"
   },
@@ -16695,6 +16703,48 @@
         }
       ],
       "verifiedAt": "2026-12-03T22:08:22.918768+00:00"
+    },
+    "dataUpdated": "2026-12-03"
+  },
+  "2026-12-05|Niederlande ♀|Slowenien ♀": {
+    "path": "spiel/niederlande-frauen-slowenien-frauen-2026-12-05",
+    "game": {
+      "date": "2026-12-05",
+      "time": "18:00",
+      "competition": "WM-Qualifikation (Frauen, Playoffs)",
+      "country": "International",
+      "home": "Niederlande ♀",
+      "away": "Slowenien ♀",
+      "channels": [
+        "Sportdigital.de (Livestream)",
+        "Sportdigital+",
+        "Sportdigital1+"
+      ],
+      "groups": [
+        "other"
+      ],
+      "sources": [
+        {
+          "url": "https://fussballgucken.info/fussball-heute?date=2026-12-05",
+          "name": "fußballgucken.info – Tagesplan 2026-12-05"
+        },
+        {
+          "url": "https://fussballgucken.info/match/200152/wm-2027-frauen/niederlande-frauen-slowenien-frauen",
+          "name": "Übertragungsdetails"
+        },
+        {
+          "url": "https://start.sportdigital.de/mediathek/37075/Niederlande%2BF%2B-%2BSlowenien%2BF",
+          "name": "Sportdigital: bestätigte Videoübertragung der WM-Qualifikationsplayoffs; Anstoß nach KNVB um 18 Uhr"
+        },
+        {
+          "url": "https://www.onsoranje.nl/teams/207834/programma",
+          "name": "KNVB: WM-Qualifikationsplayoffs am 5. Dezember um 18 Uhr"
+        }
+      ],
+      "verifiedAt": "2026-12-03T22:35:05.679658+00:00",
+      "channelLinks": {
+        "Sportdigital+": "https://start.sportdigital.de/mediathek/37075/Niederlande%2BF%2B-%2BSlowenien%2BF"
+      }
     },
     "dataUpdated": "2026-12-03"
   }
