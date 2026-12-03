@@ -345,7 +345,22 @@ EXCLUDED_BROADCASTS = {
 
 
 # Confirmed fixtures not yet present in the daily listing.
-VERIFIED_ADDITIONAL_FIXTURES = [{
+VERIFIED_ADDITIONAL_FIXTURES = [
+{'date': '2026-12-05',
+ 'time': '14:00',
+ 'competition': 'Regionalliga Nordost',
+ 'country': 'Deutschland',
+ 'home': 'FC Rot-Weiß Erfurt',
+ 'away': 'Hallescher FC',
+ 'channels': ['MDR', 'MDR (Livestream)'],
+ 'channelLinks': {'MDR (Livestream)': 'https://www.mdr.de/video/livestreams/sachsen-anhalt'},
+ 'sources': [{'url': 'https://www.mdr.de/sport/livestreams',
+              'name': 'MDR: bestätigte Liveübertragung im TV und Livestream am 5. Dezember um 14 Uhr'},
+             {'url': 'https://www.mdr.de/presse/programmpressedienst/aenderung-fs-954.pdf',
+              'name': 'MDR-Programmänderung: Fußball live am 5. Dezember 2026 um 14 Uhr'},
+             {'url': 'https://m.rot-weiss-erfurt.de/Aktuelles/Aktuelle-News/Spieltagsinformationen-zum-Heimspiel-gegen-den-Halleschen-FC.html',
+              'name': 'FC Rot-Weiß Erfurt: bestätigter Anstoß am 5. Dezember um 14 Uhr'}]},
+{
     'date': '2026-12-05', 'time': '13:00',
     'competition': 'Verbandsliga Sachsen-Anhalt', 'country': 'Deutschland',
     'home': 'SV Blau-Weiß Zorbau', 'away': 'VfB Ottersleben',
