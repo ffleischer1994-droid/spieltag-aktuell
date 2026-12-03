@@ -137,6 +137,31 @@ VERIFIED_COMPETITIONS = {
 
 # Researched video coverage missing from the listing; date-scoped and sourced.
 VERIFIED_BROADCASTS = {
+    ('2026-12-05', 'https://fussballgucken.info/match/193670/premier-league-england/afc-bournemouth-hull-city-afc'): {
+        'channels': ['Sky Sport Premier League (Goal Rush-Konferenz)'],
+        'url': 'https://www.sky.de/sport/fussball/premier-league/sendeplan',
+        'name': 'Sky: Goal-Rush-Konferenz am 5. Dezember; Manchester United gegen Coventry als Hauptspiel, Bournemouth gegen Hull separat auf Sky Sport Mix',
+    },
+    ('2026-12-05', 'https://fussballgucken.info/match/193671/premier-league-england/aston-villa-crystal-palace'): {
+        'channels': ['Sky Sport Premier League (Goal Rush-Konferenz)'],
+        'url': 'https://www.sky.de/sport/fussball/premier-league/sendeplan',
+        'name': 'Sky: Goal-Rush-Konferenz am 5. Dezember; Manchester United gegen Coventry als Hauptspiel, Bournemouth gegen Hull separat auf Sky Sport Mix',
+    },
+    ('2026-12-05', 'https://fussballgucken.info/match/193675/premier-league-england/leeds-united-ipswich-town'): {
+        'channels': ['Sky Sport Premier League (Goal Rush-Konferenz)'],
+        'url': 'https://www.sky.de/sport/fussball/premier-league/sendeplan',
+        'name': 'Sky: Goal-Rush-Konferenz am 5. Dezember; Manchester United gegen Coventry als Hauptspiel, Bournemouth gegen Hull separat auf Sky Sport Mix',
+    },
+    ('2026-12-05', 'https://fussballgucken.info/match/193676/premier-league-england/manchester-united-coventry-city'): {
+        'channels': ['Sky Sport Premier League (Goal Rush, Hauptspiel)'],
+        'url': 'https://www.sky.de/sport/fussball/premier-league/sendeplan',
+        'name': 'Sky: Goal-Rush-Konferenz am 5. Dezember; Manchester United gegen Coventry als Hauptspiel, Bournemouth gegen Hull separat auf Sky Sport Mix',
+    },
+    ('2026-12-06', 'https://fussballgucken.info/match/193677/premier-league-england/newcastle-united-afc-sunderland'): {
+        'channels': ['Sky Sport Premier League'],
+        'url': 'https://www.sky.de/sport/fussball/premier-league/sendeplan',
+        'name': 'Sky: Newcastle gegen Sunderland am 6. Dezember live auf Sky Sport Premier League',
+    },
     ('2026-12-04', 'https://fussballgucken.info/match/199540/u19-em-frauen/niederlande-frauen-u19-deutschland-frauen-u19'): {
         'channels': ['DFB.TV+'],
         'url': 'https://www.dfb.de/news/dfbtv-frauen-nationalmannschaften-machen-das-programm',
@@ -301,6 +326,11 @@ VERIFIED_BROADCASTS = {
 
 # Match-specific listings contradicted by official broadcaster information.
 EXCLUDED_BROADCASTS = {
+    # These simultaneous fixtures are covered in Goal Rush, not four full live games.
+    ('2026-12-05', 'https://fussballgucken.info/match/193670/premier-league-england/afc-bournemouth-hull-city-afc'): {'Sky Sport Premier League'},
+    ('2026-12-05', 'https://fussballgucken.info/match/193671/premier-league-england/aston-villa-crystal-palace'): {'Sky Sport Premier League'},
+    ('2026-12-05', 'https://fussballgucken.info/match/193675/premier-league-england/leeds-united-ipswich-town'): {'Sky Sport Premier League'},
+    ('2026-12-05', 'https://fussballgucken.info/match/193676/premier-league-england/manchester-united-coventry-city'): {'Sky Sport Premier League'},
     # DFB explicitly limits this match to its paid app, excluding linear carriage.
     ('2026-12-04', 'https://fussballgucken.info/match/199540/u19-em-frauen/niederlande-frauen-u19-deutschland-frauen-u19'): {'DFB.TV', 'DAZN'},
     # UEFA and Sky confirm German CL rights belong to DAZN/Prime, not Sky Sport 4.
