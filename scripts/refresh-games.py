@@ -28,6 +28,7 @@ DAZN_REGION_LINKS = {
 
 # Official fixture confirmation takes precedence over a conflicting listing time.
 VERIFIED_KICKOFFS = {
+    'https://fussballgucken.info/match/200152/wm-2027-frauen/niederlande-frauen-slowenien-frauen': ('2026-12-05', '18:00', 'https://www.onsoranje.nl/teams/207834/programma'),
     'https://fussballgucken.info/match/196210/frauen-regionalliga-west/borussia-dortmund-frauen-bayer-leverkusen-frauen-u23': (
         '2026-12-06', '12:30', 'https://www.bvb.de/de/de/aktuelles/news/news.html/Alle-BVB-Uebertragungen-auf-einen-Blick.html'),
     'https://fussballgucken.info/match/193673/premier-league-england/fc-chelsea-fc-liverpool': (
@@ -105,6 +106,7 @@ AFCON_QUALIFIER_SCHEDULE = 'https://www.cafonline.com/afcon2025/news/crucial-mat
 
 # Official competition labels for listings that conflate qualifiers and finals.
 VERIFIED_COMPETITIONS = {
+    ('2026-12-05', 'https://fussballgucken.info/match/200152/wm-2027-frauen/niederlande-frauen-slowenien-frauen'): ('WM-Qualifikation (Frauen, Playoffs)', 'https://www.onsoranje.nl/teams/207834/programma'),
     ('2026-12-02', 'https://fussballgucken.info/match/198724/landespokal-niederrhein/vfb-oldenburg-tsv-havelse'): (
         'Landespokal Niedersachsen', 'https://www.fussball.de/mannschaft/vfb-oldenburg-vfb-oldenburg-niedersachsen/-/saison/2627/team-id/011MIB9PBS000000VTVG0001VTR8C1K7'),
     ('2026-11-28', 'https://fussballgucken.info/match/199522/u19-em-frauen/deutschland-frauen-u19-slowenien-frauen-u19'): (
@@ -137,6 +139,11 @@ VERIFIED_COMPETITIONS = {
 
 # Researched video coverage missing from the listing; date-scoped and sourced.
 VERIFIED_BROADCASTS = {
+    ('2026-12-05', 'https://fussballgucken.info/match/200152/wm-2027-frauen/niederlande-frauen-slowenien-frauen'): {'channels': ['Sportdigital1+', 'Sportdigital+', 'Sportdigital.de (Livestream)'],
+ 'url': 'https://start.sportdigital.de/mediathek/37075/Niederlande%2BF%2B-%2BSlowenien%2BF',
+ 'name': 'Sportdigital: bestätigte Videoübertragung der WM-Qualifikationsplayoffs; Anstoß nach KNVB um 18 '
+         'Uhr',
+ 'channelLinks': {'Sportdigital+': 'https://start.sportdigital.de/mediathek/37075/Niederlande%2BF%2B-%2BSlowenien%2BF'}},
     ('2026-12-05', 'https://fussballgucken.info/match/193670/premier-league-england/afc-bournemouth-hull-city-afc'): {
         'channels': ['Sky Sport Premier League (Goal Rush-Konferenz)'],
         'url': 'https://www.sky.de/sport/fussball/premier-league/sendeplan',
