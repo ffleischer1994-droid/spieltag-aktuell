@@ -5924,7 +5924,9 @@
     "away": "Real Madrid",
     "channels": [
       "blue Sport (CH)",
-      "DAZN"
+      "TV8 (IT)",
+      "DAZN",
+      "TV8 (IT, Livestream)"
     ],
     "groups": [
       "other",
@@ -5940,7 +5942,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-02T18:15:28.918957+00:00"
+    "verifiedAt": "2026-12-03T05:55:12.881208+00:00"
   },
   {
     "date": "2026-12-09",
@@ -6424,10 +6426,15 @@
     "away": "Besiktas Istanbul",
     "channels": [
       "blue Sport (CH)",
-      "RTL+"
+      "RTL",
+      "RTL+",
+      "RTL+ (MagentaTV)",
+      "RTL+ (Sky Q)"
     ],
     "groups": [
-      "other"
+      "other",
+      "free",
+      "sky"
     ],
     "sources": [
       {
@@ -6447,7 +6454,7 @@
         "name": "DFL – offizielle Anstoßzeit 21 Uhr"
       }
     ],
-    "verifiedAt": "2026-12-02T23:51:21.780631+00:00",
+    "verifiedAt": "2026-12-03T05:55:54.624907+00:00",
     "channelLinks": {
       "RTL+": "https://plus.rtl.de/rtlplus-root/bayer-leverkusen-besiktas-istanbul-rtl-f_253"
     }
