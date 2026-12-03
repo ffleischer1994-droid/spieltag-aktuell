@@ -957,6 +957,8 @@ def channels_from(element):
             label += ' (IT)'
         elif label in {'TV8 (Livestream)', 'Cielo (Livestream)'}:
             label = label.replace(' (Livestream)', ' (IT, Livestream)')
+        if a.get('href') == '/sender/canal-plus': label = 'CANAL+ (AT)'
+        elif a.get('href') == '/sender/canal-plus-livestream': label = 'CANAL+ (AT, Livestream)'
         if label.startswith('DAZN'): label = DAZN_REGION_LABELS.get(label, 'DAZN')
         elif label.startswith('MagentaSport'): label = 'MagentaSport'
         elif label.startswith('OneFootball'): label = 'OneFootball'

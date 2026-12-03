@@ -20,6 +20,12 @@ class CoverageTests(unittest.TestCase):
   self.assertEqual(channels,['DAZN (AT)','DAZN (CH)'])
   self.assertEqual(refresh.groups_for(channels),['other'])
 
+ def test_canal_austria_keeps_region_and_video_variants(self):
+  soup=BeautifulSoup('<ul><li><a href="/sender/canal-plus">CANAL+</a></li><li><a href="/sender/canal-plus-livestream">CANAL+ (Livestream)</a></li></ul>',"html.parser")
+  channels=refresh.channels_from(soup)
+  self.assertEqual(channels,['CANAL+ (AT)','CANAL+ (AT, Livestream)'])
+  self.assertEqual(refresh.groups_for(channels),['other'])
+
  def test_nitro_free_tv_does_not_make_rtl_plus_free(self):
   self.assertEqual(refresh.groups_for(['NITRO']),['free'])
   self.assertEqual(refresh.groups_for(['NITRO (via RTL+)','RTL+']),['other'])

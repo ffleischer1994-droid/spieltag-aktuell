@@ -5980,6 +5980,8 @@
     "away": "Fenerbahçe Istanbul",
     "channels": [
       "blue Sport (CH)",
+      "CANAL+ (AT)",
+      "CANAL+ (AT, Livestream)",
       "DAZN"
     ],
     "groups": [
@@ -5994,9 +5996,13 @@
       {
         "url": "https://fussballgucken.info/match/192235/uefa-champions-league/linzer-ask-fenerbahce-istanbul",
         "name": "Übertragungsdetails"
+      },
+      {
+        "url": "https://www.canalplus.at/sport/fussball/uefa-champions-league/teams/lask-linz/",
+        "name": "CANAL+ Österreich – bestätigtes Liveprogramm"
       }
     ],
-    "verifiedAt": "2026-12-02T18:15:28.789450+00:00"
+    "verifiedAt": "2026-12-03T13:37:59.523140+00:00"
   },
   {
     "date": "2026-12-09",
@@ -6087,7 +6093,9 @@
     "home": "AZ Alkmaar",
     "away": "SK Sturm Graz",
     "channels": [
-      "blue Sport (CH)"
+      "blue Sport (CH)",
+      "CANAL+ (AT)",
+      "CANAL+ (AT, Livestream)"
     ],
     "groups": [
       "other"
@@ -6100,9 +6108,13 @@
       {
         "url": "https://fussballgucken.info/match/192724/uefa-europa-league/az-alkmaar-sk-sturm-graz",
         "name": "Übertragungsdetails"
+      },
+      {
+        "url": "https://www.canalplus.at/sport/fussball/uefa-europa-league/teams/sturm-graz/",
+        "name": "CANAL+ Österreich – bestätigtes Liveprogramm"
       }
     ],
-    "verifiedAt": "2026-12-02T23:51:16.386834+00:00"
+    "verifiedAt": "2026-12-03T13:38:32.017098+00:00"
   },
   {
     "date": "2026-12-10",
