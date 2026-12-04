@@ -26,6 +26,13 @@ class CoverageTests(unittest.TestCase):
   self.assertEqual(channels,['CANAL+ (AT)','CANAL+ (AT, Livestream)'])
   self.assertEqual(refresh.groups_for(channels),['other'])
 
+ def test_regional_sky_qualifiers_do_not_enable_german_sky(self):
+  for channel in ['Sky Sport Austria 1 (AT, Konferenz)', 'Sky (CH, Livestream)', 'WOW (AT)']:
+   with self.subTest(channel=channel):
+    self.assertEqual(refresh.groups_for([channel]),['other'])
+    self.assertEqual(refresh.groups_for([channel,'Sky Sport Premier League']),['other','sky'])
+  self.assertEqual(refresh.groups_for(['DAZN','Sky Sport Austria 1 (AT, Konferenz)']),['dazn','other'])
+
  def test_nitro_free_tv_does_not_make_rtl_plus_free(self):
   self.assertEqual(refresh.groups_for(['NITRO']),['free'])
   self.assertEqual(refresh.groups_for(['NITRO (via RTL+)','RTL+']),['other'])

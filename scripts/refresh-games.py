@@ -1104,7 +1104,7 @@ def groups_for(channels):
     groups = []
     for c in channels:
         if 'DAZN' in c and c not in DAZN_REGION_LINKS: group = 'dazn'
-        elif re.search(r'Sky|WOW', c, re.I) and '(AT)' not in c and '(CH)' not in c: group = 'sky'
+        elif re.search(r'Sky|WOW', c, re.I) and not re.search(r'\((?:AT|CH)(?:,|\))', c): group = 'sky'
         elif 'Prime' in c: group = 'prime'
         elif c in {'NITRO', 'Pluto TV', 'DynamoTV (YouTube)', 'Greuther Fürth (YouTube)', 'HSV (YouTube)', 'FCEnergieTV (YouTube)', 'Baller League UK (YouTube)'}: group = 'free'
         # Only explicit German public/free services, never infer from OneFootball.
