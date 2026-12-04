@@ -930,6 +930,10 @@ AUSTRIAN_WOMEN_TEAM_NAMES = {
     'SK Rapid Wien ♀': 'SK Rapid ♀',
 }
 POSTPONED_FIXTURES = {
+    # https://www.firstviennafc.at/news/2026-12-03/vienna-auswaertsspiel-in-kapfenberg-abgesagt.html
+    # https://sport.orf.at/stories/3165781/
+    # Unplayable pitch; no replacement date confirmed. Ignore stale TV listings.
+    ('2026-12-04', 'https://fussballgucken.info/match/199225/2-liga-oesterreich/ksv-1919-first-vienna-fc-1894'),
     # https://www.vfb-oldenburg.de/artikel/117101/pokalspiel-faellt-aus
     # Date-scoped exclusion: the replacement date has not been announced.
     ('2026-12-02', 'https://fussballgucken.info/match/198724/landespokal-niederrhein/vfb-oldenburg-tsv-havelse'),
