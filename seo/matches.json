@@ -1,66 +1,4 @@
 {
-  "2026-11-27|Rumänien (U17)|Kamerun (U17)": {
-    "path": "spiel/rumaenien-u17-kamerun-u17-2026-11-27",
-    "game": {
-      "date": "2026-11-27",
-      "time": "17:00",
-      "competition": "U17-WM",
-      "country": "International",
-      "home": "Rumänien (U17)",
-      "away": "Kamerun (U17)",
-      "channels": [
-        "DAZN",
-        "FIFA+"
-      ],
-      "groups": [
-        "dazn",
-        "free"
-      ],
-      "sources": [
-        {
-          "url": "https://fussballgucken.info/fussball-heute?date=2026-11-27",
-          "name": "fußballgucken.info – Tagesplan 2026-11-27"
-        },
-        {
-          "url": "https://fussballgucken.info/match/199054/u17-wm/rumaenien-u17-kamerun-u17",
-          "name": "Übertragungsdetails"
-        }
-      ],
-      "verifiedAt": "2026-11-27T13:48:13.858466+00:00"
-    },
-    "dataUpdated": "2026-11-27"
-  },
-  "2026-11-27|Venezuela (U17)|Mexiko (U17)": {
-    "path": "spiel/venezuela-u17-mexiko-u17-2026-11-27",
-    "game": {
-      "date": "2026-11-27",
-      "time": "17:00",
-      "competition": "U17-WM",
-      "country": "International",
-      "home": "Venezuela (U17)",
-      "away": "Mexiko (U17)",
-      "channels": [
-        "DAZN",
-        "FIFA+"
-      ],
-      "groups": [
-        "dazn",
-        "free"
-      ],
-      "sources": [
-        {
-          "url": "https://fussballgucken.info/fussball-heute?date=2026-11-27",
-          "name": "fußballgucken.info – Tagesplan 2026-11-27"
-        },
-        {
-          "url": "https://fussballgucken.info/match/199051/u17-wm/venezuela-u17-mexiko-u17",
-          "name": "Übertragungsdetails"
-        }
-      ],
-      "verifiedAt": "2026-11-27T13:48:13.899980+00:00"
-    },
-    "dataUpdated": "2026-11-27"
-  },
   "2026-11-27|1. FC Heidenheim 1846|1. FC Nürnberg": {
     "path": "spiel/1-fc-heidenheim-1846-1-fc-nuernberg-2026-11-27",
     "game": {
@@ -6771,35 +6709,6 @@
     },
     "dataUpdated": "2026-11-29"
   },
-  "2026-11-27|Pyramids FC|MAS Fes": {
-    "path": "spiel/pyramids-fc-mas-fes-2026-11-27",
-    "game": {
-      "date": "2026-11-27",
-      "time": "17:00",
-      "competition": "CAF Champions League",
-      "country": "International",
-      "home": "Pyramids FC",
-      "away": "MAS Fes",
-      "channels": [
-        "DAZN"
-      ],
-      "groups": [
-        "dazn"
-      ],
-      "sources": [
-        {
-          "url": "https://fussballgucken.info/fussball-heute?date=2026-11-27",
-          "name": "fußballgucken.info – Tagesplan 2026-11-27"
-        },
-        {
-          "url": "https://fussballgucken.info/match/199756/caf-champions-league/pyramids-fc-mas-fes",
-          "name": "Übertragungsdetails"
-        }
-      ],
-      "verifiedAt": "2026-11-27T13:48:13.879613+00:00"
-    },
-    "dataUpdated": "2026-11-27"
-  },
   "2026-11-30|Benfica Lissabon|FC Famalicao": {
     "path": "spiel/benfica-lissabon-fc-famalicao-2026-11-30",
     "game": {
@@ -8864,6 +8773,7 @@
       "channels": [
         "blue Sport (CH)",
         "Sportdigital Fussball",
+        "OneFootball",
         "Sportdigital.de (Livestream)",
         "Sportdigital+",
         "Sportdigital Fussball (MagentaSport)",
@@ -8886,7 +8796,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-04T11:33:14.323925+00:00"
+      "verifiedAt": "2026-12-04T19:22:02.260247+00:00"
     },
     "dataUpdated": "2026-12-04"
   },
@@ -9310,6 +9220,7 @@
         "blue Sport (CH)",
         "Sportdigital Fussball",
         "DAZN",
+        "OneFootball",
         "Sportdigital.de (Livestream)",
         "Sportdigital+",
         "Sportdigital Fussball (MagentaSport)",
@@ -9332,7 +9243,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-04T11:33:16.296506+00:00"
+      "verifiedAt": "2026-12-04T19:22:19.130069+00:00"
     },
     "dataUpdated": "2026-12-04"
   },
@@ -10608,6 +10519,7 @@
       "channels": [
         "blue Sport (CH)",
         "Sportdigital Fussball",
+        "OneFootball",
         "Sportdigital.de (Livestream)",
         "Sportdigital+",
         "Sportdigital Fussball (MagentaSport)",
@@ -10630,7 +10542,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-04T11:33:15.390119+00:00"
+      "verifiedAt": "2026-12-04T19:22:07.710336+00:00"
     },
     "dataUpdated": "2026-12-04"
   },
@@ -11860,6 +11772,7 @@
       "channels": [
         "blue Sport (CH)",
         "Sportdigital Fussball",
+        "OneFootball",
         "Sportdigital.de (Livestream)",
         "Sportdigital+",
         "Sportdigital Fussball (MagentaSport)",
@@ -11882,7 +11795,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-04T11:33:20.189939+00:00"
+      "verifiedAt": "2026-12-04T19:22:48.022120+00:00"
     },
     "dataUpdated": "2026-12-04"
   },
@@ -15837,6 +15750,7 @@
       "home": "CD Nacional Funchal",
       "away": "Benfica Lissabon",
       "channels": [
+        "OneFootball",
         "Sportdigital.de (Livestream)",
         "Sportdigital+"
       ],
@@ -15853,7 +15767,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-04T11:33:14.177413+00:00"
+      "verifiedAt": "2026-12-04T19:21:56.145534+00:00"
     },
     "dataUpdated": "2026-12-04"
   },
@@ -15867,6 +15781,7 @@
       "home": "CD Santa Clara",
       "away": "FC Porto",
       "channels": [
+        "OneFootball",
         "Sportdigital.de (Livestream)",
         "Sportdigital+"
       ],
@@ -15883,7 +15798,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-04T11:33:15.852188+00:00"
+      "verifiedAt": "2026-12-04T19:22:13.274126+00:00"
     },
     "dataUpdated": "2026-12-04"
   },
@@ -16057,6 +15972,7 @@
       "channels": [
         "blue Sport (CH)",
         "Sportdigital Fussball",
+        "OneFootball",
         "Sportdigital.de (Livestream)",
         "Sportdigital+",
         "Sportdigital Fussball (MagentaSport)",
@@ -16079,7 +15995,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-04T11:33:18.790497+00:00"
+      "verifiedAt": "2026-12-04T19:22:36.404202+00:00"
     },
     "dataUpdated": "2026-12-04"
   },
@@ -16095,6 +16011,7 @@
       "channels": [
         "blue Sport (CH)",
         "Sportdigital Fussball",
+        "OneFootball",
         "Sportdigital.de (Livestream)",
         "Sportdigital+",
         "Sportdigital Fussball (MagentaSport)",
@@ -16117,7 +16034,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-04T11:33:19.493992+00:00"
+      "verifiedAt": "2026-12-04T19:22:42.144953+00:00"
     },
     "dataUpdated": "2026-12-04"
   },
@@ -16309,6 +16226,7 @@
       "channels": [
         "blue Sport (CH)",
         "Sportdigital Fussball",
+        "OneFootball",
         "Sportdigital.de (Livestream)",
         "Sportdigital+",
         "Sportdigital Fussball (MagentaSport)",
@@ -16331,7 +16249,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-04T11:33:25.189291+00:00"
+      "verifiedAt": "2026-12-04T19:23:22.031178+00:00"
     },
     "dataUpdated": "2026-12-04"
   },
@@ -16754,6 +16672,7 @@
       "away": "FC Arsenal WFC ♀",
       "channels": [
         "Sportdigital1+",
+        "OneFootball",
         "Sportdigital1+ (Livestream)",
         "Sportdigital+",
         "Sportdigital1+ HD (MagentaTV)",
@@ -16773,7 +16692,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-04T11:33:27.150677+00:00"
+      "verifiedAt": "2026-12-04T19:23:38.878872+00:00"
     },
     "dataUpdated": "2026-12-04"
   },
@@ -16922,6 +16841,7 @@
       "channels": [
         "blue Sport (CH)",
         "Sportdigital Fussball",
+        "OneFootball",
         "Sportdigital.de (Livestream)",
         "Sportdigital+",
         "Sportdigital Fussball (MagentaSport)",
@@ -16944,7 +16864,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-04T11:33:27.709834+00:00"
+      "verifiedAt": "2026-12-04T19:23:44.773192+00:00"
     },
     "dataUpdated": "2026-12-04"
   },
