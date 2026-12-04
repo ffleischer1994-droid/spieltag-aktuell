@@ -1,191 +1,4 @@
 {
-  "2026-11-27|BFC Dynamo|FC Rot-Weiß Erfurt": {
-    "path": "spiel/bfc-dynamo-fc-rot-weiss-erfurt-2026-11-27",
-    "game": {
-      "date": "2026-11-27",
-      "time": "19:00",
-      "competition": "Regionalliga Nordost",
-      "country": "Deutschland",
-      "home": "BFC Dynamo",
-      "away": "FC Rot-Weiß Erfurt",
-      "channels": [
-        "FUNKE Medien Thüringen",
-        "Mediengruppe Mitteldeutschland"
-      ],
-      "groups": [
-        "other"
-      ],
-      "sources": [
-        {
-          "url": "https://fussballgucken.info/fussball-heute?date=2026-11-27",
-          "name": "fußballgucken.info – Tagesplan 2026-11-27"
-        },
-        {
-          "url": "https://fussballgucken.info/match/197289/regionalliga-nordost/bfc-dynamo-fc-rot-weiss-erfurt",
-          "name": "Übertragungsdetails"
-        },
-        {
-          "url": "https://www.thueringer-allgemeine.de/sport/article404402473/fussball-regionalliga-nordost-im-livestream.html",
-          "name": "FUNKE Medien Thüringen: BFC Dynamo gegen Rot-Weiß Erfurt am 27. November im kostenpflichtigen Livestream"
-        }
-      ],
-      "verifiedAt": "2026-11-27T18:47:46.419304+00:00",
-      "channelLinks": {
-        "FUNKE Medien Thüringen": "https://www.thueringer-allgemeine.de/sport/article404402473/fussball-regionalliga-nordost-im-livestream.html"
-      }
-    },
-    "dataUpdated": "2026-11-27"
-  },
-  "2026-11-27|Hansa Rostock|TSV Havelse": {
-    "path": "spiel/hansa-rostock-tsv-havelse-2026-11-27",
-    "game": {
-      "date": "2026-11-27",
-      "time": "19:00",
-      "competition": "3. Liga",
-      "country": "Deutschland",
-      "home": "Hansa Rostock",
-      "away": "TSV Havelse",
-      "channels": [
-        "MagentaSport",
-        "OneFootball"
-      ],
-      "groups": [
-        "other"
-      ],
-      "sources": [
-        {
-          "url": "https://fussballgucken.info/fussball-heute?date=2026-11-27",
-          "name": "fußballgucken.info – Tagesplan 2026-11-27"
-        },
-        {
-          "url": "https://fussballgucken.info/match/194868/3-liga/hansa-rostock-tsv-havelse",
-          "name": "Übertragungsdetails"
-        }
-      ],
-      "verifiedAt": "2026-11-27T13:48:14.477610+00:00"
-    },
-    "dataUpdated": "2026-11-27"
-  },
-  "2026-11-27|SV Babelsberg 03|BSG Chemie Leipzig": {
-    "path": "spiel/sv-babelsberg-03-bsg-chemie-leipzig-2026-11-27",
-    "game": {
-      "date": "2026-11-27",
-      "time": "19:00",
-      "competition": "Regionalliga Nordost",
-      "country": "Deutschland",
-      "home": "SV Babelsberg 03",
-      "away": "BSG Chemie Leipzig",
-      "channels": [
-        "LVZ+",
-        "Mediengruppe Mitteldeutschland"
-      ],
-      "groups": [
-        "other"
-      ],
-      "sources": [
-        {
-          "url": "https://fussballgucken.info/fussball-heute?date=2026-11-27",
-          "name": "fußballgucken.info – Tagesplan 2026-11-27"
-        },
-        {
-          "url": "https://fussballgucken.info/match/197286/regionalliga-nordost/sv-babelsberg-03-bsg-chemie-leipzig",
-          "name": "Übertragungsdetails"
-        }
-      ],
-      "verifiedAt": "2026-11-27T13:48:15.013990+00:00"
-    },
-    "dataUpdated": "2026-11-27"
-  },
-  "2026-11-27|TSV 1860 München|1. FC Schweinfurt 05": {
-    "path": "spiel/tsv-1860-muenchen-1-fc-schweinfurt-05-2026-11-27",
-    "game": {
-      "date": "2026-11-27",
-      "time": "19:00",
-      "competition": "Regionalliga Bayern",
-      "country": "Deutschland",
-      "home": "TSV 1860 München",
-      "away": "1. FC Schweinfurt 05",
-      "channels": [
-        "BR (ARD Mediathek)",
-        "BR24 Sport (Livestream)",
-        "BR24 Sport (YouTube)"
-      ],
-      "groups": [
-        "free"
-      ],
-      "sources": [
-        {
-          "url": "https://fussballgucken.info/fussball-heute?date=2026-11-27",
-          "name": "fußballgucken.info – Tagesplan 2026-11-27"
-        },
-        {
-          "url": "https://fussballgucken.info/match/197670/regionalliga-bayern/tsv-1860-muenchen-1-fc-schweinfurt-05",
-          "name": "Übertragungsdetails"
-        }
-      ],
-      "verifiedAt": "2026-11-27T13:48:14.446438+00:00"
-    },
-    "dataUpdated": "2026-11-27"
-  },
-  "2026-11-27|GAK 1902|SCR Altach": {
-    "path": "spiel/gak-1902-scr-altach-2026-11-27",
-    "game": {
-      "date": "2026-11-27",
-      "time": "19:30",
-      "competition": "Bundesliga (Österreich)",
-      "country": "Österreich",
-      "home": "GAK 1902",
-      "away": "SCR Altach",
-      "channels": [
-        "Sky Sport Austria 1 (AT)",
-        "WOW (AT)"
-      ],
-      "groups": [
-        "other"
-      ],
-      "sources": [
-        {
-          "url": "https://fussballgucken.info/fussball-heute?date=2026-11-27",
-          "name": "fußballgucken.info – Tagesplan 2026-11-27"
-        },
-        {
-          "url": "https://fussballgucken.info/match/193787/bundesliga-oesterreich/gak-1902-scr-altach",
-          "name": "Übertragungsdetails"
-        }
-      ],
-      "verifiedAt": "2026-11-27T13:48:15.074625+00:00"
-    },
-    "dataUpdated": "2026-11-27"
-  },
-  "2026-11-27|SC Kriens|FC Aarau": {
-    "path": "spiel/sc-kriens-fc-aarau-2026-11-27",
-    "game": {
-      "date": "2026-11-27",
-      "time": "19:30",
-      "competition": "Challenge League (Schweiz)",
-      "country": "Schweiz",
-      "home": "SC Kriens",
-      "away": "FC Aarau",
-      "channels": [
-        "blue Sport (CH)"
-      ],
-      "groups": [
-        "other"
-      ],
-      "sources": [
-        {
-          "url": "https://fussballgucken.info/fussball-heute?date=2026-11-27",
-          "name": "fußballgucken.info – Tagesplan 2026-11-27"
-        },
-        {
-          "url": "https://fussballgucken.info/match/195870/challenge-league-schweiz/sc-kriens-fc-aarau",
-          "name": "Übertragungsdetails"
-        }
-      ],
-      "verifiedAt": "2026-11-27T13:48:15.027206+00:00"
-    },
-    "dataUpdated": "2026-11-27"
-  },
   "2026-11-27|FC Winterthur|FC Rapperswil-Jona": {
     "path": "spiel/fc-winterthur-fc-rapperswil-jona-2026-11-27",
     "game": {
@@ -15017,10 +14830,16 @@
       "home": "Hapoel Beer Sheva FC",
       "away": "Juventus Turin",
       "channels": [
-        "blue Sport (CH)"
+        "blue Sport (CH)",
+        "RTL+",
+        "RTL+ (MagentaTV)",
+        "RTL+ (Prime Video)",
+        "RTL+ (Sky Q)"
       ],
       "groups": [
-        "other"
+        "other",
+        "prime",
+        "sky"
       ],
       "sources": [
         {
@@ -15030,9 +14849,16 @@
         {
           "url": "https://fussballgucken.info/match/192726/uefa-europa-league/hapoel-beer-sheva-fc-juventus-turin",
           "name": "Übertragungsdetails"
+        },
+        {
+          "url": "https://plus.rtl.de/rtlplus-root/hapoel-beer-sheva-juventus-turin-rtl-f_267",
+          "name": "RTL+: bestätigter Livestream am 10. Dezember 2026; Sendebeginn vor Anstoß"
         }
       ],
-      "verifiedAt": "2026-12-04T20:46:04.094424+00:00"
+      "verifiedAt": "2026-12-04T21:43:32.070063+00:00",
+      "channelLinks": {
+        "RTL+": "https://plus.rtl.de/rtlplus-root/hapoel-beer-sheva-juventus-turin-rtl-f_267"
+      }
     },
     "dataUpdated": "2026-12-04"
   },
@@ -15075,10 +14901,16 @@
       "home": "Olympique Marseille",
       "away": "R.C. Celta de Vigo",
       "channels": [
-        "blue Sport (CH)"
+        "blue Sport (CH)",
+        "RTL+",
+        "RTL+ (MagentaTV)",
+        "RTL+ (Prime Video)",
+        "RTL+ (Sky Q)"
       ],
       "groups": [
-        "other"
+        "other",
+        "prime",
+        "sky"
       ],
       "sources": [
         {
@@ -15088,9 +14920,16 @@
         {
           "url": "https://fussballgucken.info/match/192728/uefa-europa-league/olympique-marseille-r-c-celta-de-vigo",
           "name": "Übertragungsdetails"
+        },
+        {
+          "url": "https://plus.rtl.de/rtlplus-root/olympique-marseille-celta-vigo-rtl-f_268",
+          "name": "RTL+: bestätigter Livestream am 10. Dezember 2026; Sendebeginn vor Anstoß"
         }
       ],
-      "verifiedAt": "2026-12-04T20:46:03.697279+00:00"
+      "verifiedAt": "2026-12-04T21:43:32.192820+00:00",
+      "channelLinks": {
+        "RTL+": "https://plus.rtl.de/rtlplus-root/olympique-marseille-celta-vigo-rtl-f_268"
+      }
     },
     "dataUpdated": "2026-12-04"
   },
@@ -15133,10 +14972,16 @@
       "home": "RSC Anderlecht",
       "away": "1899 Hoffenheim",
       "channels": [
-        "blue Sport (CH)"
+        "blue Sport (CH)",
+        "RTL+",
+        "RTL+ (MagentaTV)",
+        "RTL+ (Prime Video)",
+        "RTL+ (Sky Q)"
       ],
       "groups": [
-        "other"
+        "other",
+        "prime",
+        "sky"
       ],
       "sources": [
         {
@@ -15146,9 +14991,16 @@
         {
           "url": "https://fussballgucken.info/match/192730/uefa-europa-league/rsc-anderlecht-1899-hoffenheim",
           "name": "Übertragungsdetails"
+        },
+        {
+          "url": "https://plus.rtl.de/rtlplus-root/rsc-anderlecht-tsg-hoffenheim-rtl-f_255",
+          "name": "RTL+: bestätigter Livestream am 10. Dezember 2026; Sendebeginn vor Anstoß"
         }
       ],
-      "verifiedAt": "2026-12-04T20:46:03.588456+00:00"
+      "verifiedAt": "2026-12-04T21:43:27.228678+00:00",
+      "channelLinks": {
+        "RTL+": "https://plus.rtl.de/rtlplus-root/rsc-anderlecht-tsg-hoffenheim-rtl-f_255"
+      }
     },
     "dataUpdated": "2026-12-04"
   },
@@ -15162,12 +15014,25 @@
       "home": "SC Freiburg",
       "away": "Panathinaikos Athen",
       "channels": [
-        "RTL+"
+        "RTL+",
+        "RTL+ (MagentaTV)",
+        "RTL+ (Prime Video)",
+        "RTL+ (Sky Q)"
       ],
-      "channelLinks": {
-        "RTL+": "https://plus.rtl.de/rtlplus-root/sc-freiburg-panathinaikos-athen-rtl-f_248"
-      },
+      "groups": [
+        "other",
+        "prime",
+        "sky"
+      ],
       "sources": [
+        {
+          "url": "https://fussballgucken.info/fussball-heute?date=2026-12-10",
+          "name": "fußballgucken.info – Tagesplan 2026-12-10"
+        },
+        {
+          "url": "https://fussballgucken.info/match/198679/uefa-conference-league/sc-freiburg-panathinaikos-athen",
+          "name": "Übertragungsdetails"
+        },
         {
           "url": "https://plus.rtl.de/rtlplus-root/sc-freiburg-panathinaikos-athen-rtl-f_248",
           "name": "RTL+ – bestätigter Livestream am 10. Dezember"
@@ -15175,12 +15040,16 @@
         {
           "url": "https://media.bundesliga-gruppe.de/sites/3/2026/11/6dGjDeP9_BL_Spieltage-12-18_barrierefrei.pdf",
           "name": "DFL – offizielle Anstoßzeit 18:45 Uhr"
+        },
+        {
+          "url": "https://plus.rtl.de/rtlplus-root/sc-freiburg-panathinaikos-athen-rtl-f_248",
+          "name": "RTL+: bestätigter Livestream am 10. Dezember 2026; Sendebeginn vor Anstoß"
         }
       ],
-      "groups": [
-        "other"
-      ],
-      "verifiedAt": "2026-12-04T20:46:07.510493+00:00"
+      "verifiedAt": "2026-12-04T21:43:27.225237+00:00",
+      "channelLinks": {
+        "RTL+": "https://plus.rtl.de/rtlplus-root/sc-freiburg-panathinaikos-athen-rtl-f_248"
+      }
     },
     "dataUpdated": "2026-12-04"
   },
@@ -15257,10 +15126,16 @@
       "home": "AC Mailand",
       "away": "AFC Sunderland",
       "channels": [
-        "blue Sport (CH)"
+        "blue Sport (CH)",
+        "RTL+",
+        "RTL+ (MagentaTV)",
+        "RTL+ (Prime Video)",
+        "RTL+ (Sky Q)"
       ],
       "groups": [
-        "other"
+        "other",
+        "prime",
+        "sky"
       ],
       "sources": [
         {
@@ -15270,9 +15145,16 @@
         {
           "url": "https://fussballgucken.info/match/192732/uefa-europa-league/ac-mailand-afc-sunderland",
           "name": "Übertragungsdetails"
+        },
+        {
+          "url": "https://plus.rtl.de/rtlplus-root/ac-mailand-afc-sunderland-rtl-f_260",
+          "name": "RTL+: bestätigter Livestream am 10. Dezember 2026; Sendebeginn vor Anstoß"
         }
       ],
-      "verifiedAt": "2026-12-04T20:46:04.986272+00:00"
+      "verifiedAt": "2026-12-04T21:43:40.984226+00:00",
+      "channelLinks": {
+        "RTL+": "https://plus.rtl.de/rtlplus-root/ac-mailand-afc-sunderland-rtl-f_260"
+      }
     },
     "dataUpdated": "2026-12-04"
   },
@@ -15286,10 +15168,16 @@
       "home": "AFC Bournemouth",
       "away": "Viktoria Pilsen",
       "channels": [
-        "blue Sport (CH)"
+        "blue Sport (CH)",
+        "RTL+",
+        "RTL+ (MagentaTV)",
+        "RTL+ (Prime Video)",
+        "RTL+ (Sky Q)"
       ],
       "groups": [
-        "other"
+        "other",
+        "prime",
+        "sky"
       ],
       "sources": [
         {
@@ -15299,9 +15187,16 @@
         {
           "url": "https://fussballgucken.info/match/192733/uefa-europa-league/afc-bournemouth-viktoria-pilsen",
           "name": "Übertragungsdetails"
+        },
+        {
+          "url": "https://plus.rtl.de/rtlplus-root/afc-bournemouth-viktoria-pilsen-rtl-f_258",
+          "name": "RTL+: bestätigter Livestream am 10. Dezember 2026; Sendebeginn vor Anstoß"
         }
       ],
-      "verifiedAt": "2026-12-04T20:46:04.969189+00:00"
+      "verifiedAt": "2026-12-04T21:43:41.133661+00:00",
+      "channelLinks": {
+        "RTL+": "https://plus.rtl.de/rtlplus-root/afc-bournemouth-viktoria-pilsen-rtl-f_258"
+      }
     },
     "dataUpdated": "2026-12-04"
   },
@@ -15509,11 +15404,17 @@
         "blue Sport (CH)",
         "ServusTV (AT)",
         "ServusTV HD (AT)",
+        "RTL+",
         "ServusTV (Livestream, AT)",
-        "ServusTV On (Livestream, AT)"
+        "ServusTV On (Livestream, AT)",
+        "RTL+ (MagentaTV)",
+        "RTL+ (Prime Video)",
+        "RTL+ (Sky Q)"
       ],
       "groups": [
-        "other"
+        "other",
+        "prime",
+        "sky"
       ],
       "sources": [
         {
@@ -15523,9 +15424,16 @@
         {
           "url": "https://fussballgucken.info/match/192735/uefa-europa-league/rb-salzburg-sparta-prag",
           "name": "Übertragungsdetails"
+        },
+        {
+          "url": "https://plus.rtl.de/rtlplus-root/fc-salzburg-sparta-prag-rtl-f_263",
+          "name": "RTL+: bestätigter Livestream am 10. Dezember 2026; Sendebeginn vor Anstoß"
         }
       ],
-      "verifiedAt": "2026-12-04T20:46:04.714525+00:00"
+      "verifiedAt": "2026-12-04T21:43:41.122254+00:00",
+      "channelLinks": {
+        "RTL+": "https://plus.rtl.de/rtlplus-root/fc-salzburg-sparta-prag-rtl-f_263"
+      }
     },
     "dataUpdated": "2026-12-04"
   },
@@ -17253,6 +17161,47 @@
       "channelLinks": {
         "FC Bayern.tv plus": "https://fcbayern.com/fcbayerntv/de/fc-bayern-tv-plus-abo/livestreams/fc-bayern-amateure-livestream",
         "DFB.TV+": "https://watch.dfbtvplus.de/"
+      }
+    },
+    "dataUpdated": "2026-12-04"
+  },
+  "2026-12-10|Brighton and Hove Albion|AS Monaco": {
+    "path": "spiel/brighton-and-hove-albion-as-monaco-2026-12-10",
+    "game": {
+      "date": "2026-12-10",
+      "time": "21:00",
+      "competition": "UEFA Conference League",
+      "country": "International",
+      "home": "Brighton and Hove Albion",
+      "away": "AS Monaco",
+      "channels": [
+        "RTL+",
+        "RTL+ (MagentaTV)",
+        "RTL+ (Prime Video)",
+        "RTL+ (Sky Q)"
+      ],
+      "groups": [
+        "other",
+        "prime",
+        "sky"
+      ],
+      "sources": [
+        {
+          "url": "https://fussballgucken.info/fussball-heute?date=2026-12-10",
+          "name": "fußballgucken.info – Tagesplan 2026-12-10"
+        },
+        {
+          "url": "https://fussballgucken.info/match/198683/uefa-conference-league/brighton-and-hove-albion-as-monaco",
+          "name": "Übertragungsdetails"
+        },
+        {
+          "url": "https://plus.rtl.de/rtlplus-root/brighton-and-hove-albion-as-monaco-rtl-f_130",
+          "name": "RTL+: bestätigter Livestream am 10. Dezember 2026; Sendebeginn vor Anstoß"
+        }
+      ],
+      "verifiedAt": "2026-12-04T21:43:32.011737+00:00",
+      "channelLinks": {
+        "RTL+": "https://plus.rtl.de/rtlplus-root/brighton-and-hove-albion-as-monaco-rtl-f_130"
       }
     },
     "dataUpdated": "2026-12-04"
