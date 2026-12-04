@@ -1472,32 +1472,6 @@
   {
     "date": "2026-12-05",
     "time": "14:00",
-    "competition": "Regionalliga Südwest",
-    "country": "Deutschland",
-    "home": "KSV Hessen Kassel",
-    "away": "SC Freiburg II",
-    "channels": [
-      "Leagues",
-      "OneFootball"
-    ],
-    "groups": [
-      "other"
-    ],
-    "sources": [
-      {
-        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-05",
-        "name": "fußballgucken.info – Tagesplan 2026-12-05"
-      },
-      {
-        "url": "https://fussballgucken.info/match/200020/regionalliga-suedwest/ksv-hessen-kassel-sc-freiburg-ii",
-        "name": "Übertragungsdetails"
-      }
-    ],
-    "verifiedAt": "2026-12-04T11:33:10.283088+00:00"
-  },
-  {
-    "date": "2026-12-05",
-    "time": "14:00",
     "competition": "Regionalliga Nord",
     "country": "Deutschland",
     "home": "Kickers Emden",
@@ -4205,42 +4179,6 @@
     "verifiedAt": "2026-12-04T11:33:14.738354+00:00",
     "channelLinks": {
       "Mediengruppe Mitteldeutschland": "https://mediathek.mediengruppe-mitteldeutschland.de/event/85822/sv-eintracht-leipzig-sud-1-fc-magdeburg"
-    }
-  },
-  {
-    "date": "2026-12-06",
-    "time": "14:00",
-    "competition": "Regionalliga Nord",
-    "country": "Deutschland",
-    "home": "SV Todesfelde",
-    "away": "FSV Schöningen",
-    "channels": [
-      "Leagues"
-    ],
-    "groups": [
-      "other"
-    ],
-    "sources": [
-      {
-        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-06",
-        "name": "fußballgucken.info – Tagesplan 2026-12-06"
-      },
-      {
-        "url": "https://fussballgucken.info/match/200171/regionalliga-nord/sv-todesfelde-fsv-schoeningen",
-        "name": "Übertragungsdetails"
-      },
-      {
-        "url": "https://www.nordfv.de/news/vergabe-der-medienrechte-ab-der-saison-2026-2027",
-        "name": "NFV: LEAGUES bestätigt alle 306 Live-Spiele der Regionalliga Nord 2026/27"
-      },
-      {
-        "url": "https://www.leagues.football/rlnord",
-        "name": "LEAGUES: Regionalliga Nord – Liveübertragung und Spielauswahl"
-      }
-    ],
-    "verifiedAt": "2026-12-04T11:33:14.138631+00:00",
-    "channelLinks": {
-      "Leagues": "https://www.leagues.football/rlnord"
     }
   },
   {
