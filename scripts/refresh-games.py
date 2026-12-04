@@ -28,6 +28,14 @@ DAZN_REGION_LINKS = {
 
 # Official fixture confirmation takes precedence over a conflicting listing time.
 VERIFIED_KICKOFFS = {
+    # UPL round 16: replace base-date midnight placeholders with official Kyiv times, converted to Berlin.
+    'https://fussballgucken.info/match/200015/premjer-liha-ukraine/fc-veres-rivne-metalist-charkiw': ('2026-12-13', '12:00', 'https://upl.ua/ua/report/view/16007'),
+    'https://fussballgucken.info/match/200014/premjer-liha-ukraine/polissya-schytomyr-fc-chornomorets-odessa': ('2026-12-13', '12:00', 'https://upl.ua/ua/report/view/16008'),
+    'https://fussballgucken.info/match/200013/premjer-liha-ukraine/fc-obolon-kiew-epitsentr-kamianets-podilskyi': ('2026-12-14', '12:00', 'https://upl.ua/ua/report/view/16009'),
+    'https://fussballgucken.info/match/200012/premjer-liha-ukraine/lnz-tscherkassy-bukowina-czernowitz': ('2026-12-12', '12:00', 'https://upl.ua/ua/report/view/16004'),
+    'https://fussballgucken.info/match/200011/premjer-liha-ukraine/fc-livyi-bereh-dynamo-kiew': ('2026-12-12', '12:00', 'https://upl.ua/ua/report/view/16005'),
+    'https://fussballgucken.info/match/200010/premjer-liha-ukraine/kolos-kowaliwka-fk-sorja-luhansk': ('2026-12-13', '12:00', 'https://upl.ua/ua/report/view/16006'),
+    'https://fussballgucken.info/match/200009/premjer-liha-ukraine/karpaty-lwiw-krywbas-krywyj-rih': ('2026-12-14', '17:00', 'https://upl.ua/ua/report/view/16003'),
     'https://fussballgucken.info/match/200152/wm-2027-frauen/niederlande-frauen-slowenien-frauen': ('2026-12-05', '18:00', 'https://www.onsoranje.nl/teams/207834/programma'),
     'https://fussballgucken.info/match/196210/frauen-regionalliga-west/borussia-dortmund-frauen-bayer-leverkusen-frauen-u23': (
         '2026-12-06', '12:30', 'https://www.bvb.de/de/de/aktuelles/news/news.html/Alle-BVB-Uebertragungen-auf-einen-Blick.html'),
