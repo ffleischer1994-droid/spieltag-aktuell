@@ -1,76 +1,4 @@
 {
-  "2026-11-27|1. FC Heidenheim 1846|1. FC Nürnberg": {
-    "path": "spiel/1-fc-heidenheim-1846-1-fc-nuernberg-2026-11-27",
-    "game": {
-      "date": "2026-11-27",
-      "time": "18:30",
-      "competition": "2. Bundesliga",
-      "country": "Deutschland",
-      "home": "1. FC Heidenheim 1846",
-      "away": "1. FC Nürnberg",
-      "channels": [
-        "Sky Sport Bundesliga 2",
-        "Sky Sport Bundesliga 3",
-        "Sky Sport Top Event",
-        "Sky (CH)",
-        "WOW",
-        "WOW (AT)",
-        "OneFootball"
-      ],
-      "groups": [
-        "sky",
-        "other"
-      ],
-      "sources": [
-        {
-          "url": "https://fussballgucken.info/fussball-heute?date=2026-11-27",
-          "name": "fußballgucken.info – Tagesplan 2026-11-27"
-        },
-        {
-          "url": "https://fussballgucken.info/match/193855/2-bundesliga/1-fc-heidenheim-1846-1-fc-nuernberg",
-          "name": "Übertragungsdetails"
-        }
-      ],
-      "verifiedAt": "2026-11-27T13:48:14.538658+00:00"
-    },
-    "dataUpdated": "2026-11-27"
-  },
-  "2026-11-27|VfL Bochum|SV Darmstadt 98": {
-    "path": "spiel/vfl-bochum-sv-darmstadt-98-2026-11-27",
-    "game": {
-      "date": "2026-11-27",
-      "time": "18:30",
-      "competition": "2. Bundesliga",
-      "country": "Deutschland",
-      "home": "VfL Bochum",
-      "away": "SV Darmstadt 98",
-      "channels": [
-        "Sky Sport Bundesliga 2",
-        "Sky Sport Bundesliga 4",
-        "Sky Sport Top Event",
-        "Sky (CH)",
-        "WOW",
-        "WOW (AT)",
-        "OneFootball"
-      ],
-      "groups": [
-        "sky",
-        "other"
-      ],
-      "sources": [
-        {
-          "url": "https://fussballgucken.info/fussball-heute?date=2026-11-27",
-          "name": "fußballgucken.info – Tagesplan 2026-11-27"
-        },
-        {
-          "url": "https://fussballgucken.info/match/193857/2-bundesliga/vfl-bochum-sv-darmstadt-98",
-          "name": "Übertragungsdetails"
-        }
-      ],
-      "verifiedAt": "2026-11-27T13:48:14.512722+00:00"
-    },
-    "dataUpdated": "2026-11-27"
-  },
   "2026-11-27|BFC Dynamo|FC Rot-Weiß Erfurt": {
     "path": "spiel/bfc-dynamo-fc-rot-weiss-erfurt-2026-11-27",
     "game": {
@@ -4465,38 +4393,6 @@
       "verifiedAt": "2026-11-30T21:22:24.626761+00:00"
     },
     "dataUpdated": "2026-11-30"
-  },
-  "2026-11-27|Al-Ittihad|Neom SC": {
-    "path": "spiel/al-ittihad-neom-sc-2026-11-27",
-    "game": {
-      "date": "2026-11-27",
-      "time": "18:30",
-      "competition": "Saudi Professional League",
-      "country": "Saudi-Arabien",
-      "home": "Al-Ittihad",
-      "away": "Neom SC",
-      "channels": [
-        "blue Sport (CH)",
-        "Sportdigital Fussball 2",
-        "Sportdigital.de (Livestream)",
-        "Sportdigital+"
-      ],
-      "groups": [
-        "other"
-      ],
-      "sources": [
-        {
-          "url": "https://fussballgucken.info/fussball-heute?date=2026-11-27",
-          "name": "fußballgucken.info – Tagesplan 2026-11-27"
-        },
-        {
-          "url": "https://fussballgucken.info/match/199427/saudi-professional-league/al-ittihad-neom-sc",
-          "name": "Übertragungsdetails"
-        }
-      ],
-      "verifiedAt": "2026-11-27T13:48:13.977550+00:00"
-    },
-    "dataUpdated": "2026-11-27"
   },
   "2026-11-28|Fluminense Rio de Janeiro|Cruzeiro Belo Horizonte": {
     "path": "spiel/fluminense-rio-de-janeiro-cruzeiro-belo-horizonte-2026-11-28",
@@ -12465,6 +12361,7 @@
       "channels": [
         "blue Sport (CH)",
         "Sportdigital1+",
+        "OneFootball",
         "Sportdigital1+ (Livestream)",
         "Sportdigital+",
         "Sportdigital1+ HD (MagentaTV)",
@@ -12480,11 +12377,15 @@
           "name": "fußballgucken.info – Tagesplan 2026-12-08"
         },
         {
+          "url": "https://fussballgucken.info/match/200177/afc-champions-league-elite/al-gharafa-sc-al-nassr-fc",
+          "name": "Übertragungsdetails"
+        },
+        {
           "url": "https://fussballgucken.info/match/199499/afc-champions-league-elite/al-gharafa-sc-al-nassr-fc",
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-04T11:33:21.094714+00:00"
+      "verifiedAt": "2026-12-04T20:35:10.503177+00:00"
     },
     "dataUpdated": "2026-12-04"
   },
@@ -12637,6 +12538,7 @@
       "channels": [
         "blue Sport (CH)",
         "Sportdigital1+",
+        "OneFootball",
         "Sportdigital1+ (Livestream)",
         "Sportdigital+",
         "Sportdigital1+ HD (MagentaTV)",
@@ -12652,11 +12554,15 @@
           "name": "fußballgucken.info – Tagesplan 2026-12-08"
         },
         {
+          "url": "https://fussballgucken.info/match/200178/afc-champions-league-elite/al-ahli-sfc-shabab-al-ahli-dubai",
+          "name": "Übertragungsdetails"
+        },
+        {
           "url": "https://fussballgucken.info/match/199497/afc-champions-league-elite/al-ahli-sfc-shabab-al-ahli-dubai",
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-04T11:33:21.274800+00:00"
+      "verifiedAt": "2026-12-04T20:35:15.882472+00:00"
     },
     "dataUpdated": "2026-12-04"
   },
@@ -17301,6 +17207,53 @@
         }
       ],
       "verifiedAt": "2026-12-04T11:33:26.521108+00:00"
+    },
+    "dataUpdated": "2026-12-04"
+  },
+  "2026-12-05|1. FC Schweinfurt 05|FC Bayern München II": {
+    "path": "spiel/1-fc-schweinfurt-05-fc-bayern-muenchen-ii-2026-12-05",
+    "game": {
+      "date": "2026-12-05",
+      "time": "14:00",
+      "competition": "Regionalliga Bayern",
+      "country": "Deutschland",
+      "home": "1. FC Schweinfurt 05",
+      "away": "FC Bayern München II",
+      "channels": [
+        "DFB.TV",
+        "DAZN",
+        "FC Bayern.tv plus",
+        "DFB.TV+",
+        "FC Bayern.tv plus (mobil)",
+        "FC Bayern.tv plus (MagentaTV)"
+      ],
+      "groups": [
+        "other",
+        "dazn"
+      ],
+      "sources": [
+        {
+          "url": "https://fussballgucken.info/fussball-heute?date=2026-12-05",
+          "name": "fußballgucken.info – Tagesplan 2026-12-05"
+        },
+        {
+          "url": "https://fussballgucken.info/match/200181/regionalliga-bayern/1-fc-schweinfurt-05-fc-bayern-muenchen-ii",
+          "name": "Übertragungsdetails"
+        },
+        {
+          "url": "https://www.bfv.de/news/regionalliga-bayern/2026/12/live-doppelpack-mit-eltersdorf-gegen-unterhaching-und-schweinfurt-gegen-bayern-ii",
+          "name": "BFV: bestätigte DFB.TV-Übertragung am 5. Dezember ab 14 Uhr"
+        },
+        {
+          "url": "https://fcbayern.com/de/news/vorberichte/2026/12/vorschau-regionalliga-1.-fc-schweinfurt-05---fc-bayern-amateure",
+          "name": "FC Bayern: bestätigter Termin und Livestream auf FC Bayern TV PLUS"
+        }
+      ],
+      "verifiedAt": "2026-12-04T20:33:41.574901+00:00",
+      "channelLinks": {
+        "FC Bayern.tv plus": "https://fcbayern.com/fcbayerntv/de/fc-bayern-tv-plus-abo/livestreams/fc-bayern-amateure-livestream",
+        "DFB.TV+": "https://watch.dfbtvplus.de/"
+      }
     },
     "dataUpdated": "2026-12-04"
   }
