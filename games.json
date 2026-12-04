@@ -1183,6 +1183,49 @@
   {
     "date": "2026-12-05",
     "time": "14:00",
+    "competition": "Regionalliga Bayern",
+    "country": "Deutschland",
+    "home": "1. FC Schweinfurt 05",
+    "away": "FC Bayern München II",
+    "channels": [
+      "DFB.TV",
+      "DAZN",
+      "FC Bayern.tv plus",
+      "DFB.TV+",
+      "FC Bayern.tv plus (mobil)",
+      "FC Bayern.tv plus (MagentaTV)"
+    ],
+    "groups": [
+      "other",
+      "dazn"
+    ],
+    "sources": [
+      {
+        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-05",
+        "name": "fußballgucken.info – Tagesplan 2026-12-05"
+      },
+      {
+        "url": "https://fussballgucken.info/match/200181/regionalliga-bayern/1-fc-schweinfurt-05-fc-bayern-muenchen-ii",
+        "name": "Übertragungsdetails"
+      },
+      {
+        "url": "https://www.bfv.de/news/regionalliga-bayern/2026/12/live-doppelpack-mit-eltersdorf-gegen-unterhaching-und-schweinfurt-gegen-bayern-ii",
+        "name": "BFV: bestätigte DFB.TV-Übertragung am 5. Dezember ab 14 Uhr"
+      },
+      {
+        "url": "https://fcbayern.com/de/news/vorberichte/2026/12/vorschau-regionalliga-1.-fc-schweinfurt-05---fc-bayern-amateure",
+        "name": "FC Bayern: bestätigter Termin und Livestream auf FC Bayern TV PLUS"
+      }
+    ],
+    "verifiedAt": "2026-12-04T20:33:41.574901+00:00",
+    "channelLinks": {
+      "FC Bayern.tv plus": "https://fcbayern.com/fcbayerntv/de/fc-bayern-tv-plus-abo/livestreams/fc-bayern-amateure-livestream",
+      "DFB.TV+": "https://watch.dfbtvplus.de/"
+    }
+  },
+  {
+    "date": "2026-12-05",
+    "time": "14:00",
     "competition": "Regionalliga West",
     "country": "Deutschland",
     "home": "Bergisch Gladbach 09",
@@ -5669,6 +5712,7 @@
     "channels": [
       "blue Sport (CH)",
       "Sportdigital1+",
+      "OneFootball",
       "Sportdigital1+ (Livestream)",
       "Sportdigital+",
       "Sportdigital1+ HD (MagentaTV)",
@@ -5684,11 +5728,15 @@
         "name": "fußballgucken.info – Tagesplan 2026-12-08"
       },
       {
+        "url": "https://fussballgucken.info/match/200177/afc-champions-league-elite/al-gharafa-sc-al-nassr-fc",
+        "name": "Übertragungsdetails"
+      },
+      {
         "url": "https://fussballgucken.info/match/199499/afc-champions-league-elite/al-gharafa-sc-al-nassr-fc",
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-04T11:33:21.094714+00:00"
+    "verifiedAt": "2026-12-04T20:35:10.503177+00:00"
   },
   {
     "date": "2026-12-08",
@@ -5821,6 +5869,7 @@
     "channels": [
       "blue Sport (CH)",
       "Sportdigital1+",
+      "OneFootball",
       "Sportdigital1+ (Livestream)",
       "Sportdigital+",
       "Sportdigital1+ HD (MagentaTV)",
@@ -5836,11 +5885,15 @@
         "name": "fußballgucken.info – Tagesplan 2026-12-08"
       },
       {
+        "url": "https://fussballgucken.info/match/200178/afc-champions-league-elite/al-ahli-sfc-shabab-al-ahli-dubai",
+        "name": "Übertragungsdetails"
+      },
+      {
         "url": "https://fussballgucken.info/match/199497/afc-champions-league-elite/al-ahli-sfc-shabab-al-ahli-dubai",
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-04T11:33:21.274800+00:00"
+    "verifiedAt": "2026-12-04T20:35:15.882472+00:00"
   },
   {
     "date": "2026-12-08",
