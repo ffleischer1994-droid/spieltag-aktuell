@@ -1,62 +1,4 @@
 {
-  "2026-11-28|Dynamo Kiew|FC Chornomorets Odessa": {
-    "path": "spiel/dynamo-kiew-fc-chornomorets-odessa-2026-11-28",
-    "game": {
-      "date": "2026-11-28",
-      "time": "12:00",
-      "competition": "Premjer Liha (Ukraine)",
-      "country": "Ukraine",
-      "home": "Dynamo Kiew",
-      "away": "FC Chornomorets Odessa",
-      "channels": [
-        "OneFootball"
-      ],
-      "groups": [
-        "other"
-      ],
-      "sources": [
-        {
-          "url": "https://fussballgucken.info/fussball-heute?date=2026-11-28",
-          "name": "fußballgucken.info – Tagesplan 2026-11-28"
-        },
-        {
-          "url": "https://fussballgucken.info/match/198937/premjer-liha-ukraine/dynamo-kiew-fc-chornomorets-odessa",
-          "name": "Übertragungsdetails"
-        }
-      ],
-      "verifiedAt": "2026-11-28T16:50:29.814247+00:00"
-    },
-    "dataUpdated": "2026-11-28"
-  },
-  "2026-11-28|FC Obolon Kiew|FK Sorja Luhansk": {
-    "path": "spiel/fc-obolon-kiew-fk-sorja-luhansk-2026-11-28",
-    "game": {
-      "date": "2026-11-28",
-      "time": "12:00",
-      "competition": "Premjer Liha (Ukraine)",
-      "country": "Ukraine",
-      "home": "FC Obolon Kiew",
-      "away": "FK Sorja Luhansk",
-      "channels": [
-        "OneFootball"
-      ],
-      "groups": [
-        "other"
-      ],
-      "sources": [
-        {
-          "url": "https://fussballgucken.info/fussball-heute?date=2026-11-28",
-          "name": "fußballgucken.info – Tagesplan 2026-11-28"
-        },
-        {
-          "url": "https://fussballgucken.info/match/198943/premjer-liha-ukraine/fc-obolon-kiew-fk-sorja-luhansk",
-          "name": "Übertragungsdetails"
-        }
-      ],
-      "verifiedAt": "2026-11-28T16:50:29.857417+00:00"
-    },
-    "dataUpdated": "2026-11-28"
-  },
   "2026-11-28|Dynamo Dresden|FC St. Pauli": {
     "path": "spiel/dynamo-dresden-fc-st-pauli-2026-11-28",
     "game": {
@@ -9447,15 +9389,24 @@
         {
           "url": "https://www.fussball.de/mannschaft/rasenballsport-leipzig-2-rasenballsport-leipzig-sachsen/-/saison/2627/team-id/023KDVP5K0000000VS548984VTFV1I8K",
           "name": "FUSSBALL.DE: Frauen-Regionalliga, RB Leipzig II, Anstoß 12 Uhr"
+        },
+        {
+          "url": "https://mediathek.mediengruppe-mitteldeutschland.de/event/89626/fc-hansa-rostock-rb-leipzig",
+          "name": "Mediengruppe Mitteldeutschland: bestätigter kostenloser Video-Livestream; Kameraproduktion und Anstoßzeit bestätigt"
+        },
+        {
+          "url": "https://www.fussball.de/mannschaft/rasenballsport-leipzig-2-rasenballsport-leipzig-sachsen/-/saison/2627/team-id/023KDVP5K0000000VS548984VTFV1I8K",
+          "name": "Offizieller Spielplan: bestätigte Partie und Anstoßzeit"
         }
       ],
       "channelLinks": {
         "Mediengruppe Mitteldeutschland": "https://mediathek.mediengruppe-mitteldeutschland.de/event/89626/fc-hansa-rostock-rb-leipzig"
       },
       "groups": [
-        "other"
+        "other",
+        "free"
       ],
-      "verifiedAt": "2026-12-05T07:38:46.598393+00:00"
+      "verifiedAt": "2026-12-05T14:28:03.696545+00:00"
     },
     "dataUpdated": "2026-12-05"
   },
@@ -15249,7 +15200,8 @@
       "home": "BFC Preussen",
       "away": "Chemnitzer FC",
       "channels": [
-        "Freie Presse (Livestream)"
+        "Freie Presse (Livestream)",
+        "Mediengruppe Mitteldeutschland"
       ],
       "groups": [
         "other"
@@ -15262,9 +15214,20 @@
         {
           "url": "https://fussballgucken.info/match/200138/regionalliga-nordost/bfc-preussen-chemnitzer-fc",
           "name": "Übertragungsdetails"
+        },
+        {
+          "url": "https://mediathek.mediengruppe-mitteldeutschland.de/event/90155/bfc-preussen-chemnitzer-fc",
+          "name": "Mediengruppe Mitteldeutschland: bestätigter kostenpflichtiger Video-Livestream; Kameraproduktion und Anstoßzeit bestätigt"
+        },
+        {
+          "url": "https://fussballgucken.info/match/200138/regionalliga-nordost/bfc-preussen-chemnitzer-fc",
+          "name": "Offizieller Spielplan: bestätigte Partie und Anstoßzeit"
         }
       ],
-      "verifiedAt": "2026-12-05T07:38:20.176218+00:00"
+      "verifiedAt": "2026-12-05T14:25:11.956135+00:00",
+      "channelLinks": {
+        "Mediengruppe Mitteldeutschland": "https://mediathek.mediengruppe-mitteldeutschland.de/event/90155/bfc-preussen-chemnitzer-fc"
+      }
     },
     "dataUpdated": "2026-12-05"
   },
@@ -15943,10 +15906,12 @@
         "MDR",
         "MDR (ARD Mediathek)",
         "MDR Mediathek",
-        "MDR+ Livestreams"
+        "MDR+ Livestreams",
+        "Mediengruppe Mitteldeutschland"
       ],
       "groups": [
-        "free"
+        "free",
+        "other"
       ],
       "sources": [
         {
@@ -15960,9 +15925,20 @@
         {
           "url": "https://www.chemnitzerfc.de/cfc/aktuell/neuigkeiten/detailansicht/spielverlegung-bezirksderby-beim-fsv-zwickau-findet-am-freitagabend-statt",
           "name": "CFC: Vorverlegung vom 12. auf den 11. Dezember um 19:30 Uhr"
+        },
+        {
+          "url": "https://mediathek.mediengruppe-mitteldeutschland.de/event/90157/fsv-zwickau-chemnitzer-fc",
+          "name": "Mediengruppe Mitteldeutschland: bestätigter kostenpflichtiger Video-Livestream; Kameraproduktion und Anstoßzeit bestätigt"
+        },
+        {
+          "url": "https://www.chemnitzerfc.de/cfc/aktuell/neuigkeiten/detailansicht/spielverlegung-bezirksderby-beim-fsv-zwickau-findet-am-freitagabend-statt",
+          "name": "Offizieller Spielplan: bestätigte Partie und Anstoßzeit"
         }
       ],
-      "verifiedAt": "2026-12-05T07:38:37.216003+00:00"
+      "verifiedAt": "2026-12-05T14:27:04.110251+00:00",
+      "channelLinks": {
+        "Mediengruppe Mitteldeutschland": "https://mediathek.mediengruppe-mitteldeutschland.de/event/90157/fsv-zwickau-chemnitzer-fc"
+      }
     },
     "dataUpdated": "2026-12-05"
   },
@@ -19037,6 +19013,236 @@
         "free"
       ],
       "verifiedAt": "2026-12-05T13:19:45.440267+00:00"
+    },
+    "dataUpdated": "2026-12-05"
+  },
+  "2026-12-05|FC Mecklenburg Schwerin|1. FC Lok Stendal": {
+    "path": "spiel/fc-mecklenburg-schwerin-1-fc-lok-stendal-2026-12-05",
+    "game": {
+      "date": "2026-12-05",
+      "time": "17:00",
+      "competition": "NOFV-Oberliga Nord",
+      "country": "Deutschland",
+      "home": "FC Mecklenburg Schwerin",
+      "away": "1. FC Lok Stendal",
+      "channels": [
+        "Mediengruppe Mitteldeutschland"
+      ],
+      "sources": [
+        {
+          "url": "https://mediathek.mediengruppe-mitteldeutschland.de/event/89633/fc-mecklenburg-schwerin-1-fc-lok-stendal",
+          "name": "Mediengruppe Mitteldeutschland: bestätigter kostenloser Video-Livestream; Kameraproduktion und Anstoßzeit bestätigt"
+        },
+        {
+          "url": "https://www.fussball.de/mannschaft/fc-mecklenburg-schwerin-fc-mecklenburg-schwerin-mecklenburg-vorpommern/-/saison/2627/team-id/01HEF5JJVO000000VV0AG80NVTE4NR7G",
+          "name": "Offizieller Spielplan: bestätigte Partie und Anstoßzeit"
+        }
+      ],
+      "channelLinks": {
+        "Mediengruppe Mitteldeutschland": "https://mediathek.mediengruppe-mitteldeutschland.de/event/89633/fc-mecklenburg-schwerin-1-fc-lok-stendal"
+      },
+      "groups": [
+        "other",
+        "free"
+      ],
+      "verifiedAt": "2026-12-05T14:28:34.369960+00:00"
+    },
+    "dataUpdated": "2026-12-05"
+  },
+  "2026-12-11|BFC Dynamo|Erzgebirge Aue": {
+    "path": "spiel/bfc-dynamo-erzgebirge-aue-2026-12-11",
+    "game": {
+      "date": "2026-12-11",
+      "time": "18:00",
+      "competition": "Regionalliga Nordost",
+      "country": "Deutschland",
+      "home": "BFC Dynamo",
+      "away": "Erzgebirge Aue",
+      "channels": [
+        "Mediengruppe Mitteldeutschland"
+      ],
+      "sources": [
+        {
+          "url": "https://mediathek.mediengruppe-mitteldeutschland.de/event/90156/bfc-dynamo-fc-erzgebirge-aue",
+          "name": "Mediengruppe Mitteldeutschland: bestätigter kostenpflichtiger Video-Livestream; Kameraproduktion und Anstoßzeit bestätigt"
+        },
+        {
+          "url": "https://www.fc-erzgebirge.de/neues/2026/zu-gast-beim-bfc-dynamo",
+          "name": "Offizieller Spielplan: bestätigte Partie und Anstoßzeit"
+        }
+      ],
+      "channelLinks": {
+        "Mediengruppe Mitteldeutschland": "https://mediathek.mediengruppe-mitteldeutschland.de/event/90156/bfc-dynamo-fc-erzgebirge-aue"
+      },
+      "groups": [
+        "other"
+      ],
+      "verifiedAt": "2026-12-05T14:28:34.370000+00:00"
+    },
+    "dataUpdated": "2026-12-05"
+  },
+  "2026-12-11|SV 09 Staßfurt|Burger BC 08": {
+    "path": "spiel/sv-09-stassfurt-burger-bc-08-2026-12-11",
+    "game": {
+      "date": "2026-12-11",
+      "time": "19:00",
+      "competition": "Landesliga Sachsen-Anhalt Nord",
+      "country": "Deutschland",
+      "home": "SV 09 Staßfurt",
+      "away": "Burger BC 08",
+      "channels": [
+        "Mediengruppe Mitteldeutschland"
+      ],
+      "sources": [
+        {
+          "url": "https://mediathek.mediengruppe-mitteldeutschland.de/event/89638/sv-09-stassfurt-burger-bc",
+          "name": "Mediengruppe Mitteldeutschland: bestätigter kostenloser Video-Livestream; Kameraproduktion und Anstoßzeit bestätigt"
+        },
+        {
+          "url": "https://www.fussball.de/mannschaft/sv-09-stassfurt-sv-09-stassfurt-ev-sachsen-anhalt/-/saison/2627/team-id/011MIAF0GG000000VTVG0001VTR8C1K7",
+          "name": "Offizieller Spielplan: bestätigte Partie und Anstoßzeit"
+        }
+      ],
+      "channelLinks": {
+        "Mediengruppe Mitteldeutschland": "https://mediathek.mediengruppe-mitteldeutschland.de/event/89638/sv-09-stassfurt-burger-bc"
+      },
+      "groups": [
+        "other",
+        "free"
+      ],
+      "verifiedAt": "2026-12-05T14:28:34.370008+00:00"
+    },
+    "dataUpdated": "2026-12-05"
+  },
+  "2026-12-12|SG Dölbau 90|SV Merseburg 99": {
+    "path": "spiel/sg-doelbau-90-sv-merseburg-99-2026-12-12",
+    "game": {
+      "date": "2026-12-12",
+      "time": "13:00",
+      "competition": "Kreisoberliga Saalekreis",
+      "country": "Deutschland",
+      "home": "SG Dölbau 90",
+      "away": "SV Merseburg 99",
+      "channels": [
+        "Mediengruppe Mitteldeutschland"
+      ],
+      "sources": [
+        {
+          "url": "https://mediathek.mediengruppe-mitteldeutschland.de/event/89644/sg-dolbau-sv-merseburg-99",
+          "name": "Mediengruppe Mitteldeutschland: bestätigter kostenloser Video-Livestream; Kameraproduktion und Anstoßzeit bestätigt"
+        },
+        {
+          "url": "https://www.fussball.de/mannschaft/sg-doelbau-90-ev-sg-doelbau-90-ev-sachsen-anhalt/-/saison/2627/team-id/011MIBU0NG000000VTVG0001VTR8C1K7",
+          "name": "Offizieller Spielplan: bestätigte Partie und Anstoßzeit"
+        }
+      ],
+      "channelLinks": {
+        "Mediengruppe Mitteldeutschland": "https://mediathek.mediengruppe-mitteldeutschland.de/event/89644/sg-dolbau-sv-merseburg-99"
+      },
+      "groups": [
+        "other",
+        "free"
+      ],
+      "verifiedAt": "2026-12-05T14:28:34.370062+00:00"
+    },
+    "dataUpdated": "2026-12-05"
+  },
+  "2026-12-12|SV Blau-Weiß Dölau|SV Dessau 05": {
+    "path": "spiel/sv-blau-weiss-doelau-sv-dessau-05-2026-12-12",
+    "game": {
+      "date": "2026-12-12",
+      "time": "13:00",
+      "competition": "Verbandsliga Sachsen-Anhalt",
+      "country": "Deutschland",
+      "home": "SV Blau-Weiß Dölau",
+      "away": "SV Dessau 05",
+      "channels": [
+        "Mediengruppe Mitteldeutschland"
+      ],
+      "sources": [
+        {
+          "url": "https://mediathek.mediengruppe-mitteldeutschland.de/event/89631/sv-blau-weiss-dolau-sv-dessau-05",
+          "name": "Mediengruppe Mitteldeutschland: bestätigter kostenloser Video-Livestream; Kameraproduktion und Anstoßzeit bestätigt"
+        },
+        {
+          "url": "https://www.fussball.de/mannschaft/sv-blau-weiss-doelau-sv-blau-weiss-doelau-ev-sachsen-anhalt/-/saison/2627/team-id/011MIF6U4G000000VTVG0001VTR8C1K7",
+          "name": "Offizieller Spielplan: bestätigte Partie und Anstoßzeit"
+        }
+      ],
+      "channelLinks": {
+        "Mediengruppe Mitteldeutschland": "https://mediathek.mediengruppe-mitteldeutschland.de/event/89631/sv-blau-weiss-dolau-sv-dessau-05"
+      },
+      "groups": [
+        "other",
+        "free"
+      ],
+      "verifiedAt": "2026-12-05T14:28:34.370055+00:00"
+    },
+    "dataUpdated": "2026-12-05"
+  },
+  "2026-12-12|VfB Auerbach 1906|VfB Germania Halberstadt": {
+    "path": "spiel/vfb-auerbach-1906-vfb-germania-halberstadt-2026-12-12",
+    "game": {
+      "date": "2026-12-12",
+      "time": "13:00",
+      "competition": "NOFV-Oberliga Süd",
+      "country": "Deutschland",
+      "home": "VfB Auerbach 1906",
+      "away": "VfB Germania Halberstadt",
+      "channels": [
+        "Mediengruppe Mitteldeutschland"
+      ],
+      "sources": [
+        {
+          "url": "https://mediathek.mediengruppe-mitteldeutschland.de/event/89662/vfb-auerbach-1906-vfb-germania-halberstadt",
+          "name": "Mediengruppe Mitteldeutschland: bestätigter kostenloser Video-Livestream; Kameraproduktion und Anstoßzeit bestätigt"
+        },
+        {
+          "url": "https://www.fussball.de/mannschaft/vfb-auerbach-vfb-auerbach-1906-sachsen/-/saison/2627/team-id/011MIAVH1O000000VTVG0001VTR8C1K7",
+          "name": "Offizieller Spielplan: bestätigte Partie und Anstoßzeit"
+        }
+      ],
+      "channelLinks": {
+        "Mediengruppe Mitteldeutschland": "https://mediathek.mediengruppe-mitteldeutschland.de/event/89662/vfb-auerbach-1906-vfb-germania-halberstadt"
+      },
+      "groups": [
+        "other",
+        "free"
+      ],
+      "verifiedAt": "2026-12-05T14:28:34.370069+00:00"
+    },
+    "dataUpdated": "2026-12-05"
+  },
+  "2026-12-12|VfB Ottersleben|VfB Merseburg": {
+    "path": "spiel/vfb-ottersleben-vfb-merseburg-2026-12-12",
+    "game": {
+      "date": "2026-12-12",
+      "time": "13:00",
+      "competition": "Verbandsliga Sachsen-Anhalt",
+      "country": "Deutschland",
+      "home": "VfB Ottersleben",
+      "away": "VfB Merseburg",
+      "channels": [
+        "Mediengruppe Mitteldeutschland"
+      ],
+      "sources": [
+        {
+          "url": "https://mediathek.mediengruppe-mitteldeutschland.de/event/85823/vfb-ottersleben-vfb-merseburg",
+          "name": "Mediengruppe Mitteldeutschland: bestätigter kostenloser Video-Livestream; Kameraproduktion und Anstoßzeit bestätigt"
+        },
+        {
+          "url": "https://www.fussball.de/mannschaft/vfb-ottersleben-vfb-ottersleben-ev-sachsen-anhalt/-/saison/2627/team-id/011MIEVQT0000000VTVG0001VTR8C1K7",
+          "name": "Offizieller Spielplan: bestätigte Partie und Anstoßzeit"
+        }
+      ],
+      "channelLinks": {
+        "Mediengruppe Mitteldeutschland": "https://mediathek.mediengruppe-mitteldeutschland.de/event/85823/vfb-ottersleben-vfb-merseburg"
+      },
+      "groups": [
+        "other",
+        "free"
+      ],
+      "verifiedAt": "2026-12-05T14:28:34.370030+00:00"
     },
     "dataUpdated": "2026-12-05"
   }
