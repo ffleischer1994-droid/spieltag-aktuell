@@ -9388,11 +9388,18 @@
       "home": "1. FSV Mainz 05 (U19)",
       "away": "SV Darmstadt 98 (U19)",
       "channels": [
-        "Sky Sport (YouTube)",
-        "skysport.de"
+        "Sky Sport (YouTube) (Konferenz)",
+        "skysport.de (Konferenz)",
+        "Sky Sport Bundesliga (Konferenz)",
+        "Sky Sport News (Konferenz)",
+        "Sky Sport News HD (Livestream) (Konferenz)",
+        "Sky Sport News HD (mobil) (Konferenz)",
+        "Sky Sport Top Event (Konferenz)",
+        "WOW (Konferenz)"
       ],
       "groups": [
-        "sky"
+        "sky",
+        "free"
       ],
       "sources": [
         {
@@ -9402,9 +9409,16 @@
         {
           "url": "https://fussballgucken.info/match/199535/u19-dfb-nachwuchsliga/1-fsv-mainz-05-u19-sv-darmstadt-98-u19",
           "name": "Übertragungsdetails"
+        },
+        {
+          "url": "https://sport.sky.de/fussball/artikel/dfb-nachwuchsligen-live-alle-infos-zur-uebertragung-im-kostenlosen-stream/13183722/34090",
+          "name": "Sky: bestätigte Zweierkonferenz; kostenlos auf skysport.de und YouTube"
         }
       ],
-      "verifiedAt": "2026-12-05T07:38:19.542904+00:00"
+      "verifiedAt": "2026-12-05T11:12:36.836507+00:00",
+      "channelLinks": {
+        "skysport.de (Konferenz)": "https://sport.sky.de/fussball/artikel/dfb-nachwuchsligen-live-alle-infos-zur-uebertragung-im-kostenlosen-stream/13183722/34090"
+      }
     },
     "dataUpdated": "2026-12-05"
   },
@@ -9418,11 +9432,18 @@
       "home": "Fortuna Düsseldorf (U19)",
       "away": "FC Schalke 04 (U19)",
       "channels": [
-        "Sky Sport (YouTube)",
-        "skysport.de"
+        "Sky Sport (YouTube) (Konferenz)",
+        "skysport.de (Konferenz)",
+        "Sky Sport Bundesliga (Konferenz)",
+        "Sky Sport News (Konferenz)",
+        "Sky Sport News HD (Livestream) (Konferenz)",
+        "Sky Sport News HD (mobil) (Konferenz)",
+        "Sky Sport Top Event (Konferenz)",
+        "WOW (Konferenz)"
       ],
       "groups": [
-        "sky"
+        "sky",
+        "free"
       ],
       "sources": [
         {
@@ -9432,9 +9453,16 @@
         {
           "url": "https://fussballgucken.info/match/199536/u19-dfb-nachwuchsliga/fortuna-duesseldorf-u19-fc-schalke-04-u19",
           "name": "Übertragungsdetails"
+        },
+        {
+          "url": "https://sport.sky.de/fussball/artikel/dfb-nachwuchsligen-live-alle-infos-zur-uebertragung-im-kostenlosen-stream/13183722/34090",
+          "name": "Sky: bestätigte Zweierkonferenz; kostenlos auf skysport.de und YouTube"
         }
       ],
-      "verifiedAt": "2026-12-05T07:38:19.472291+00:00"
+      "verifiedAt": "2026-12-05T11:12:36.896116+00:00",
+      "channelLinks": {
+        "skysport.de (Konferenz)": "https://sport.sky.de/fussball/artikel/dfb-nachwuchsligen-live-alle-infos-zur-uebertragung-im-kostenlosen-stream/13183722/34090"
+      }
     },
     "dataUpdated": "2026-12-05"
   },
@@ -15418,10 +15446,12 @@
       "away": "Slavia Prag (U19)",
       "channels": [
         "blue Sport (CH)",
+        "DAZN",
         "UEFA.tv"
       ],
       "groups": [
-        "other"
+        "other",
+        "dazn"
       ],
       "sources": [
         {
@@ -15435,9 +15465,13 @@
         {
           "url": "https://www.uefa.tv/section/home",
           "name": "UEFA.tv: bestätigter Live-Sendeplan, Uhrzeiten Europe/Berlin"
+        },
+        {
+          "url": "https://www.tvinfo.de/tv-programm/dazn/08.12.2026",
+          "name": "TV-Programm: Bayern U19 gegen Slavia Prag am 8. Dezember auf DAZN"
         }
       ],
-      "verifiedAt": "2026-12-05T07:38:30.795703+00:00"
+      "verifiedAt": "2026-12-05T11:13:40.349200+00:00"
     },
     "dataUpdated": "2026-12-05"
   },
@@ -18807,6 +18841,109 @@
         }
       ],
       "verifiedAt": "2026-12-05T07:38:46.424450+00:00"
+    },
+    "dataUpdated": "2026-12-05"
+  },
+  "2026-12-05|1899 Hoffenheim (U19)|SC Freiburg (U19)": {
+    "path": "spiel/1899-hoffenheim-u19-sc-freiburg-u19-2026-12-05",
+    "game": {
+      "date": "2026-12-05",
+      "time": "13:00",
+      "competition": "U19-DFB-Nachwuchsliga",
+      "country": "Deutschland",
+      "home": "1899 Hoffenheim (U19)",
+      "away": "SC Freiburg (U19)",
+      "channels": [
+        "skysport.de"
+      ],
+      "sources": [
+        {
+          "url": "https://sport.sky.de/fussball/artikel/dfb-nachwuchsligen-live-alle-infos-zur-uebertragung-im-kostenlosen-stream/13183722/34090",
+          "name": "Sky: bestätigter kostenloser Livestream; Sendebeginn 12:55 Uhr"
+        },
+        {
+          "url": "https://www.fussball.de/verein/tsg-hoffenheim-baden/-/id/00ES8GN9B8000055VV0AG08LVUPGND5I",
+          "name": "Offizieller Spielplan: 5. Dezember 2026 um 13 Uhr"
+        }
+      ],
+      "channelLinks": {
+        "skysport.de": "https://sport.sky.de/fussball/artikel/dfb-nachwuchsligen-live-alle-infos-zur-uebertragung-im-kostenlosen-stream/13183722/34090"
+      },
+      "groups": [
+        "free",
+        "sky"
+      ],
+      "verifiedAt": "2026-12-05T11:17:20.128256+00:00"
+    },
+    "dataUpdated": "2026-12-05"
+  },
+  "2026-12-08|West Ham United|FC Middlesbrough": {
+    "path": "spiel/west-ham-united-fc-middlesbrough-2026-12-08",
+    "game": {
+      "date": "2026-12-08",
+      "time": "21:00",
+      "competition": "EFL Championship (England)",
+      "country": "England",
+      "home": "West Ham United",
+      "away": "FC Middlesbrough",
+      "channels": [
+        "Sky Sport Premier League",
+        "WOW"
+      ],
+      "groups": [
+        "sky"
+      ],
+      "sources": [
+        {
+          "url": "https://fussballgucken.info/fussball-heute?date=2026-12-08",
+          "name": "fußballgucken.info – Tagesplan 2026-12-08"
+        },
+        {
+          "url": "https://fussballgucken.info/match/200187/efl-championship-england/west-ham-united-fc-middlesbrough",
+          "name": "Übertragungsdetails"
+        }
+      ],
+      "verifiedAt": "2026-12-05T11:13:49.116285+00:00"
+    },
+    "dataUpdated": "2026-12-05"
+  },
+  "2026-12-11|Bolton Wanderers|Wrexham A.F.C.": {
+    "path": "spiel/bolton-wanderers-wrexham-a-f-c-2026-12-11",
+    "game": {
+      "date": "2026-12-11",
+      "time": "21:00",
+      "competition": "EFL Championship (England)",
+      "country": "England",
+      "home": "Bolton Wanderers",
+      "away": "Wrexham A.F.C.",
+      "channels": [
+        "Sky Sport Premier League",
+        "WOW",
+        "Sky Sport (YouTube)",
+        "skysport.de"
+      ],
+      "groups": [
+        "sky",
+        "free"
+      ],
+      "sources": [
+        {
+          "url": "https://fussballgucken.info/fussball-heute?date=2026-12-11",
+          "name": "fußballgucken.info – Tagesplan 2026-12-11"
+        },
+        {
+          "url": "https://fussballgucken.info/match/200186/efl-championship-england/bolton-wanderers-wrexham-a-f-c",
+          "name": "Übertragungsdetails"
+        },
+        {
+          "url": "https://sport.sky.de/fussball/artikel/efl-live-auf-sky-sport-im-kostenlosen-stream/13569953/34174",
+          "name": "Sky: Bolton gegen Wrexham am 11. Dezember um 21 Uhr im kostenlosen Stream"
+        }
+      ],
+      "verifiedAt": "2026-12-05T11:14:25.077925+00:00",
+      "channelLinks": {
+        "skysport.de": "https://sport.sky.de/fussball/artikel/efl-live-auf-sky-sport-im-kostenlosen-stream/13569953/34174"
+      }
     },
     "dataUpdated": "2026-12-05"
   }
