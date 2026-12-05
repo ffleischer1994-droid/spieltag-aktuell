@@ -1441,6 +1441,36 @@ VERIFIED_BROADCASTS[('2026-12-06', 'https://fussballgucken.info/match/200196/fra
 
 VERIFIED_COMPETITIONS[('2026-12-05', 'https://fussballgucken.info/match/200194/wm-2027-frauen/italien-frauen-finnland-frauen')] = ('WM-Qualifikation (Frauen, Playoffs)', 'https://www.figc.it/it/nazionali/news/le-azzurre-salutano-coverciano-e-volano-in-finlandia-martedi-a-helsinki-scatta-la-volata-verso-il-mondiale-ox9bxki2')
 
+# Verified free Oberliga camera streams for the newly added day.
+VERIFIED_ADDITIONAL_FIXTURES += [{'date': '2026-12-13',
+  'time': '13:00',
+  'competition': 'NOFV-Oberliga Süd',
+  'country': 'Deutschland',
+  'home': 'VfB 1921 Krieschow',
+  'away': 'SSC Weißenfels',
+  'channels': ['Mediengruppe Mitteldeutschland'],
+  'freeChannels': ['Mediengruppe Mitteldeutschland'],
+  'sources': [{'url': 'https://mediathek.mediengruppe-mitteldeutschland.de/event/89655/vfb-1921-krieschow-ssc-weissenfels',
+               'name': 'Mediengruppe Mitteldeutschland: bestätigter kostenloser Video-Livestream, 13. '
+                       'Dezember 13 Uhr'},
+              {'url': 'https://www.fussball.de/mannschaft/vfb-1921-krieschow-vfb-1921-krieschow-brandenburg/-/saison/2627/team-id/011MIE1T80000000VTVG0001VTR8C1K7',
+               'name': 'FUSSBALL.DE: offizieller Spielplan, 13. Dezember 2026 um 13 Uhr'}],
+  'channelLinks': {'Mediengruppe Mitteldeutschland': 'https://mediathek.mediengruppe-mitteldeutschland.de/event/89655/vfb-1921-krieschow-ssc-weissenfels'}},
+ {'date': '2026-12-13',
+  'time': '13:00',
+  'competition': 'NOFV-Oberliga Nord',
+  'country': 'Deutschland',
+  'home': '1. FC Lok Stendal',
+  'away': 'TuS Makkabi Berlin',
+  'channels': ['Mediengruppe Mitteldeutschland'],
+  'freeChannels': ['Mediengruppe Mitteldeutschland'],
+  'sources': [{'url': 'https://mediathek.mediengruppe-mitteldeutschland.de/event/89634/1-fc-lok-stendal-tus-makkabi-berlin',
+               'name': 'Mediengruppe Mitteldeutschland: bestätigter kostenloser Video-Livestream, 13. '
+                       'Dezember 13 Uhr'},
+              {'url': 'https://www.fussball.de/mannschaft/1-fc-lok-stendal-1fc-lok-stendal-ev-sachsen-anhalt/-/saison/2627/team-id/011MICMSCK000000VTVG0001VTR8C1K7',
+               'name': 'FUSSBALL.DE: offizieller Spielplan, 13. Dezember 2026 um 13 Uhr'}],
+  'channelLinks': {'Mediengruppe Mitteldeutschland': 'https://mediathek.mediengruppe-mitteldeutschland.de/event/89634/1-fc-lok-stendal-tus-makkabi-berlin'}}]
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--today')
