@@ -1,43 +1,4 @@
 {
-  "2026-11-28|Central Coast Mariners|Auckland FC": {
-    "path": "spiel/central-coast-mariners-auckland-fc-2026-11-28",
-    "game": {
-      "date": "2026-11-28",
-      "time": "09:40",
-      "competition": "A-League (Australien)",
-      "country": "Australien",
-      "home": "Central Coast Mariners",
-      "away": "Auckland FC",
-      "channels": [
-        "blue Sport (CH)",
-        "Sportdigital Fussball",
-        "OneFootball",
-        "Sportdigital.de (Livestream)",
-        "Sportdigital+",
-        "Sportdigital Fussball (MagentaSport)",
-        "Sportdigital Fussball (MagentaTV)",
-        "Sportdigital Fussball (via DAZN)",
-        "Sportdigital Fussball HD (Sky)"
-      ],
-      "groups": [
-        "other",
-        "dazn",
-        "sky"
-      ],
-      "sources": [
-        {
-          "url": "https://fussballgucken.info/fussball-heute?date=2026-11-28",
-          "name": "fußballgucken.info – Tagesplan 2026-11-28"
-        },
-        {
-          "url": "https://fussballgucken.info/match/198884/a-league-australien/central-coast-mariners-auckland-fc",
-          "name": "Übertragungsdetails"
-        }
-      ],
-      "verifiedAt": "2026-11-28T16:50:29.852730+00:00"
-    },
-    "dataUpdated": "2026-11-28"
-  },
   "2026-11-28|Dynamo Kiew|FC Chornomorets Odessa": {
     "path": "spiel/dynamo-kiew-fc-chornomorets-odessa-2026-11-28",
     "game": {
@@ -18944,6 +18905,138 @@
       "channelLinks": {
         "skysport.de": "https://sport.sky.de/fussball/artikel/efl-live-auf-sky-sport-im-kostenlosen-stream/13569953/34174"
       }
+    },
+    "dataUpdated": "2026-12-05"
+  },
+  "2026-12-05|Burger BC 08|SV Stahl Thale": {
+    "path": "spiel/burger-bc-08-sv-stahl-thale-2026-12-05",
+    "game": {
+      "date": "2026-12-05",
+      "time": "13:00",
+      "competition": "Landesliga Sachsen-Anhalt Nord",
+      "country": "Deutschland",
+      "home": "Burger BC 08",
+      "away": "SV Stahl Thale",
+      "channels": [
+        "Mediengruppe Mitteldeutschland"
+      ],
+      "sources": [
+        {
+          "url": "https://mediathek.mediengruppe-mitteldeutschland.de/event/89637/burger-bc-sv-stahl-thale",
+          "name": "Mediengruppe Mitteldeutschland: bestätigter kostenloser Video-Livestream, ohne Login oder Bezahlschranke"
+        },
+        {
+          "url": "https://www.fussball.de/mannschaft/burger-bc-08-i-burger-ballspiel-club-08-ev-sachsen-anhalt/-/saison/2627/team-id/011MIANI40000000VTVG0001VTR8C1K7",
+          "name": "Offizieller Spielplan: 5. Dezember 2026, 13 Uhr"
+        }
+      ],
+      "channelLinks": {
+        "Mediengruppe Mitteldeutschland": "https://mediathek.mediengruppe-mitteldeutschland.de/event/89637/burger-bc-sv-stahl-thale"
+      },
+      "groups": [
+        "other",
+        "free"
+      ],
+      "verifiedAt": "2026-12-05T13:19:45.440261+00:00"
+    },
+    "dataUpdated": "2026-12-05"
+  },
+  "2026-12-05|SSC Weißenfels|VfB Empor Glauchau": {
+    "path": "spiel/ssc-weissenfels-vfb-empor-glauchau-2026-12-05",
+    "game": {
+      "date": "2026-12-05",
+      "time": "13:00",
+      "competition": "NOFV-Oberliga Süd",
+      "country": "Deutschland",
+      "home": "SSC Weißenfels",
+      "away": "VfB Empor Glauchau",
+      "channels": [
+        "Mediengruppe Mitteldeutschland"
+      ],
+      "sources": [
+        {
+          "url": "https://mediathek.mediengruppe-mitteldeutschland.de/event/89654/ssc-weissenfels-vfb-empor-glauchau",
+          "name": "Mediengruppe Mitteldeutschland: bestätigter kostenloser Video-Livestream, ohne Login oder Bezahlschranke"
+        },
+        {
+          "url": "https://www.fussball.de/mannschaft/ssc-weissenfels-ssc-weissenfels-ev-sachsen-anhalt/-/saison/2627/team-id/02400SHVSK000000VS548984VS0FQV4H",
+          "name": "Offizieller Spielplan: 5. Dezember 2026, 13 Uhr"
+        }
+      ],
+      "channelLinks": {
+        "Mediengruppe Mitteldeutschland": "https://mediathek.mediengruppe-mitteldeutschland.de/event/89654/ssc-weissenfels-vfb-empor-glauchau"
+      },
+      "groups": [
+        "other",
+        "free"
+      ],
+      "verifiedAt": "2026-12-05T13:19:45.440270+00:00"
+    },
+    "dataUpdated": "2026-12-05"
+  },
+  "2026-12-05|SV Dessau 05|1. FC Bitterfeld-Wolfen": {
+    "path": "spiel/sv-dessau-05-1-fc-bitterfeld-wolfen-2026-12-05",
+    "game": {
+      "date": "2026-12-05",
+      "time": "13:00",
+      "competition": "Verbandsliga Sachsen-Anhalt",
+      "country": "Deutschland",
+      "home": "SV Dessau 05",
+      "away": "1. FC Bitterfeld-Wolfen",
+      "channels": [
+        "Mediengruppe Mitteldeutschland"
+      ],
+      "sources": [
+        {
+          "url": "https://mediathek.mediengruppe-mitteldeutschland.de/event/89630/sv-dessau-05-1-fc-bitterfeld-wolfen",
+          "name": "Mediengruppe Mitteldeutschland: bestätigter kostenloser Video-Livestream, ohne Login oder Bezahlschranke"
+        },
+        {
+          "url": "https://www.fussball.de/mannschaft/sv-dessau-05-sv-dessau-05-ev-sachsen-anhalt/-/saison/2627/team-id/011MIDJ2M8000000VTVG0001VTR8C1K7",
+          "name": "Offizieller Spielplan: 5. Dezember 2026, 13 Uhr"
+        }
+      ],
+      "channelLinks": {
+        "Mediengruppe Mitteldeutschland": "https://mediathek.mediengruppe-mitteldeutschland.de/event/89630/sv-dessau-05-1-fc-bitterfeld-wolfen"
+      },
+      "groups": [
+        "other",
+        "free"
+      ],
+      "verifiedAt": "2026-12-05T13:19:45.440242+00:00"
+    },
+    "dataUpdated": "2026-12-05"
+  },
+  "2026-12-05|SV Merseburg 99|SG Eisdorf": {
+    "path": "spiel/sv-merseburg-99-sg-eisdorf-2026-12-05",
+    "game": {
+      "date": "2026-12-05",
+      "time": "13:00",
+      "competition": "Kreisoberliga Saalekreis",
+      "country": "Deutschland",
+      "home": "SV Merseburg 99",
+      "away": "SG Eisdorf",
+      "channels": [
+        "Mediengruppe Mitteldeutschland"
+      ],
+      "sources": [
+        {
+          "url": "https://mediathek.mediengruppe-mitteldeutschland.de/event/89648/sv-merseburg-99-sg-eisdorf",
+          "name": "Mediengruppe Mitteldeutschland: bestätigter kostenloser Video-Livestream, ohne Login oder Bezahlschranke"
+        },
+        {
+          "url": "https://www.fussball.de/mannschaft/sv-merseburg-99-sv-merseburg-99-sachsen-anhalt/-/saison/2627/team-id/02BJO1H3KC000000VS5489B2VSTV5UGM",
+          "name": "Offizieller Spielplan: 5. Dezember 2026, 13 Uhr"
+        }
+      ],
+      "channelLinks": {
+        "Mediengruppe Mitteldeutschland": "https://mediathek.mediengruppe-mitteldeutschland.de/event/89648/sv-merseburg-99-sg-eisdorf"
+      },
+      "groups": [
+        "other",
+        "free"
+      ],
+      "verifiedAt": "2026-12-05T13:19:45.440267+00:00"
     },
     "dataUpdated": "2026-12-05"
   }
