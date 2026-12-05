@@ -6356,6 +6356,7 @@
     "home": "FC Kopenhagen",
     "away": "FC Lugano",
     "channels": [
+      "blue Sport (CH)",
       "RSI LA 2 (CH)",
       "RTS 2 (CH)",
       "SRF zwei (CH)",
@@ -6376,7 +6377,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:04.490932+00:00"
+    "verifiedAt": "2026-12-05T19:10:09.419076+00:00"
   },
   {
     "date": "2026-12-10",
@@ -6547,9 +6548,39 @@
     "time": "18:45",
     "competition": "UEFA Conference League",
     "country": "International",
+    "home": "Riga FC",
+    "away": "Atalanta Bergamo",
+    "channels": [
+      "blue Sport (CH)"
+    ],
+    "groups": [
+      "other"
+    ],
+    "sources": [
+      {
+        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-10",
+        "name": "fußballgucken.info – Tagesplan 2026-12-10"
+      },
+      {
+        "url": "https://fussballgucken.info/match/198678/uefa-conference-league/riga-fc-atalanta-bergamo",
+        "name": "Übertragungsdetails"
+      },
+      {
+        "url": "https://de.uefa.com/uefaconferenceleague/news/02a8-217720db549e-2b1d9416bbaf-1000--conference-league-2026-27-alle-spiele-der-ligaphase/",
+        "name": "UEFA: bestätigte Paarung und Anstoßzeit der Conference-League-Ligaphase"
+      }
+    ],
+    "verifiedAt": "2026-12-05T19:10:09.174073+00:00"
+  },
+  {
+    "date": "2026-12-10",
+    "time": "18:45",
+    "competition": "UEFA Conference League",
+    "country": "International",
     "home": "SC Freiburg",
     "away": "Panathinaikos Athen",
     "channels": [
+      "blue Sport (CH)",
       "RTL+",
       "RTL+ (MagentaTV)",
       "RTL+ (Prime Video)",
@@ -6582,7 +6613,7 @@
         "name": "RTL+: bestätigter Livestream am 10. Dezember 2026; Sendebeginn vor Anstoß"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:04.466086+00:00",
+    "verifiedAt": "2026-12-05T19:10:09.405844+00:00",
     "channelLinks": {
       "RTL+": "https://plus.rtl.de/rtlplus-root/sc-freiburg-panathinaikos-athen-rtl-f_248"
     }
@@ -6793,6 +6824,7 @@
     "home": "Brighton and Hove Albion",
     "away": "AS Monaco",
     "channels": [
+      "blue Sport (CH)",
       "RTL+",
       "RTL+ (MagentaTV)",
       "RTL+ (Prime Video)",
@@ -6817,10 +6849,47 @@
         "name": "RTL+: bestätigter Livestream am 10. Dezember 2026; Sendebeginn vor Anstoß"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:05.306741+00:00",
+    "verifiedAt": "2026-12-05T19:10:19.998893+00:00",
     "channelLinks": {
       "RTL+": "https://plus.rtl.de/rtlplus-root/brighton-and-hove-albion-as-monaco-rtl-f_130"
     }
+  },
+  {
+    "date": "2026-12-10",
+    "time": "21:00",
+    "competition": "UEFA Conference League",
+    "country": "International",
+    "home": "FC Thun",
+    "away": "KAA Gent",
+    "channels": [
+      "blue Sport (CH)"
+    ],
+    "groups": [
+      "other"
+    ],
+    "sources": [
+      {
+        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-10",
+        "name": "fußballgucken.info – Tagesplan 2026-12-10"
+      },
+      {
+        "url": "https://fussballgucken.info/match/198684/uefa-conference-league/fc-thun-kaa-gent",
+        "name": "Übertragungsdetails"
+      },
+      {
+        "url": "https://de.uefa.com/uefaconferenceleague/news/02a8-217720db549e-2b1d9416bbaf-1000--conference-league-2026-27-alle-spiele-der-ligaphase/",
+        "name": "UEFA: bestätigte Paarung und Anstoßzeit der Conference-League-Ligaphase"
+      },
+      {
+        "url": "https://www.fcthun.ch/de/club/veranstaltungskalender/international",
+        "name": "FC Thun: Gent am 10. Dezember um 21 Uhr"
+      },
+      {
+        "url": "https://sport.sky.ch/de/sp/competition/443",
+        "name": "Sky Schweiz: Thun–Gent ausdrücklich im blue-Sport-Programm"
+      }
+    ],
+    "verifiedAt": "2026-12-05T19:10:19.965353+00:00"
   },
   {
     "date": "2026-12-10",
