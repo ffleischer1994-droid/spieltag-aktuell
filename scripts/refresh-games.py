@@ -1436,6 +1436,11 @@ VERIFIED_ADDITIONAL_FIXTURES += [{'date': '2026-12-05',
   'channelLinks': {'Mediengruppe Mitteldeutschland': 'https://mediathek.mediengruppe-mitteldeutschland.de/event/89662/vfb-auerbach-1906-vfb-germania-halberstadt'},
   'freeChannels': ['Mediengruppe Mitteldeutschland']}]
 
+# Match the guide's abbreviated women's names to the verified reserve-team fixture.
+VERIFIED_BROADCASTS[('2026-12-06', 'https://fussballgucken.info/match/200196/frauen-regionalliga-nordost/hansa-rostock-frauen-rb-leipzig-frauen')] = {'home': 'FC Hansa Rostock ♀', 'away': 'RB Leipzig ♀ (U23)', 'channels': ['Mediengruppe Mitteldeutschland'], 'freeChannels': {'Mediengruppe Mitteldeutschland'}, 'url': 'https://mediathek.mediengruppe-mitteldeutschland.de/event/89626/fc-hansa-rostock-rb-leipzig', 'name': 'Mediengruppe Mitteldeutschland: Frauen-Regionalliga, RB Leipzig U23, kostenloser Kamerastream', 'channelLinks': {'Mediengruppe Mitteldeutschland': 'https://mediathek.mediengruppe-mitteldeutschland.de/event/89626/fc-hansa-rostock-rb-leipzig'}}
+
+VERIFIED_COMPETITIONS[('2026-12-05', 'https://fussballgucken.info/match/200194/wm-2027-frauen/italien-frauen-finnland-frauen')] = ('WM-Qualifikation (Frauen, Playoffs)', 'https://www.figc.it/it/nazionali/news/le-azzurre-salutano-coverciano-e-volano-in-finlandia-martedi-a-helsinki-scatta-la-volata-verso-il-mondiale-ox9bxki2')
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--today')
