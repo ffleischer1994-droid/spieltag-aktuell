@@ -147,6 +147,9 @@ VERIFIED_COMPETITIONS = {
 
 # Researched video coverage missing from the listing; date-scoped and sourced.
 VERIFIED_BROADCASTS = {
+    ('2026-12-06', 'https://fussballgucken.info/match/199535/u19-dfb-nachwuchsliga/1-fsv-mainz-05-u19-sv-darmstadt-98-u19'): {'channels': ['Sky Sport (YouTube) (Konferenz)', 'skysport.de (Konferenz)', 'Sky Sport Bundesliga (Konferenz)', 'Sky Sport News (Konferenz)', 'Sky Sport News HD (Livestream) (Konferenz)', 'Sky Sport News HD (mobil) (Konferenz)', 'Sky Sport Top Event (Konferenz)', 'WOW (Konferenz)'], 'url': 'https://sport.sky.de/fussball/artikel/dfb-nachwuchsligen-live-alle-infos-zur-uebertragung-im-kostenlosen-stream/13183722/34090', 'name': 'Sky: bestätigte Zweierkonferenz; kostenlos auf skysport.de und YouTube', 'freeChannels': {'skysport.de (Konferenz)', 'Sky Sport (YouTube) (Konferenz)'}, 'channelLinks': {'skysport.de (Konferenz)': 'https://sport.sky.de/fussball/artikel/dfb-nachwuchsligen-live-alle-infos-zur-uebertragung-im-kostenlosen-stream/13183722/34090'}},
+    ('2026-12-06', 'https://fussballgucken.info/match/199536/u19-dfb-nachwuchsliga/fortuna-duesseldorf-u19-fc-schalke-04-u19'): {'channels': ['Sky Sport (YouTube) (Konferenz)', 'skysport.de (Konferenz)', 'Sky Sport Bundesliga (Konferenz)', 'Sky Sport News (Konferenz)', 'Sky Sport News HD (Livestream) (Konferenz)', 'Sky Sport News HD (mobil) (Konferenz)', 'Sky Sport Top Event (Konferenz)', 'WOW (Konferenz)'], 'url': 'https://sport.sky.de/fussball/artikel/dfb-nachwuchsligen-live-alle-infos-zur-uebertragung-im-kostenlosen-stream/13183722/34090', 'name': 'Sky: bestätigte Zweierkonferenz; kostenlos auf skysport.de und YouTube', 'freeChannels': {'skysport.de (Konferenz)', 'Sky Sport (YouTube) (Konferenz)'}, 'channelLinks': {'skysport.de (Konferenz)': 'https://sport.sky.de/fussball/artikel/dfb-nachwuchsligen-live-alle-infos-zur-uebertragung-im-kostenlosen-stream/13183722/34090'}},
+    ('2026-12-11', 'https://fussballgucken.info/match/200186/efl-championship-england/bolton-wanderers-wrexham-a-f-c'): {'channels': ['Sky Sport (YouTube)', 'skysport.de'], 'url': 'https://sport.sky.de/fussball/artikel/efl-live-auf-sky-sport-im-kostenlosen-stream/13569953/34174', 'name': 'Sky: Bolton gegen Wrexham am 11. Dezember um 21 Uhr im kostenlosen Stream', 'freeChannels': {'skysport.de', 'Sky Sport (YouTube)'}, 'channelLinks': {'skysport.de': 'https://sport.sky.de/fussball/artikel/efl-live-auf-sky-sport-im-kostenlosen-stream/13569953/34174'}},
     ('2026-12-08', 'https://fussballgucken.info/match/192223/uefa-champions-league/fc-villarreal-sabah-fk'): {'channels': ['Sky Sport Austria 1 (AT, Konferenz)', 'Sky Sport Austria 4 (AT)'],
  'url': 'https://www.sky.at/sport/fussball/uefa-champions-league/sendeplan-der-dienstag',
  'name': 'Sky Österreich: offizieller Einzelspiel-Sendeplan; Sky Sport Austria 1 zeigt die Konferenz'},
@@ -392,6 +395,9 @@ VERIFIED_BROADCASTS = {
 
 # Match-specific listings contradicted by official broadcaster information.
 EXCLUDED_BROADCASTS = {
+    # Both U19 fixtures are shown together in a two-match conference.
+    ('2026-12-06', 'https://fussballgucken.info/match/199535/u19-dfb-nachwuchsliga/1-fsv-mainz-05-u19-sv-darmstadt-98-u19'): {'Sky Sport News HD (Livestream)', 'skysport.de', 'Sky Sport News HD (mobil)', 'Sky Sport Top Event', 'WOW', 'Sky Sport (YouTube)', 'Sky Sport Bundesliga', 'Sky Sport News'},
+    ('2026-12-06', 'https://fussballgucken.info/match/199536/u19-dfb-nachwuchsliga/fortuna-duesseldorf-u19-fc-schalke-04-u19'): {'Sky Sport News HD (Livestream)', 'skysport.de', 'Sky Sport News HD (mobil)', 'Sky Sport Top Event', 'WOW', 'Sky Sport (YouTube)', 'Sky Sport Bundesliga', 'Sky Sport News'},
     ('2026-12-08', 'https://fussballgucken.info/match/192223/uefa-champions-league/fc-villarreal-sabah-fk'): {'Sky Sport Austria 1 (AT)'},
     ('2026-12-08', 'https://fussballgucken.info/match/192222/uefa-champions-league/viking-stavanger-fk-feyenoord-rotterdam'): {'Sky Sport Austria 1 (AT)'},
     ('2026-12-08', 'https://fussballgucken.info/match/192224/uefa-champions-league/aek-athen-galatasaray-istanbul'): {'Sky Sport Austria 1 (AT)'},
@@ -1115,7 +1121,10 @@ def channels_from(element):
 def groups_for(channels):
     groups = []
     for c in channels:
-        if 'DAZN' in c and c not in DAZN_REGION_LINKS: group = 'dazn'
+        if c in {'skysport.de', 'Sky Sport (YouTube)'}:
+            group = 'sky'
+            if 'free' not in groups: groups.append('free')
+        elif 'DAZN' in c and c not in DAZN_REGION_LINKS: group = 'dazn'
         elif re.search(r'Sky|WOW', c, re.I) and not re.search(r'\((?:AT|CH)(?:,|\))', c): group = 'sky'
         elif 'Prime' in c: group = 'prime'
         elif c in {'NITRO', 'Pluto TV', 'DynamoTV (YouTube)', 'Greuther Fürth (YouTube)', 'HSV (YouTube)', 'FCEnergieTV (YouTube)', 'Baller League UK (YouTube)'}: group = 'free'
@@ -1280,6 +1289,9 @@ VERIFIED_ADDITIONAL_FIXTURES += [
               'name': 'DFL – offizielle Anstoßzeit 21 Uhr'},
          ]),
 ]
+
+
+VERIFIED_ADDITIONAL_FIXTURES += [{'date': '2026-12-05', 'time': '13:00', 'competition': 'U19-DFB-Nachwuchsliga', 'country': 'Deutschland', 'home': '1899 Hoffenheim (U19)', 'away': 'SC Freiburg (U19)', 'channels': ['skysport.de'], 'sources': [{'url': 'https://sport.sky.de/fussball/artikel/dfb-nachwuchsligen-live-alle-infos-zur-uebertragung-im-kostenlosen-stream/13183722/34090', 'name': 'Sky: bestätigter kostenloser Livestream; Sendebeginn 12:55 Uhr'}, {'url': 'https://www.fussball.de/verein/tsg-hoffenheim-baden/-/id/00ES8GN9B8000055VV0AG08LVUPGND5I', 'name': 'Offizieller Spielplan: 5. Dezember 2026 um 13 Uhr'}], 'channelLinks': {'skysport.de': 'https://sport.sky.de/fussball/artikel/dfb-nachwuchsligen-live-alle-infos-zur-uebertragung-im-kostenlosen-stream/13183722/34090'}}]
 
 
 def main():
