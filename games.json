@@ -31,7 +31,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:09:49.866879+00:00"
+    "verifiedAt": "2026-12-06T01:40:15.681845+00:00"
   },
   {
     "date": "2026-12-06",
@@ -57,7 +57,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:09:49.939791+00:00"
+    "verifiedAt": "2026-12-06T01:40:15.656467+00:00"
   },
   {
     "date": "2026-12-06",
@@ -94,7 +94,7 @@
         "name": "Sky: bestätigte Zweierkonferenz; kostenlos auf skysport.de und YouTube"
       }
     ],
-    "verifiedAt": "2026-12-05T17:09:49.993461+00:00",
+    "verifiedAt": "2026-12-06T01:40:15.644480+00:00",
     "channelLinks": {
       "skysport.de (Konferenz)": "https://sport.sky.de/fussball/artikel/dfb-nachwuchsligen-live-alle-infos-zur-uebertragung-im-kostenlosen-stream/13183722/34090"
     }
@@ -134,7 +134,7 @@
         "name": "Sky: bestätigte Zweierkonferenz; kostenlos auf skysport.de und YouTube"
       }
     ],
-    "verifiedAt": "2026-12-05T17:09:49.909160+00:00",
+    "verifiedAt": "2026-12-06T01:40:15.697073+00:00",
     "channelLinks": {
       "skysport.de (Konferenz)": "https://sport.sky.de/fussball/artikel/dfb-nachwuchsligen-live-alle-infos-zur-uebertragung-im-kostenlosen-stream/13183722/34090"
     }
@@ -162,7 +162,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:09:49.972500+00:00"
+    "verifiedAt": "2026-12-06T01:40:15.678308+00:00"
   },
   {
     "date": "2026-12-06",
@@ -174,7 +174,23 @@
     "channels": [
       "Mediengruppe Mitteldeutschland"
     ],
+    "groups": [
+      "other",
+      "free"
+    ],
     "sources": [
+      {
+        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-06",
+        "name": "fußballgucken.info – Tagesplan 2026-12-06"
+      },
+      {
+        "url": "https://fussballgucken.info/match/200196/frauen-regionalliga-nordost/hansa-rostock-frauen-rb-leipzig-frauen",
+        "name": "Übertragungsdetails"
+      },
+      {
+        "url": "https://mediathek.mediengruppe-mitteldeutschland.de/event/89626/fc-hansa-rostock-rb-leipzig",
+        "name": "Mediengruppe Mitteldeutschland: Frauen-Regionalliga, RB Leipzig U23, kostenloser Kamerastream"
+      },
       {
         "url": "https://mediathek.mediengruppe-mitteldeutschland.de/event/89626/fc-hansa-rostock-rb-leipzig",
         "name": "Mediengruppe Mitteldeutschland: bestätigter Livestream am 6. Dezember ab 12 Uhr"
@@ -192,14 +208,10 @@
         "name": "Offizieller Spielplan: bestätigte Partie und Anstoßzeit"
       }
     ],
+    "verifiedAt": "2026-12-06T01:40:15.590883+00:00",
     "channelLinks": {
       "Mediengruppe Mitteldeutschland": "https://mediathek.mediengruppe-mitteldeutschland.de/event/89626/fc-hansa-rostock-rb-leipzig"
-    },
-    "groups": [
-      "other",
-      "free"
-    ],
-    "verifiedAt": "2026-12-05T17:10:15.448068+00:00"
+    }
   },
   {
     "date": "2026-12-06",
@@ -232,7 +244,7 @@
         "name": "BVB: bestätigte Anstoßzeit und Pluto-TV-Übertragung am 6. Dezember um 12:30 Uhr"
       }
     ],
-    "verifiedAt": "2026-12-05T17:09:50.495915+00:00"
+    "verifiedAt": "2026-12-06T01:40:16.223138+00:00"
   },
   {
     "date": "2026-12-06",
@@ -257,7 +269,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:09:49.953608+00:00"
+    "verifiedAt": "2026-12-06T01:40:16.174003+00:00"
   },
   {
     "date": "2026-12-06",
@@ -291,7 +303,7 @@
         "name": "Offizieller Spielplan: bestätigte Partie und Anstoßzeit"
       }
     ],
-    "verifiedAt": "2026-12-05T17:09:50.430213+00:00",
+    "verifiedAt": "2026-12-06T01:40:16.309134+00:00",
     "channelLinks": {
       "Mediengruppe Mitteldeutschland": "https://mediathek.mediengruppe-mitteldeutschland.de/event/90155/bfc-preussen-chemnitzer-fc"
     }
@@ -319,7 +331,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:09:50.648935+00:00"
+    "verifiedAt": "2026-12-06T01:40:16.294559+00:00"
   },
   {
     "date": "2026-12-06",
@@ -352,7 +364,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:09:50.689295+00:00"
+    "verifiedAt": "2026-12-06T01:40:16.776909+00:00"
   },
   {
     "date": "2026-12-06",
@@ -378,7 +390,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:09:50.644423+00:00"
+    "verifiedAt": "2026-12-06T01:40:16.345106+00:00"
   },
   {
     "date": "2026-12-06",
@@ -411,7 +423,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:09:50.663522+00:00"
+    "verifiedAt": "2026-12-06T01:40:16.329763+00:00"
   },
   {
     "date": "2026-12-06",
@@ -444,7 +456,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:09:51.061518+00:00"
+    "verifiedAt": "2026-12-06T01:40:16.761661+00:00"
   },
   {
     "date": "2026-12-06",
@@ -470,7 +482,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:09:51.836227+00:00"
+    "verifiedAt": "2026-12-06T01:40:17.308191+00:00"
   },
   {
     "date": "2026-12-06",
@@ -500,7 +512,7 @@
         "name": "MDR: aktueller TV-/Video-Liveplan, Halle–Chemie am 12. Dezember statt des auf Freitag verlegten Zwickau-Derbys"
       }
     ],
-    "verifiedAt": "2026-12-05T18:27:31.657924+00:00"
+    "verifiedAt": "2026-12-06T01:40:17.389378+00:00"
   },
   {
     "date": "2026-12-06",
@@ -529,7 +541,7 @@
         "name": "LALIGA – offizieller Spielplan des 15. Spieltags"
       }
     ],
-    "verifiedAt": "2026-12-05T17:09:51.209373+00:00"
+    "verifiedAt": "2026-12-06T01:40:16.822603+00:00"
   },
   {
     "date": "2026-12-06",
@@ -562,7 +574,7 @@
         "name": "LEAGUES: Regionalliga Nord – Liveübertragung und Spielauswahl"
       }
     ],
-    "verifiedAt": "2026-12-05T17:09:51.194457+00:00",
+    "verifiedAt": "2026-12-06T01:40:17.152899+00:00",
     "channelLinks": {
       "Leagues": "https://www.leagues.football/rlnord"
     }
@@ -590,7 +602,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:09:51.232464+00:00"
+    "verifiedAt": "2026-12-06T01:40:16.829226+00:00"
   },
   {
     "date": "2026-12-06",
@@ -615,7 +627,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:09:51.168095+00:00"
+    "verifiedAt": "2026-12-06T01:40:16.851031+00:00"
   },
   {
     "date": "2026-12-06",
@@ -640,7 +652,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:09:51.149770+00:00"
+    "verifiedAt": "2026-12-06T01:40:16.727224+00:00"
   },
   {
     "date": "2026-12-06",
@@ -673,7 +685,7 @@
         "name": "LEAGUES: Regionalliga Nord – Liveübertragung und Spielauswahl"
       }
     ],
-    "verifiedAt": "2026-12-05T17:09:51.633251+00:00",
+    "verifiedAt": "2026-12-06T01:40:17.208719+00:00",
     "channelLinks": {
       "Leagues": "https://www.leagues.football/rlnord"
     }
@@ -705,7 +717,7 @@
         "name": "Mediengruppe Mitteldeutschland: bestätigter kostenpflichtiger Livestream am 6. Dezember ab 14 Uhr"
       }
     ],
-    "verifiedAt": "2026-12-05T17:09:51.839951+00:00",
+    "verifiedAt": "2026-12-06T01:40:17.410784+00:00",
     "channelLinks": {
       "Mediengruppe Mitteldeutschland": "https://mediathek.mediengruppe-mitteldeutschland.de/event/85822/sv-eintracht-leipzig-sud-1-fc-magdeburg"
     }
@@ -743,7 +755,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:09:52.381940+00:00"
+    "verifiedAt": "2026-12-06T01:40:17.843221+00:00"
   },
   {
     "date": "2026-12-06",
@@ -768,7 +780,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:09:51.909567+00:00"
+    "verifiedAt": "2026-12-06T01:40:17.638808+00:00"
   },
   {
     "date": "2026-12-06",
@@ -796,7 +808,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:09:52.302940+00:00"
+    "verifiedAt": "2026-12-06T01:40:17.856408+00:00"
   },
   {
     "date": "2026-12-06",
@@ -822,7 +834,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:09:52.475224+00:00"
+    "verifiedAt": "2026-12-06T01:40:17.921028+00:00"
   },
   {
     "date": "2026-12-06",
@@ -848,7 +860,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:09:52.494253+00:00"
+    "verifiedAt": "2026-12-06T01:40:17.829558+00:00"
   },
   {
     "date": "2026-12-06",
@@ -873,7 +885,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:09:52.471057+00:00"
+    "verifiedAt": "2026-12-06T01:40:17.917765+00:00"
   },
   {
     "date": "2026-12-06",
@@ -914,7 +926,7 @@
         "name": "Sky – aktueller offizieller Premier-League-Sendeplan"
       }
     ],
-    "verifiedAt": "2026-12-05T17:09:52.989053+00:00"
+    "verifiedAt": "2026-12-06T01:40:18.324610+00:00"
   },
   {
     "date": "2026-12-06",
@@ -939,7 +951,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:09:53.080848+00:00"
+    "verifiedAt": "2026-12-06T01:40:18.526306+00:00"
   },
   {
     "date": "2026-12-06",
@@ -986,7 +998,7 @@
         "name": "Sky – aktueller offizieller Premier-League-Sendeplan"
       }
     ],
-    "verifiedAt": "2026-12-05T17:09:52.512620+00:00"
+    "verifiedAt": "2026-12-06T01:40:18.159941+00:00"
   },
   {
     "date": "2026-12-06",
@@ -1011,7 +1023,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:09:53.099668+00:00"
+    "verifiedAt": "2026-12-06T01:40:18.392006+00:00"
   },
   {
     "date": "2026-12-06",
@@ -1036,7 +1048,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:09:52.905768+00:00"
+    "verifiedAt": "2026-12-06T01:40:18.405168+00:00"
   },
   {
     "date": "2026-12-06",
@@ -1061,7 +1073,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:09:53.130363+00:00"
+    "verifiedAt": "2026-12-06T01:40:18.457455+00:00"
   },
   {
     "date": "2026-12-06",
@@ -1088,7 +1100,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:09:53.149480+00:00"
+    "verifiedAt": "2026-12-06T01:40:18.690540+00:00"
   },
   {
     "date": "2026-12-06",
@@ -1117,7 +1129,7 @@
         "name": "LALIGA – offizieller Spielplan des 15. Spieltags"
       }
     ],
-    "verifiedAt": "2026-12-05T17:09:53.596144+00:00"
+    "verifiedAt": "2026-12-06T01:40:18.934753+00:00"
   },
   {
     "date": "2026-12-06",
@@ -1142,7 +1154,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:09:53.546506+00:00"
+    "verifiedAt": "2026-12-06T01:40:18.865031+00:00"
   },
   {
     "date": "2026-12-06",
@@ -1168,7 +1180,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:09:53.785307+00:00"
+    "verifiedAt": "2026-12-06T01:40:19.186982+00:00"
   },
   {
     "date": "2026-12-06",
@@ -1196,7 +1208,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:09:53.711290+00:00"
+    "verifiedAt": "2026-12-06T01:40:18.938787+00:00"
   },
   {
     "date": "2026-12-06",
@@ -1221,7 +1233,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:09:53.620025+00:00"
+    "verifiedAt": "2026-12-06T01:40:18.953984+00:00"
   },
   {
     "date": "2026-12-06",
@@ -1246,7 +1258,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:09:53.707439+00:00"
+    "verifiedAt": "2026-12-06T01:40:18.988791+00:00"
   },
   {
     "date": "2026-12-06",
@@ -1272,7 +1284,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:09:54.363880+00:00"
+    "verifiedAt": "2026-12-06T01:40:19.389875+00:00"
   },
   {
     "date": "2026-12-06",
@@ -1298,7 +1310,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:09:54.359432+00:00"
+    "verifiedAt": "2026-12-06T01:40:19.468558+00:00"
   },
   {
     "date": "2026-12-06",
@@ -1323,7 +1335,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:09:54.367928+00:00"
+    "verifiedAt": "2026-12-06T01:40:19.453070+00:00"
   },
   {
     "date": "2026-12-06",
@@ -1357,7 +1369,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:09:54.444864+00:00"
+    "verifiedAt": "2026-12-06T01:40:19.690513+00:00"
   },
   {
     "date": "2026-12-06",
@@ -1384,7 +1396,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:09:54.429244+00:00"
+    "verifiedAt": "2026-12-06T01:40:19.598226+00:00"
   },
   {
     "date": "2026-12-06",
@@ -1429,7 +1441,7 @@
         "name": "Sky – aktueller offizieller Premier-League-Sendeplan"
       }
     ],
-    "verifiedAt": "2026-12-05T17:09:54.486760+00:00"
+    "verifiedAt": "2026-12-06T01:40:19.593018+00:00"
   },
   {
     "date": "2026-12-06",
@@ -1454,7 +1466,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:09:55.038139+00:00"
+    "verifiedAt": "2026-12-06T01:40:19.881770+00:00"
   },
   {
     "date": "2026-12-06",
@@ -1483,7 +1495,7 @@
         "name": "LALIGA – offizieller Spielplan des 15. Spieltags"
       }
     ],
-    "verifiedAt": "2026-12-05T17:09:55.120522+00:00"
+    "verifiedAt": "2026-12-06T01:40:19.980879+00:00"
   },
   {
     "date": "2026-12-06",
@@ -1508,7 +1520,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:09:55.019988+00:00"
+    "verifiedAt": "2026-12-06T01:40:19.960038+00:00"
   },
   {
     "date": "2026-12-06",
@@ -1543,7 +1555,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:09:55.099845+00:00"
+    "verifiedAt": "2026-12-06T01:40:20.100776+00:00"
   },
   {
     "date": "2026-12-06",
@@ -1568,7 +1580,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:09:54.986519+00:00"
+    "verifiedAt": "2026-12-06T01:40:20.107731+00:00"
   },
   {
     "date": "2026-12-06",
@@ -1594,7 +1606,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:09:55.187499+00:00"
+    "verifiedAt": "2026-12-06T01:40:20.166644+00:00"
   },
   {
     "date": "2026-12-06",
@@ -1619,7 +1631,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:09:55.526774+00:00"
+    "verifiedAt": "2026-12-06T01:40:20.377446+00:00"
   },
   {
     "date": "2026-12-06",
@@ -1644,7 +1656,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:09:55.660336+00:00"
+    "verifiedAt": "2026-12-06T01:40:20.525827+00:00"
   },
   {
     "date": "2026-12-06",
@@ -1669,7 +1681,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:09:55.686228+00:00"
+    "verifiedAt": "2026-12-06T01:40:20.434234+00:00"
   },
   {
     "date": "2026-12-06",
@@ -1698,7 +1710,7 @@
         "name": "LALIGA – offizieller Spielplan des 15. Spieltags"
       }
     ],
-    "verifiedAt": "2026-12-05T17:09:55.756408+00:00"
+    "verifiedAt": "2026-12-06T01:40:20.600472+00:00"
   },
   {
     "date": "2026-12-06",
@@ -1733,7 +1745,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:09:55.741231+00:00"
+    "verifiedAt": "2026-12-06T01:40:20.612534+00:00"
   },
   {
     "date": "2026-12-07",
@@ -1768,7 +1780,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:09:57.494650+00:00"
+    "verifiedAt": "2026-12-06T01:40:15.615570+00:00"
   },
   {
     "date": "2026-12-07",
@@ -1793,7 +1805,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:09:57.304449+00:00"
+    "verifiedAt": "2026-12-06T01:40:15.563618+00:00"
   },
   {
     "date": "2026-12-07",
@@ -1818,7 +1830,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:09:57.418161+00:00"
+    "verifiedAt": "2026-12-06T01:40:15.526301+00:00"
   },
   {
     "date": "2026-12-07",
@@ -1849,7 +1861,7 @@
         "name": "FIFA: bestätigte Viertelfinalpaarungen am Montag, 7. Dezember"
       }
     ],
-    "verifiedAt": "2026-12-05T18:28:11.826647+00:00"
+    "verifiedAt": "2026-12-06T01:40:15.546021+00:00"
   },
   {
     "date": "2026-12-07",
@@ -1880,7 +1892,7 @@
         "name": "FIFA: bestätigte Viertelfinalpaarungen am Montag, 7. Dezember"
       }
     ],
-    "verifiedAt": "2026-12-05T18:28:11.840160+00:00"
+    "verifiedAt": "2026-12-06T01:40:15.599057+00:00"
   },
   {
     "date": "2026-12-07",
@@ -1911,7 +1923,7 @@
         "name": "FIFA: bestätigte Viertelfinalpaarungen am Montag, 7. Dezember"
       }
     ],
-    "verifiedAt": "2026-12-05T18:28:11.778515+00:00"
+    "verifiedAt": "2026-12-06T01:40:15.568055+00:00"
   },
   {
     "date": "2026-12-07",
@@ -1942,7 +1954,7 @@
         "name": "FIFA: bestätigte Viertelfinalpaarungen am Montag, 7. Dezember"
       }
     ],
-    "verifiedAt": "2026-12-05T18:28:16.403909+00:00"
+    "verifiedAt": "2026-12-06T01:40:16.171033+00:00"
   },
   {
     "date": "2026-12-07",
@@ -1971,7 +1983,7 @@
         "name": "LALIGA: offizieller Spielplan, 7. Dezember 18:30 Uhr"
       }
     ],
-    "verifiedAt": "2026-12-05T17:09:57.447474+00:00"
+    "verifiedAt": "2026-12-06T01:40:16.099176+00:00"
   },
   {
     "date": "2026-12-07",
@@ -1996,7 +2008,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:09:57.475353+00:00"
+    "verifiedAt": "2026-12-06T01:40:16.112593+00:00"
   },
   {
     "date": "2026-12-07",
@@ -2027,7 +2039,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:09:57.452448+00:00"
+    "verifiedAt": "2026-12-06T01:40:16.137590+00:00"
   },
   {
     "date": "2026-12-07",
@@ -2052,7 +2064,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:09:57.957442+00:00"
+    "verifiedAt": "2026-12-06T01:40:16.150011+00:00"
   },
   {
     "date": "2026-12-07",
@@ -2077,7 +2089,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:09:58.049217+00:00"
+    "verifiedAt": "2026-12-06T01:40:16.195390+00:00"
   },
   {
     "date": "2026-12-07",
@@ -2103,7 +2115,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:09:58.029765+00:00"
+    "verifiedAt": "2026-12-06T01:40:16.649465+00:00"
   },
   {
     "date": "2026-12-07",
@@ -2132,7 +2144,7 @@
         "name": "LALIGA – offizieller Spielplan des 15. Spieltags"
       }
     ],
-    "verifiedAt": "2026-12-05T17:09:58.144066+00:00"
+    "verifiedAt": "2026-12-06T01:40:16.756409+00:00"
   },
   {
     "date": "2026-12-07",
@@ -2167,7 +2179,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:09:58.116062+00:00"
+    "verifiedAt": "2026-12-06T01:40:16.791552+00:00"
   },
   {
     "date": "2026-12-08",
@@ -2192,7 +2204,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:09:59.335113+00:00"
+    "verifiedAt": "2026-12-06T01:40:18.513320+00:00"
   },
   {
     "date": "2026-12-08",
@@ -2218,7 +2230,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:00.839892+00:00"
+    "verifiedAt": "2026-12-06T01:40:18.509956+00:00"
   },
   {
     "date": "2026-12-08",
@@ -2255,7 +2267,7 @@
         "name": "UEFA: bestätigter Spielplan, Anstoß um 14 Uhr CET"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:00.843584+00:00"
+    "verifiedAt": "2026-12-06T01:40:18.374157+00:00"
   },
   {
     "date": "2026-12-08",
@@ -2280,7 +2292,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:00.859625+00:00"
+    "verifiedAt": "2026-12-06T01:40:18.488509+00:00"
   },
   {
     "date": "2026-12-08",
@@ -2305,7 +2317,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:09:59.313773+00:00"
+    "verifiedAt": "2026-12-06T01:40:18.444787+00:00"
   },
   {
     "date": "2026-12-08",
@@ -2341,7 +2353,7 @@
         "name": "TV-Programm: Bayern U19 gegen Slavia Prag am 8. Dezember auf DAZN"
       }
     ],
-    "verifiedAt": "2026-12-05T17:09:59.414028+00:00"
+    "verifiedAt": "2026-12-06T01:40:18.475253+00:00"
   },
   {
     "date": "2026-12-08",
@@ -2377,7 +2389,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:09:59.987504+00:00"
+    "verifiedAt": "2026-12-06T01:40:18.971918+00:00"
   },
   {
     "date": "2026-12-08",
@@ -2405,7 +2417,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:09:59.960454+00:00"
+    "verifiedAt": "2026-12-06T01:40:18.930311+00:00"
   },
   {
     "date": "2026-12-08",
@@ -2430,7 +2442,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:00.622931+00:00"
+    "verifiedAt": "2026-12-06T01:40:19.053977+00:00"
   },
   {
     "date": "2026-12-08",
@@ -2464,7 +2476,7 @@
         "name": "Sky Österreich: offizieller Einzelspiel-Sendeplan; Sky Sport Austria 1 zeigt die Konferenz"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:00.771801+00:00"
+    "verifiedAt": "2026-12-06T01:40:19.075643+00:00"
   },
   {
     "date": "2026-12-08",
@@ -2498,7 +2510,7 @@
         "name": "Sky Österreich: offizieller Einzelspiel-Sendeplan; Sky Sport Austria 1 zeigt die Konferenz"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:00.743466+00:00"
+    "verifiedAt": "2026-12-06T01:40:19.058762+00:00"
   },
   {
     "date": "2026-12-08",
@@ -2534,7 +2546,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:01.283785+00:00"
+    "verifiedAt": "2026-12-06T01:40:19.566259+00:00"
   },
   {
     "date": "2026-12-08",
@@ -2559,7 +2571,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:01.382250+00:00"
+    "verifiedAt": "2026-12-06T01:40:19.631086+00:00"
   },
   {
     "date": "2026-12-08",
@@ -2593,7 +2605,7 @@
         "name": "Sky Österreich: offizieller Einzelspiel-Sendeplan; Sky Sport Austria 1 zeigt die Konferenz"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:02.685602+00:00"
+    "verifiedAt": "2026-12-06T01:40:20.128648+00:00"
   },
   {
     "date": "2026-12-08",
@@ -2627,7 +2639,7 @@
         "name": "Sky Österreich: offizieller Einzelspiel-Sendeplan; Sky Sport Austria 1 zeigt die Konferenz"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:02.660294+00:00"
+    "verifiedAt": "2026-12-06T01:40:20.141189+00:00"
   },
   {
     "date": "2026-12-08",
@@ -2661,7 +2673,7 @@
         "name": "Sky Österreich: offizieller Einzelspiel-Sendeplan; Sky Sport Austria 1 zeigt die Konferenz"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:02.547676+00:00"
+    "verifiedAt": "2026-12-06T01:40:20.038609+00:00"
   },
   {
     "date": "2026-12-08",
@@ -2695,7 +2707,7 @@
         "name": "Sky Österreich: offizieller Einzelspiel-Sendeplan; Sky Sport Austria 1 zeigt die Konferenz"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:02.258086+00:00"
+    "verifiedAt": "2026-12-06T01:40:20.061402+00:00"
   },
   {
     "date": "2026-12-08",
@@ -2730,7 +2742,7 @@
         "name": "Sky Österreich: offizieller Einzelspiel-Sendeplan; Sky Sport Austria 1 zeigt die Konferenz"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:02.081170+00:00"
+    "verifiedAt": "2026-12-06T01:40:20.018235+00:00"
   },
   {
     "date": "2026-12-08",
@@ -2764,7 +2776,7 @@
         "name": "Sky Österreich: offizieller Einzelspiel-Sendeplan; Sky Sport Austria 1 zeigt die Konferenz"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:01.584153+00:00"
+    "verifiedAt": "2026-12-06T01:40:19.623065+00:00"
   },
   {
     "date": "2026-12-08",
@@ -2798,7 +2810,7 @@
         "name": "Sky Österreich: offizieller Einzelspiel-Sendeplan; Sky Sport Austria 1 zeigt die Konferenz"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:01.608853+00:00"
+    "verifiedAt": "2026-12-06T01:40:19.627410+00:00"
   },
   {
     "date": "2026-12-08",
@@ -2824,7 +2836,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:01.622146+00:00"
+    "verifiedAt": "2026-12-06T01:40:19.557526+00:00"
   },
   {
     "date": "2026-12-09",
@@ -2853,7 +2865,7 @@
         "name": "UEFA.tv: bestätigter Live-Sendeplan, Uhrzeiten Europe/Berlin"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:00.530508+00:00"
+    "verifiedAt": "2026-12-06T01:40:21.426091+00:00"
   },
   {
     "date": "2026-12-09",
@@ -2882,7 +2894,7 @@
         "name": "UEFA.tv: bestätigter Live-Sendeplan, Uhrzeiten Europe/Berlin"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:00.476931+00:00"
+    "verifiedAt": "2026-12-06T01:40:21.413496+00:00"
   },
   {
     "date": "2026-12-09",
@@ -2916,7 +2928,7 @@
         "name": "Sky Österreich: offizieller Einzelspiel-Sendeplan; Sky Sport Austria 1 zeigt die Konferenz"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:00.780736+00:00"
+    "verifiedAt": "2026-12-06T01:40:21.494687+00:00"
   },
   {
     "date": "2026-12-09",
@@ -2950,7 +2962,7 @@
         "name": "Sky Österreich: offizieller Einzelspiel-Sendeplan; Sky Sport Austria 1 zeigt die Konferenz"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:00.818007+00:00"
+    "verifiedAt": "2026-12-06T01:40:21.579511+00:00"
   },
   {
     "date": "2026-12-09",
@@ -2975,7 +2987,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:00.659358+00:00"
+    "verifiedAt": "2026-12-06T01:40:21.507684+00:00"
   },
   {
     "date": "2026-12-09",
@@ -3000,7 +3012,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:01.041678+00:00"
+    "verifiedAt": "2026-12-06T01:40:21.941779+00:00"
   },
   {
     "date": "2026-12-09",
@@ -3025,7 +3037,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:01.067407+00:00"
+    "verifiedAt": "2026-12-06T01:40:21.945341+00:00"
   },
   {
     "date": "2026-12-09",
@@ -3050,7 +3062,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:00.678616+00:00"
+    "verifiedAt": "2026-12-06T01:40:21.535707+00:00"
   },
   {
     "date": "2026-12-09",
@@ -3075,7 +3087,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:01.310150+00:00"
+    "verifiedAt": "2026-12-06T01:40:21.990141+00:00"
   },
   {
     "date": "2026-12-09",
@@ -3100,7 +3112,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:01.424398+00:00"
+    "verifiedAt": "2026-12-06T01:40:21.996827+00:00"
   },
   {
     "date": "2026-12-09",
@@ -3140,7 +3152,7 @@
         "name": "Sky Österreich: offizieller Einzelspiel-Sendeplan; Sky Sport Austria 1 zeigt die Konferenz"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:02.498086+00:00"
+    "verifiedAt": "2026-12-06T01:40:22.488054+00:00"
   },
   {
     "date": "2026-12-09",
@@ -3176,7 +3188,7 @@
         "name": "Sky Österreich: offizieller Einzelspiel-Sendeplan; Sky Sport Austria 1 zeigt die Konferenz"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:02.641150+00:00"
+    "verifiedAt": "2026-12-06T01:40:22.540096+00:00"
   },
   {
     "date": "2026-12-09",
@@ -3210,7 +3222,7 @@
         "name": "Sky Österreich: offizieller Einzelspiel-Sendeplan; Sky Sport Austria 1 zeigt die Konferenz"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:01.822387+00:00"
+    "verifiedAt": "2026-12-06T01:40:22.500987+00:00"
   },
   {
     "date": "2026-12-09",
@@ -3243,7 +3255,7 @@
         "name": "CANAL+ Österreich – bestätigtes Liveprogramm"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:02.151522+00:00"
+    "verifiedAt": "2026-12-06T01:40:22.473906+00:00"
   },
   {
     "date": "2026-12-09",
@@ -3277,7 +3289,7 @@
         "name": "Sky Österreich: offizieller Einzelspiel-Sendeplan; Sky Sport Austria 1 zeigt die Konferenz"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:01.805217+00:00"
+    "verifiedAt": "2026-12-06T01:40:22.425231+00:00"
   },
   {
     "date": "2026-12-09",
@@ -3311,7 +3323,7 @@
         "name": "Sky Österreich: offizieller Einzelspiel-Sendeplan; Sky Sport Austria 1 zeigt die Konferenz"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:01.555149+00:00"
+    "verifiedAt": "2026-12-06T01:40:22.162718+00:00"
   },
   {
     "date": "2026-12-09",
@@ -3345,7 +3357,7 @@
         "name": "Sky Österreich: offizieller Einzelspiel-Sendeplan; Sky Sport Austria 1 zeigt die Konferenz"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:01.565254+00:00"
+    "verifiedAt": "2026-12-06T01:40:22.030449+00:00"
   },
   {
     "date": "2026-12-10",
@@ -3376,7 +3388,7 @@
         "name": "CANAL+ Österreich – bestätigtes Liveprogramm"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:05.118688+00:00"
+    "verifiedAt": "2026-12-06T01:40:22.735189+00:00"
   },
   {
     "date": "2026-12-10",
@@ -3401,7 +3413,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:05.129281+00:00"
+    "verifiedAt": "2026-12-06T01:40:22.695616+00:00"
   },
   {
     "date": "2026-12-10",
@@ -3432,7 +3444,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T19:10:09.419076+00:00"
+    "verifiedAt": "2026-12-06T01:40:22.201138+00:00"
   },
   {
     "date": "2026-12-10",
@@ -3467,7 +3479,7 @@
         "name": "RTL+: bestätigter Livestream am 10. Dezember 2026; Sendebeginn vor Anstoß"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:05.252849+00:00",
+    "verifiedAt": "2026-12-06T01:40:22.727427+00:00",
     "channelLinks": {
       "RTL+": "https://plus.rtl.de/rtlplus-root/hapoel-beer-sheva-juventus-turin-rtl-f_267"
     }
@@ -3495,7 +3507,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:05.087391+00:00"
+    "verifiedAt": "2026-12-06T01:40:22.628923+00:00"
   },
   {
     "date": "2026-12-10",
@@ -3530,7 +3542,7 @@
         "name": "RTL+: bestätigter Livestream am 10. Dezember 2026; Sendebeginn vor Anstoß"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:05.069963+00:00",
+    "verifiedAt": "2026-12-06T01:40:22.702874+00:00",
     "channelLinks": {
       "RTL+": "https://plus.rtl.de/rtlplus-root/olympique-marseille-celta-vigo-rtl-f_268"
     }
@@ -3558,7 +3570,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:04.354759+00:00"
+    "verifiedAt": "2026-12-06T01:40:22.518669+00:00"
   },
   {
     "date": "2026-12-10",
@@ -3593,7 +3605,7 @@
         "name": "RTL+: bestätigter Livestream am 10. Dezember 2026; Sendebeginn vor Anstoß"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:04.443815+00:00",
+    "verifiedAt": "2026-12-06T01:40:22.214876+00:00",
     "channelLinks": {
       "RTL+": "https://plus.rtl.de/rtlplus-root/rsc-anderlecht-tsg-hoffenheim-rtl-f_255"
     }
@@ -3625,7 +3637,7 @@
         "name": "UEFA: bestätigte Paarung und Anstoßzeit der Conference-League-Ligaphase"
       }
     ],
-    "verifiedAt": "2026-12-05T19:10:09.174073+00:00"
+    "verifiedAt": "2026-12-06T01:40:22.120639+00:00"
   },
   {
     "date": "2026-12-10",
@@ -3668,7 +3680,7 @@
         "name": "RTL+: bestätigter Livestream am 10. Dezember 2026; Sendebeginn vor Anstoß"
       }
     ],
-    "verifiedAt": "2026-12-05T19:10:09.405844+00:00",
+    "verifiedAt": "2026-12-06T01:40:22.192352+00:00",
     "channelLinks": {
       "RTL+": "https://plus.rtl.de/rtlplus-root/sc-freiburg-panathinaikos-athen-rtl-f_248"
     }
@@ -3696,7 +3708,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:04.268775+00:00"
+    "verifiedAt": "2026-12-06T01:40:22.104562+00:00"
   },
   {
     "date": "2026-12-10",
@@ -3726,7 +3738,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:04.401603+00:00"
+    "verifiedAt": "2026-12-06T01:40:22.174181+00:00"
   },
   {
     "date": "2026-12-10",
@@ -3761,7 +3773,7 @@
         "name": "RTL+: bestätigter Livestream am 10. Dezember 2026; Sendebeginn vor Anstoß"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:06.589391+00:00",
+    "verifiedAt": "2026-12-06T01:40:23.746553+00:00",
     "channelLinks": {
       "RTL+": "https://plus.rtl.de/rtlplus-root/ac-mailand-afc-sunderland-rtl-f_260"
     }
@@ -3799,7 +3811,7 @@
         "name": "RTL+: bestätigter Livestream am 10. Dezember 2026; Sendebeginn vor Anstoß"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:06.584221+00:00",
+    "verifiedAt": "2026-12-06T01:40:23.689809+00:00",
     "channelLinks": {
       "RTL+": "https://plus.rtl.de/rtlplus-root/afc-bournemouth-viktoria-pilsen-rtl-f_258"
     }
@@ -3841,7 +3853,7 @@
         "name": "DFL – offizielle Anstoßzeit 21 Uhr"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:06.557826+00:00",
+    "verifiedAt": "2026-12-06T01:40:23.617207+00:00",
     "channelLinks": {
       "RTL+": "https://plus.rtl.de/rtlplus-root/bayer-leverkusen-besiktas-istanbul-rtl-f_253"
     }
@@ -3869,7 +3881,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:05.857860+00:00"
+    "verifiedAt": "2026-12-06T01:40:23.080788+00:00"
   },
   {
     "date": "2026-12-10",
@@ -3904,7 +3916,7 @@
         "name": "RTL+: bestätigter Livestream am 10. Dezember 2026; Sendebeginn vor Anstoß"
       }
     ],
-    "verifiedAt": "2026-12-05T19:10:19.998893+00:00",
+    "verifiedAt": "2026-12-06T01:40:23.117480+00:00",
     "channelLinks": {
       "RTL+": "https://plus.rtl.de/rtlplus-root/brighton-and-hove-albion-as-monaco-rtl-f_130"
     }
@@ -3944,7 +3956,7 @@
         "name": "Sky Schweiz: Thun–Gent ausdrücklich im blue-Sport-Programm"
       }
     ],
-    "verifiedAt": "2026-12-05T19:10:19.965353+00:00"
+    "verifiedAt": "2026-12-06T01:40:22.902143+00:00"
   },
   {
     "date": "2026-12-10",
@@ -3969,7 +3981,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:05.989804+00:00"
+    "verifiedAt": "2026-12-06T01:40:23.520055+00:00"
   },
   {
     "date": "2026-12-10",
@@ -3994,7 +4006,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:05.816574+00:00"
+    "verifiedAt": "2026-12-06T01:40:23.150489+00:00"
   },
   {
     "date": "2026-12-10",
@@ -4019,7 +4031,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:05.907798+00:00"
+    "verifiedAt": "2026-12-06T01:40:23.285300+00:00"
   },
   {
     "date": "2026-12-10",
@@ -4044,7 +4056,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:05.873634+00:00"
+    "verifiedAt": "2026-12-06T01:40:23.250324+00:00"
   },
   {
     "date": "2026-12-10",
@@ -4083,7 +4095,7 @@
         "name": "RTL+: bestätigter Livestream am 10. Dezember 2026; Sendebeginn vor Anstoß"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:06.509844+00:00",
+    "verifiedAt": "2026-12-06T01:40:23.599994+00:00",
     "channelLinks": {
       "RTL+": "https://plus.rtl.de/rtlplus-root/fc-salzburg-sparta-prag-rtl-f_263"
     }
@@ -4111,7 +4123,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:05.840699+00:00"
+    "verifiedAt": "2026-12-06T01:40:23.202842+00:00"
   },
   {
     "date": "2026-12-11",
@@ -4145,7 +4157,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:05.185161+00:00"
+    "verifiedAt": "2026-12-06T01:40:24.042751+00:00"
   },
   {
     "date": "2026-12-11",
@@ -4179,7 +4191,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:05.220022+00:00"
+    "verifiedAt": "2026-12-06T01:40:24.050378+00:00"
   },
   {
     "date": "2026-12-11",
@@ -4214,7 +4226,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:05.231892+00:00"
+    "verifiedAt": "2026-12-06T01:40:24.135395+00:00"
   },
   {
     "date": "2026-12-11",
@@ -4226,7 +4238,18 @@
     "channels": [
       "Mediengruppe Mitteldeutschland"
     ],
+    "groups": [
+      "other"
+    ],
     "sources": [
+      {
+        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-11",
+        "name": "fußballgucken.info – Tagesplan 2026-12-11"
+      },
+      {
+        "url": "https://fussballgucken.info/match/200149/regionalliga-nordost/bfc-dynamo-erzgebirge-aue",
+        "name": "Übertragungsdetails"
+      },
       {
         "url": "https://mediathek.mediengruppe-mitteldeutschland.de/event/90156/bfc-dynamo-fc-erzgebirge-aue",
         "name": "Mediengruppe Mitteldeutschland: bestätigter kostenpflichtiger Video-Livestream; Kameraproduktion und Anstoßzeit bestätigt"
@@ -4236,13 +4259,10 @@
         "name": "Offizieller Spielplan: bestätigte Partie und Anstoßzeit"
       }
     ],
+    "verifiedAt": "2026-12-06T01:40:23.953584+00:00",
     "channelLinks": {
       "Mediengruppe Mitteldeutschland": "https://mediathek.mediengruppe-mitteldeutschland.de/event/90156/bfc-dynamo-fc-erzgebirge-aue"
-    },
-    "groups": [
-      "other"
-    ],
-    "verifiedAt": "2026-12-05T17:10:15.448204+00:00"
+    }
   },
   {
     "date": "2026-12-11",
@@ -4273,7 +4293,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:06.102795+00:00"
+    "verifiedAt": "2026-12-06T01:40:24.694456+00:00"
   },
   {
     "date": "2026-12-11",
@@ -4301,7 +4321,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:05.162537+00:00"
+    "verifiedAt": "2026-12-06T01:40:24.145058+00:00"
   },
   {
     "date": "2026-12-11",
@@ -4332,7 +4352,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:06.122934+00:00"
+    "verifiedAt": "2026-12-06T01:40:24.679491+00:00"
   },
   {
     "date": "2026-12-11",
@@ -4358,7 +4378,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:05.994661+00:00"
+    "verifiedAt": "2026-12-06T01:40:24.558226+00:00"
   },
   {
     "date": "2026-12-11",
@@ -4386,7 +4406,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:06.017734+00:00"
+    "verifiedAt": "2026-12-06T01:40:24.537924+00:00"
   },
   {
     "date": "2026-12-11",
@@ -4412,7 +4432,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:05.196245+00:00"
+    "verifiedAt": "2026-12-06T01:40:24.157704+00:00"
   },
   {
     "date": "2026-12-11",
@@ -4438,7 +4458,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:05.891590+00:00"
+    "verifiedAt": "2026-12-06T01:40:24.571633+00:00"
   },
   {
     "date": "2026-12-11",
@@ -4464,7 +4484,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:06.642178+00:00"
+    "verifiedAt": "2026-12-06T01:40:25.037388+00:00"
   },
   {
     "date": "2026-12-11",
@@ -4497,7 +4517,7 @@
         "name": "Rechteinhaber: Spielplan geprüft; kein Livestream bestätigt"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:06.540853+00:00"
+    "verifiedAt": "2026-12-06T01:40:24.952770+00:00"
   },
   {
     "date": "2026-12-11",
@@ -4522,7 +4542,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:05.923239+00:00"
+    "verifiedAt": "2026-12-06T01:40:24.584588+00:00"
   },
   {
     "date": "2026-12-11",
@@ -4551,7 +4571,7 @@
       "other",
       "free"
     ],
-    "verifiedAt": "2026-12-05T17:10:15.448213+00:00"
+    "verifiedAt": "2026-12-06T01:40:31.904651+00:00"
   },
   {
     "date": "2026-12-11",
@@ -4576,7 +4596,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:06.738916+00:00"
+    "verifiedAt": "2026-12-06T01:40:25.118151+00:00"
   },
   {
     "date": "2026-12-11",
@@ -4617,7 +4637,7 @@
         "name": "MDR: aktueller TV-/Video-Liveplan, Halle–Chemie am 12. Dezember statt des auf Freitag verlegten Zwickau-Derbys"
       }
     ],
-    "verifiedAt": "2026-12-05T18:29:07.371598+00:00",
+    "verifiedAt": "2026-12-06T01:40:25.401108+00:00",
     "channelLinks": {
       "Mediengruppe Mitteldeutschland": "https://mediathek.mediengruppe-mitteldeutschland.de/event/90157/fsv-zwickau-chemnitzer-fc"
     }
@@ -4646,7 +4666,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:06.692890+00:00"
+    "verifiedAt": "2026-12-06T01:40:25.097434+00:00"
   },
   {
     "date": "2026-12-11",
@@ -4671,7 +4691,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:06.708308+00:00"
+    "verifiedAt": "2026-12-06T01:40:25.090571+00:00"
   },
   {
     "date": "2026-12-11",
@@ -4696,7 +4716,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:07.102088+00:00"
+    "verifiedAt": "2026-12-06T01:40:25.384756+00:00"
   },
   {
     "date": "2026-12-11",
@@ -4727,7 +4747,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:07.336463+00:00"
+    "verifiedAt": "2026-12-06T01:40:25.684699+00:00"
   },
   {
     "date": "2026-12-11",
@@ -4753,7 +4773,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:07.385469+00:00"
+    "verifiedAt": "2026-12-06T01:40:25.645138+00:00"
   },
   {
     "date": "2026-12-11",
@@ -4778,7 +4798,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:07.273686+00:00"
+    "verifiedAt": "2026-12-06T01:40:25.676962+00:00"
   },
   {
     "date": "2026-12-11",
@@ -4806,7 +4826,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:07.391344+00:00"
+    "verifiedAt": "2026-12-06T01:40:25.657920+00:00"
   },
   {
     "date": "2026-12-11",
@@ -4844,7 +4864,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:07.751881+00:00"
+    "verifiedAt": "2026-12-06T01:40:25.911878+00:00"
   },
   {
     "date": "2026-12-11",
@@ -4879,7 +4899,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:07.903733+00:00"
+    "verifiedAt": "2026-12-06T01:40:25.880766+00:00"
   },
   {
     "date": "2026-12-11",
@@ -4904,7 +4924,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:07.987821+00:00"
+    "verifiedAt": "2026-12-06T01:40:26.172081+00:00"
   },
   {
     "date": "2026-12-11",
@@ -4929,7 +4949,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:08.047946+00:00"
+    "verifiedAt": "2026-12-06T01:40:26.184727+00:00"
   },
   {
     "date": "2026-12-11",
@@ -4962,7 +4982,7 @@
         "name": "Sky: Bolton gegen Wrexham am 11. Dezember um 21 Uhr im kostenlosen Stream"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:08.063408+00:00",
+    "verifiedAt": "2026-12-06T01:40:26.227424+00:00",
     "channelLinks": {
       "skysport.de": "https://sport.sky.de/fussball/artikel/efl-live-auf-sky-sport-im-kostenlosen-stream/13569953/34174"
     }
@@ -4990,7 +5010,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:08.032818+00:00"
+    "verifiedAt": "2026-12-06T01:40:26.234232+00:00"
   },
   {
     "date": "2026-12-12",
@@ -5024,7 +5044,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:09.194788+00:00"
+    "verifiedAt": "2026-12-06T01:40:25.866418+00:00"
   },
   {
     "date": "2026-12-12",
@@ -5057,7 +5077,7 @@
         "name": "UPL: offizielle Anstoßzeit, von Europe/Kyiv nach Europe/Berlin umgerechnet"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:08.637189+00:00"
+    "verifiedAt": "2026-12-06T01:40:25.366505+00:00"
   },
   {
     "date": "2026-12-12",
@@ -5090,7 +5110,7 @@
         "name": "UPL: offizielle Anstoßzeit, von Europe/Kyiv nach Europe/Berlin umgerechnet"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:08.542873+00:00"
+    "verifiedAt": "2026-12-06T01:40:25.342500+00:00"
   },
   {
     "date": "2026-12-12",
@@ -5118,7 +5138,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:09.363230+00:00"
+    "verifiedAt": "2026-12-06T01:40:25.933924+00:00"
   },
   {
     "date": "2026-12-12",
@@ -5150,7 +5170,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:09.295804+00:00"
+    "verifiedAt": "2026-12-06T01:40:25.905261+00:00"
   },
   {
     "date": "2026-12-12",
@@ -5175,7 +5195,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:09.918492+00:00"
+    "verifiedAt": "2026-12-06T01:40:26.338513+00:00"
   },
   {
     "date": "2026-12-12",
@@ -5207,7 +5227,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:09.852397+00:00"
+    "verifiedAt": "2026-12-06T01:40:26.335388+00:00"
   },
   {
     "date": "2026-12-12",
@@ -5239,7 +5259,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:09.344097+00:00"
+    "verifiedAt": "2026-12-06T01:40:25.852919+00:00"
   },
   {
     "date": "2026-12-12",
@@ -5268,7 +5288,7 @@
       "other",
       "free"
     ],
-    "verifiedAt": "2026-12-05T17:10:15.448258+00:00"
+    "verifiedAt": "2026-12-06T01:40:31.904697+00:00"
   },
   {
     "date": "2026-12-12",
@@ -5297,7 +5317,7 @@
       "other",
       "free"
     ],
-    "verifiedAt": "2026-12-05T17:10:15.448249+00:00"
+    "verifiedAt": "2026-12-06T01:40:31.904688+00:00"
   },
   {
     "date": "2026-12-12",
@@ -5326,7 +5346,7 @@
       "other",
       "free"
     ],
-    "verifiedAt": "2026-12-05T17:10:15.448266+00:00"
+    "verifiedAt": "2026-12-06T01:40:31.904706+00:00"
   },
   {
     "date": "2026-12-12",
@@ -5355,7 +5375,7 @@
       "other",
       "free"
     ],
-    "verifiedAt": "2026-12-05T17:10:15.448240+00:00"
+    "verifiedAt": "2026-12-06T01:40:31.904677+00:00"
   },
   {
     "date": "2026-12-12",
@@ -5382,7 +5402,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:09.742458+00:00"
+    "verifiedAt": "2026-12-06T01:40:26.246845+00:00"
   },
   {
     "date": "2026-12-12",
@@ -5412,7 +5432,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:09.950341+00:00"
+    "verifiedAt": "2026-12-06T01:40:26.368843+00:00"
   },
   {
     "date": "2026-12-12",
@@ -5437,7 +5457,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:09.885873+00:00"
+    "verifiedAt": "2026-12-06T01:40:26.383718+00:00"
   },
   {
     "date": "2026-12-12",
@@ -5462,7 +5482,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:09.907584+00:00"
+    "verifiedAt": "2026-12-06T01:40:26.310889+00:00"
   },
   {
     "date": "2026-12-12",
@@ -5491,7 +5511,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:10.597246+00:00"
+    "verifiedAt": "2026-12-06T01:40:26.910457+00:00"
   },
   {
     "date": "2026-12-12",
@@ -5519,7 +5539,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:11.008327+00:00"
+    "verifiedAt": "2026-12-06T01:40:27.350595+00:00"
   },
   {
     "date": "2026-12-12",
@@ -5544,7 +5564,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:10.287674+00:00"
+    "verifiedAt": "2026-12-06T01:40:26.804366+00:00"
   },
   {
     "date": "2026-12-12",
@@ -5573,7 +5593,7 @@
         "name": "AS Saint-Étienne: offiziell Pau als Gastgeber am 12. Dezember um 14 Uhr"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:11.252407+00:00"
+    "verifiedAt": "2026-12-06T01:40:27.410383+00:00"
   },
   {
     "date": "2026-12-12",
@@ -5598,7 +5618,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:11.086186+00:00"
+    "verifiedAt": "2026-12-06T01:40:27.389940+00:00"
   },
   {
     "date": "2026-12-12",
@@ -5628,7 +5648,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:10.985848+00:00"
+    "verifiedAt": "2026-12-06T01:40:27.371423+00:00"
   },
   {
     "date": "2026-12-12",
@@ -5653,7 +5673,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:10.353409+00:00"
+    "verifiedAt": "2026-12-06T01:40:26.807076+00:00"
   },
   {
     "date": "2026-12-12",
@@ -5678,7 +5698,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:10.379653+00:00"
+    "verifiedAt": "2026-12-06T01:40:26.780731+00:00"
   },
   {
     "date": "2026-12-12",
@@ -5704,7 +5724,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:10.921264+00:00"
+    "verifiedAt": "2026-12-06T01:40:27.332911+00:00"
   },
   {
     "date": "2026-12-12",
@@ -5730,7 +5750,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:10.613963+00:00"
+    "verifiedAt": "2026-12-06T01:40:26.896119+00:00"
   },
   {
     "date": "2026-12-12",
@@ -5756,7 +5776,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:10.579280+00:00"
+    "verifiedAt": "2026-12-06T01:40:26.892687+00:00"
   },
   {
     "date": "2026-12-12",
@@ -5781,7 +5801,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:11.646089+00:00"
+    "verifiedAt": "2026-12-06T01:40:27.894516+00:00"
   },
   {
     "date": "2026-12-12",
@@ -5806,7 +5826,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:11.413947+00:00"
+    "verifiedAt": "2026-12-06T01:40:27.816395+00:00"
   },
   {
     "date": "2026-12-12",
@@ -5831,7 +5851,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:11.146990+00:00"
+    "verifiedAt": "2026-12-06T01:40:27.397420+00:00"
   },
   {
     "date": "2026-12-12",
@@ -5856,7 +5876,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:11.558570+00:00"
+    "verifiedAt": "2026-12-06T01:40:27.925597+00:00"
   },
   {
     "date": "2026-12-12",
@@ -5887,7 +5907,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:12.183951+00:00"
+    "verifiedAt": "2026-12-06T01:40:28.469989+00:00"
   },
   {
     "date": "2026-12-12",
@@ -5918,7 +5938,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:12.418404+00:00"
+    "verifiedAt": "2026-12-06T01:40:28.548499+00:00"
   },
   {
     "date": "2026-12-12",
@@ -5949,7 +5969,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:12.047315+00:00"
+    "verifiedAt": "2026-12-06T01:40:28.410589+00:00"
   },
   {
     "date": "2026-12-12",
@@ -5975,7 +5995,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:11.845231+00:00"
+    "verifiedAt": "2026-12-06T01:40:27.947881+00:00"
   },
   {
     "date": "2026-12-12",
@@ -6001,7 +6021,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:11.776104+00:00"
+    "verifiedAt": "2026-12-06T01:40:27.972555+00:00"
   },
   {
     "date": "2026-12-12",
@@ -6032,7 +6052,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:12.293373+00:00"
+    "verifiedAt": "2026-12-06T01:40:28.491507+00:00"
   },
   {
     "date": "2026-12-12",
@@ -6058,7 +6078,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:12.002985+00:00"
+    "verifiedAt": "2026-12-06T01:40:27.964505+00:00"
   },
   {
     "date": "2026-12-12",
@@ -6083,7 +6103,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:12.366452+00:00"
+    "verifiedAt": "2026-12-06T01:40:28.370419+00:00"
   },
   {
     "date": "2026-12-12",
@@ -6108,7 +6128,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:13.096847+00:00"
+    "verifiedAt": "2026-12-06T01:40:29.239247+00:00"
   },
   {
     "date": "2026-12-12",
@@ -6133,7 +6153,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:12.982280+00:00"
+    "verifiedAt": "2026-12-06T01:40:28.967060+00:00"
   },
   {
     "date": "2026-12-12",
@@ -6158,7 +6178,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:12.915590+00:00"
+    "verifiedAt": "2026-12-06T01:40:28.970279+00:00"
   },
   {
     "date": "2026-12-12",
@@ -6183,7 +6203,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:13.143152+00:00"
+    "verifiedAt": "2026-12-06T01:40:29.290761+00:00"
   },
   {
     "date": "2026-12-12",
@@ -6208,7 +6228,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:12.865881+00:00"
+    "verifiedAt": "2026-12-06T01:40:28.994621+00:00"
   },
   {
     "date": "2026-12-12",
@@ -6239,7 +6259,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:12.557099+00:00"
+    "verifiedAt": "2026-12-06T01:40:28.926659+00:00"
   },
   {
     "date": "2026-12-12",
@@ -6272,7 +6292,7 @@
         "name": "MDR: aktueller TV-/Video-Liveplan, Halle–Chemie am 12. Dezember statt des auf Freitag verlegten Zwickau-Derbys"
       }
     ],
-    "verifiedAt": "2026-12-05T18:29:52.605906+00:00"
+    "verifiedAt": "2026-12-06T01:40:29.503429+00:00"
   },
   {
     "date": "2026-12-12",
@@ -6297,7 +6317,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:12.807812+00:00"
+    "verifiedAt": "2026-12-06T01:40:28.883214+00:00"
   },
   {
     "date": "2026-12-12",
@@ -6322,7 +6342,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:12.667927+00:00"
+    "verifiedAt": "2026-12-06T01:40:28.833068+00:00"
   },
   {
     "date": "2026-12-12",
@@ -6347,7 +6367,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:12.496959+00:00"
+    "verifiedAt": "2026-12-06T01:40:28.395545+00:00"
   },
   {
     "date": "2026-12-12",
@@ -6380,7 +6400,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:13.631019+00:00"
+    "verifiedAt": "2026-12-06T01:40:29.511310+00:00"
   },
   {
     "date": "2026-12-12",
@@ -6414,7 +6434,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:13.519634+00:00"
+    "verifiedAt": "2026-12-06T01:40:29.458239+00:00"
   },
   {
     "date": "2026-12-12",
@@ -6440,7 +6460,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:13.531621+00:00"
+    "verifiedAt": "2026-12-06T01:40:29.483220+00:00"
   },
   {
     "date": "2026-12-12",
@@ -6466,7 +6486,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:13.731450+00:00"
+    "verifiedAt": "2026-12-06T01:40:29.810574+00:00"
   },
   {
     "date": "2026-12-12",
@@ -6491,7 +6511,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:13.768341+00:00"
+    "verifiedAt": "2026-12-06T01:40:30.035917+00:00"
   },
   {
     "date": "2026-12-12",
@@ -6516,7 +6536,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:13.802216+00:00"
+    "verifiedAt": "2026-12-06T01:40:29.799903+00:00"
   },
   {
     "date": "2026-12-12",
@@ -6541,7 +6561,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:14.101558+00:00"
+    "verifiedAt": "2026-12-06T01:40:30.933717+00:00"
   },
   {
     "date": "2026-12-12",
@@ -6566,7 +6586,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:14.204933+00:00"
+    "verifiedAt": "2026-12-06T01:40:30.239507+00:00"
   },
   {
     "date": "2026-12-12",
@@ -6591,7 +6611,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:14.140190+00:00"
+    "verifiedAt": "2026-12-06T01:40:29.992539+00:00"
   },
   {
     "date": "2026-12-12",
@@ -6616,7 +6636,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:14.167414+00:00"
+    "verifiedAt": "2026-12-06T01:40:30.052063+00:00"
   },
   {
     "date": "2026-12-12",
@@ -6650,7 +6670,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:14.404717+00:00"
+    "verifiedAt": "2026-12-06T01:40:30.385099+00:00"
   },
   {
     "date": "2026-12-12",
@@ -6682,7 +6702,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:14.434302+00:00"
+    "verifiedAt": "2026-12-06T01:40:30.586707+00:00"
   },
   {
     "date": "2026-12-12",
@@ -6708,7 +6728,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:14.810007+00:00"
+    "verifiedAt": "2026-12-06T01:40:30.570702+00:00"
   },
   {
     "date": "2026-12-12",
@@ -6733,7 +6753,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:14.668528+00:00"
+    "verifiedAt": "2026-12-06T01:40:30.567484+00:00"
   },
   {
     "date": "2026-12-12",
@@ -6764,7 +6784,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:14.830504+00:00"
+    "verifiedAt": "2026-12-06T01:40:30.793895+00:00"
   },
   {
     "date": "2026-12-12",
@@ -6803,7 +6823,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:14.874762+00:00"
+    "verifiedAt": "2026-12-06T01:40:30.887348+00:00"
   },
   {
     "date": "2026-12-12",
@@ -6828,7 +6848,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:15.445369+00:00"
+    "verifiedAt": "2026-12-06T01:40:31.393080+00:00"
   },
   {
     "date": "2026-12-12",
@@ -6853,7 +6873,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:15.072598+00:00"
+    "verifiedAt": "2026-12-06T01:40:31.052740+00:00"
   },
   {
     "date": "2026-12-12",
@@ -6882,7 +6902,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:15.044401+00:00"
+    "verifiedAt": "2026-12-06T01:40:31.070232+00:00"
   },
   {
     "date": "2026-12-12",
@@ -6907,7 +6927,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:15.426675+00:00"
+    "verifiedAt": "2026-12-06T01:40:31.319667+00:00"
   },
   {
     "date": "2026-12-12",
@@ -6932,7 +6952,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:15.310510+00:00"
+    "verifiedAt": "2026-12-06T01:40:31.108856+00:00"
   },
   {
     "date": "2026-12-12",
@@ -6957,7 +6977,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T17:10:15.365720+00:00"
+    "verifiedAt": "2026-12-06T01:40:31.467579+00:00"
   },
   {
     "date": "2026-12-13",
@@ -6983,7 +7003,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T23:28:40.437192+00:00"
+    "verifiedAt": "2026-12-06T01:40:27.859699+00:00"
   },
   {
     "date": "2026-12-13",
@@ -7014,7 +7034,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T23:28:40.160753+00:00"
+    "verifiedAt": "2026-12-06T01:40:27.828893+00:00"
   },
   {
     "date": "2026-12-13",
@@ -7043,7 +7063,7 @@
         "name": "Offizielle Anstoßzeit (Europe/Berlin)"
       }
     ],
-    "verifiedAt": "2026-12-05T23:28:26.334937+00:00"
+    "verifiedAt": "2026-12-06T01:40:25.335257+00:00"
   },
   {
     "date": "2026-12-13",
@@ -7072,7 +7092,7 @@
         "name": "Offizielle Anstoßzeit (Europe/Berlin)"
       }
     ],
-    "verifiedAt": "2026-12-05T23:28:26.253700+00:00"
+    "verifiedAt": "2026-12-06T01:40:25.358679+00:00"
   },
   {
     "date": "2026-12-13",
@@ -7101,7 +7121,7 @@
         "name": "Offizielle Anstoßzeit (Europe/Berlin)"
       }
     ],
-    "verifiedAt": "2026-12-05T23:28:26.264836+00:00"
+    "verifiedAt": "2026-12-06T01:40:25.302710+00:00"
   },
   {
     "date": "2026-12-13",
@@ -7135,7 +7155,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T23:28:40.423192+00:00"
+    "verifiedAt": "2026-12-06T01:40:27.846560+00:00"
   },
   {
     "date": "2026-12-13",
@@ -7160,7 +7180,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T23:28:40.255944+00:00"
+    "verifiedAt": "2026-12-06T01:40:27.887909+00:00"
   },
   {
     "date": "2026-12-13",
@@ -7189,7 +7209,7 @@
       "other",
       "free"
     ],
-    "verifiedAt": "2026-12-05T23:30:06.837998+00:00"
+    "verifiedAt": "2026-12-06T01:40:31.904721+00:00"
   },
   {
     "date": "2026-12-13",
@@ -7219,7 +7239,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T23:28:40.357271+00:00"
+    "verifiedAt": "2026-12-06T01:40:27.921920+00:00"
   },
   {
     "date": "2026-12-13",
@@ -7248,7 +7268,7 @@
       "other",
       "free"
     ],
-    "verifiedAt": "2026-12-05T23:30:06.837976+00:00"
+    "verifiedAt": "2026-12-06T01:40:31.904714+00:00"
   },
   {
     "date": "2026-12-13",
@@ -7274,7 +7294,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T23:28:40.324277+00:00"
+    "verifiedAt": "2026-12-06T01:40:27.968620+00:00"
   },
   {
     "date": "2026-12-13",
@@ -7306,7 +7326,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T23:28:45.267228+00:00"
+    "verifiedAt": "2026-12-06T01:40:28.435426+00:00"
   },
   {
     "date": "2026-12-13",
@@ -7338,7 +7358,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T23:28:45.049996+00:00"
+    "verifiedAt": "2026-12-06T01:40:28.454858+00:00"
   },
   {
     "date": "2026-12-13",
@@ -7370,7 +7390,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T23:28:45.152888+00:00"
+    "verifiedAt": "2026-12-06T01:40:28.449808+00:00"
   },
   {
     "date": "2026-12-13",
@@ -7398,7 +7418,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T23:28:54.856976+00:00"
+    "verifiedAt": "2026-12-06T01:40:29.431938+00:00"
   },
   {
     "date": "2026-12-13",
@@ -7423,7 +7443,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T23:28:49.981286+00:00"
+    "verifiedAt": "2026-12-06T01:40:28.819301+00:00"
   },
   {
     "date": "2026-12-13",
@@ -7448,7 +7468,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T23:28:50.171449+00:00"
+    "verifiedAt": "2026-12-06T01:40:28.943126+00:00"
   },
   {
     "date": "2026-12-13",
@@ -7473,7 +7493,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T23:28:50.141920+00:00"
+    "verifiedAt": "2026-12-06T01:40:28.908499+00:00"
   },
   {
     "date": "2026-12-13",
@@ -7498,7 +7518,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T23:28:45.179381+00:00"
+    "verifiedAt": "2026-12-06T01:40:28.317658+00:00"
   },
   {
     "date": "2026-12-13",
@@ -7523,7 +7543,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T23:28:54.807636+00:00"
+    "verifiedAt": "2026-12-06T01:40:29.149572+00:00"
   },
   {
     "date": "2026-12-13",
@@ -7548,7 +7568,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T23:28:50.183146+00:00"
+    "verifiedAt": "2026-12-06T01:40:28.901483+00:00"
   },
   {
     "date": "2026-12-13",
@@ -7573,7 +7593,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T23:28:45.113181+00:00"
+    "verifiedAt": "2026-12-06T01:40:28.357165+00:00"
   },
   {
     "date": "2026-12-13",
@@ -7598,7 +7618,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T23:28:45.278088+00:00"
+    "verifiedAt": "2026-12-06T01:40:28.383245+00:00"
   },
   {
     "date": "2026-12-13",
@@ -7623,7 +7643,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T23:28:54.899202+00:00"
+    "verifiedAt": "2026-12-06T01:40:29.265582+00:00"
   },
   {
     "date": "2026-12-13",
@@ -7648,7 +7668,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T23:28:50.048153+00:00"
+    "verifiedAt": "2026-12-06T01:40:28.759829+00:00"
   },
   {
     "date": "2026-12-13",
@@ -7673,7 +7693,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T23:28:50.100485+00:00"
+    "verifiedAt": "2026-12-06T01:40:28.991169+00:00"
   },
   {
     "date": "2026-12-13",
@@ -7698,7 +7718,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T23:28:54.727075+00:00"
+    "verifiedAt": "2026-12-06T01:40:29.310995+00:00"
   },
   {
     "date": "2026-12-13",
@@ -7724,7 +7744,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T23:28:54.842872+00:00"
+    "verifiedAt": "2026-12-06T01:40:29.479447+00:00"
   },
   {
     "date": "2026-12-13",
@@ -7750,7 +7770,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T23:28:59.809283+00:00"
+    "verifiedAt": "2026-12-06T01:40:29.648504+00:00"
   },
   {
     "date": "2026-12-13",
@@ -7775,7 +7795,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T23:28:59.815392+00:00"
+    "verifiedAt": "2026-12-06T01:40:29.828337+00:00"
   },
   {
     "date": "2026-12-13",
@@ -7805,7 +7825,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T23:28:59.833966+00:00"
+    "verifiedAt": "2026-12-06T01:40:29.803137+00:00"
   },
   {
     "date": "2026-12-13",
@@ -7830,7 +7850,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T23:28:59.796725+00:00"
+    "verifiedAt": "2026-12-06T01:40:29.814799+00:00"
   },
   {
     "date": "2026-12-13",
@@ -7855,7 +7875,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T23:28:59.897274+00:00"
+    "verifiedAt": "2026-12-06T01:40:29.928192+00:00"
   },
   {
     "date": "2026-12-13",
@@ -7880,7 +7900,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T23:29:05.023006+00:00"
+    "verifiedAt": "2026-12-06T01:40:30.119949+00:00"
   },
   {
     "date": "2026-12-13",
@@ -7905,7 +7925,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T23:28:59.786078+00:00"
+    "verifiedAt": "2026-12-06T01:40:29.985351+00:00"
   },
   {
     "date": "2026-12-13",
@@ -7932,7 +7952,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T23:29:04.476628+00:00"
+    "verifiedAt": "2026-12-06T01:40:30.336804+00:00"
   },
   {
     "date": "2026-12-13",
@@ -7966,7 +7986,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T23:29:04.465308+00:00"
+    "verifiedAt": "2026-12-06T01:40:30.469165+00:00"
   },
   {
     "date": "2026-12-13",
@@ -7994,7 +8014,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T23:29:04.989792+00:00"
+    "verifiedAt": "2026-12-06T01:40:30.367777+00:00"
   },
   {
     "date": "2026-12-13",
@@ -8019,7 +8039,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T23:29:05.019768+00:00"
+    "verifiedAt": "2026-12-06T01:40:30.254977+00:00"
   },
   {
     "date": "2026-12-13",
@@ -8045,7 +8065,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T23:29:09.497383+00:00"
+    "verifiedAt": "2026-12-06T01:40:30.870305+00:00"
   },
   {
     "date": "2026-12-13",
@@ -8070,7 +8090,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T23:29:09.607442+00:00"
+    "verifiedAt": "2026-12-06T01:40:30.602126+00:00"
   },
   {
     "date": "2026-12-13",
@@ -8095,7 +8115,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T23:29:04.977635+00:00"
+    "verifiedAt": "2026-12-06T01:40:30.538369+00:00"
   },
   {
     "date": "2026-12-13",
@@ -8120,7 +8140,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T23:29:09.588420+00:00"
+    "verifiedAt": "2026-12-06T01:40:30.691508+00:00"
   },
   {
     "date": "2026-12-13",
@@ -8148,7 +8168,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T23:29:09.372865+00:00"
+    "verifiedAt": "2026-12-06T01:40:30.861491+00:00"
   },
   {
     "date": "2026-12-13",
@@ -8174,7 +8194,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T23:29:09.561274+00:00"
+    "verifiedAt": "2026-12-06T01:40:30.980632+00:00"
   },
   {
     "date": "2026-12-13",
@@ -8199,7 +8219,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T23:29:09.603946+00:00"
+    "verifiedAt": "2026-12-06T01:40:31.087290+00:00"
   },
   {
     "date": "2026-12-13",
@@ -8224,7 +8244,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T23:29:14.286526+00:00"
+    "verifiedAt": "2026-12-06T01:40:31.100730+00:00"
   },
   {
     "date": "2026-12-13",
@@ -8251,7 +8271,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T23:29:14.467623+00:00"
+    "verifiedAt": "2026-12-06T01:40:31.195374+00:00"
   },
   {
     "date": "2026-12-13",
@@ -8276,7 +8296,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T23:29:14.368788+00:00"
+    "verifiedAt": "2026-12-06T01:40:31.363579+00:00"
   },
   {
     "date": "2026-12-13",
@@ -8304,7 +8324,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T23:29:14.389079+00:00"
+    "verifiedAt": "2026-12-06T01:40:31.378946+00:00"
   },
   {
     "date": "2026-12-13",
@@ -8330,7 +8350,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T23:29:14.273535+00:00"
+    "verifiedAt": "2026-12-06T01:40:31.665674+00:00"
   },
   {
     "date": "2026-12-13",
@@ -8355,7 +8375,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T23:29:14.212615+00:00"
+    "verifiedAt": "2026-12-06T01:40:31.486937+00:00"
   },
   {
     "date": "2026-12-13",
@@ -8382,7 +8402,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T23:29:19.135605+00:00"
+    "verifiedAt": "2026-12-06T01:40:31.614370+00:00"
   },
   {
     "date": "2026-12-13",
@@ -8416,7 +8436,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T23:29:19.010927+00:00"
+    "verifiedAt": "2026-12-06T01:40:31.683507+00:00"
   },
   {
     "date": "2026-12-13",
@@ -8441,7 +8461,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T23:29:19.022595+00:00"
+    "verifiedAt": "2026-12-06T01:40:31.902547+00:00"
   },
   {
     "date": "2026-12-13",
@@ -8466,7 +8486,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T23:29:19.176576+00:00"
+    "verifiedAt": "2026-12-06T01:40:31.858297+00:00"
   },
   {
     "date": "2026-12-13",
@@ -8493,6 +8513,6 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-05T23:29:19.156433+00:00"
+    "verifiedAt": "2026-12-06T01:40:31.899732+00:00"
   }
 ]
