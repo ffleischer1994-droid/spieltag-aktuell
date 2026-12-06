@@ -1513,6 +1513,195 @@ VERIFIED_ADDITIONAL_FIXTURES += [{'date': '2026-12-06',
                'name': 'AC Milan: offizieller Dezember-Spielplan mit Anstoßzeit und Videoanbieter'}],
   'channelLinks': {'AC Milan Official App (IT)': 'https://www.acmilan.com/it/news/articoli/agenda/2026-12-01/a-dicembre-gli-ultimi-appuntamenti-del-2026'}}]
 
+
+# Verified December 10 European broadcasts: conference channels are not full individual matches.
+for _match_url, _broadcast in [('https://fussballgucken.info/match/192726/uefa-europa-league/hapoel-beer-sheva-fc-juventus-turin',
+  {'channels': ['Sky Sport Austria 1 (AT, Konferenz)',
+                'Sky Sport Austria 7 (AT)',
+                'Sky Sport Mix (Konferenz)',
+                'WOW (Konferenz)',
+                'WOW (AT)'],
+   'url': 'https://www.tvinfo.de/tv-programm/sky-sport-austria/10.12.2026',
+   'name': 'Sky Sport Austria 1: Konferenz I und II; Einzelkanäle laut FuGu-Partiedetails',
+   'additionalSources': [{'url': 'https://www.sky.de/sport/fussball/uefa-europa-league-uefa-conference-league/sendeplan',
+                          'name': 'Sky Deutschland: bestätigte Einzelkanäle und Konferenz-Sendezeiten, keine '
+                                  'Änderung der Anstoßzeiten'},
+                         {'url': 'https://sport.sky.de/fussball/artikel/sky-sport-baut-sein-live-angebot-aus-der-uefa-europa-league-und-uefa-conference-league-massiv-aus/13585773/34130',
+                          'name': 'Sky Deutschland: bestätigte Verfügbarkeit der Sky-Sport-Übertragungen bei '
+                                  'WOW'}]}),
+ ('https://fussballgucken.info/match/192727/uefa-europa-league/jagiellonia-bialystok-crystal-palace',
+  {'channels': ['Sky Sport 4',
+                'Sky Sport Austria 1 (AT, Konferenz)',
+                'Sky Sport Austria 6 (AT)',
+                'Sky Sport Mix (Konferenz)',
+                'WOW',
+                'WOW (AT)'],
+   'url': 'https://www.tvinfo.de/tv-programm/sky-sport-austria/10.12.2026',
+   'name': 'Sky Sport Austria 1: Konferenz I und II; Einzelkanäle laut FuGu-Partiedetails',
+   'additionalSources': [{'url': 'https://www.sky.de/sport/fussball/uefa-europa-league-uefa-conference-league/sendeplan',
+                          'name': 'Sky Deutschland: bestätigte Einzelkanäle und Konferenz-Sendezeiten, keine '
+                                  'Änderung der Anstoßzeiten'},
+                         {'url': 'https://sport.sky.de/fussball/artikel/sky-sport-baut-sein-live-angebot-aus-der-uefa-europa-league-und-uefa-conference-league-massiv-aus/13585773/34130',
+                          'name': 'Sky Deutschland: bestätigte Verfügbarkeit der Sky-Sport-Übertragungen bei '
+                                  'WOW'}]}),
+ ('https://fussballgucken.info/match/192728/uefa-europa-league/olympique-marseille-r-c-celta-de-vigo',
+  {'channels': ['Sky Sport 3',
+                'Sky Sport Austria 1 (AT, Konferenz)',
+                'Sky Sport Austria 4 (AT)',
+                'Sky Sport Mix (Konferenz)',
+                'WOW',
+                'WOW (AT)'],
+   'url': 'https://www.tvinfo.de/tv-programm/sky-sport-austria/10.12.2026',
+   'name': 'Sky Sport Austria 1: Konferenz I und II; Einzelkanäle laut FuGu-Partiedetails',
+   'additionalSources': [{'url': 'https://www.sky.de/sport/fussball/uefa-europa-league-uefa-conference-league/sendeplan',
+                          'name': 'Sky Deutschland: bestätigte Einzelkanäle und Konferenz-Sendezeiten, keine '
+                                  'Änderung der Anstoßzeiten'},
+                         {'url': 'https://sport.sky.de/fussball/artikel/sky-sport-baut-sein-live-angebot-aus-der-uefa-europa-league-und-uefa-conference-league-massiv-aus/13585773/34130',
+                          'name': 'Sky Deutschland: bestätigte Verfügbarkeit der Sky-Sport-Übertragungen bei '
+                                  'WOW'}]}),
+ ('https://fussballgucken.info/match/192729/uefa-europa-league/omonia-nikosia-celtic-glasgow',
+  {'channels': ['Sky Sport Austria 1 (AT, Konferenz)',
+                'Sky Sport Austria 8 (AT)',
+                'Sky Sport Mix (Konferenz)',
+                'WOW (Konferenz)',
+                'WOW (AT)'],
+   'url': 'https://www.tvinfo.de/tv-programm/sky-sport-austria/10.12.2026',
+   'name': 'Sky Sport Austria 1: Konferenz I und II; Einzelkanäle laut FuGu-Partiedetails',
+   'additionalSources': [{'url': 'https://www.sky.de/sport/fussball/uefa-europa-league-uefa-conference-league/sendeplan',
+                          'name': 'Sky Deutschland: bestätigte Einzelkanäle und Konferenz-Sendezeiten, keine '
+                                  'Änderung der Anstoßzeiten'},
+                         {'url': 'https://sport.sky.de/fussball/artikel/sky-sport-baut-sein-live-angebot-aus-der-uefa-europa-league-und-uefa-conference-league-massiv-aus/13585773/34130',
+                          'name': 'Sky Deutschland: bestätigte Verfügbarkeit der Sky-Sport-Übertragungen bei '
+                                  'WOW'}]}),
+ ('https://fussballgucken.info/match/192730/uefa-europa-league/rsc-anderlecht-1899-hoffenheim',
+  {'channels': ['Sky Sport 1',
+                'Sky Sport Austria 1 (AT, Konferenz)',
+                'Sky Sport Austria 3 (AT)',
+                'Sky Sport Mix (Konferenz)',
+                'Sky Sport Top Event',
+                'WOW',
+                'WOW (AT)'],
+   'url': 'https://www.tvinfo.de/tv-programm/sky-sport-austria/10.12.2026',
+   'name': 'Sky Sport Austria 1: Konferenz I und II; Einzelkanäle laut FuGu-Partiedetails',
+   'additionalSources': [{'url': 'https://www.sky.de/sport/fussball/uefa-europa-league-uefa-conference-league/sendeplan',
+                          'name': 'Sky Deutschland: bestätigte Einzelkanäle und Konferenz-Sendezeiten, keine '
+                                  'Änderung der Anstoßzeiten'},
+                         {'url': 'https://sport.sky.de/fussball/artikel/sky-sport-baut-sein-live-angebot-aus-der-uefa-europa-league-und-uefa-conference-league-massiv-aus/13585773/34130',
+                          'name': 'Sky Deutschland: bestätigte Verfügbarkeit der Sky-Sport-Übertragungen bei '
+                                  'WOW'}]}),
+ ('https://fussballgucken.info/match/198679/uefa-conference-league/sc-freiburg-panathinaikos-athen',
+  {'channels': ['Sky Sport 2',
+                'Sky Sport Austria 1 (AT, Konferenz)',
+                'Sky Sport Austria 5 (AT)',
+                'Sky Sport Mix (Konferenz)',
+                'WOW',
+                'WOW (AT)'],
+   'url': 'https://www.tvinfo.de/tv-programm/sky-sport-austria/10.12.2026',
+   'name': 'Sky Sport Austria 1: Konferenz I und II; Einzelkanäle laut FuGu-Partiedetails',
+   'additionalSources': [{'url': 'https://www.sky.de/sport/fussball/uefa-europa-league-uefa-conference-league/sendeplan',
+                          'name': 'Sky Deutschland: bestätigte Einzelkanäle und Konferenz-Sendezeiten, keine '
+                                  'Änderung der Anstoßzeiten'},
+                         {'url': 'https://sport.sky.de/fussball/artikel/sky-sport-baut-sein-live-angebot-aus-der-uefa-europa-league-und-uefa-conference-league-massiv-aus/13585773/34130',
+                          'name': 'Sky Deutschland: bestätigte Verfügbarkeit der Sky-Sport-Übertragungen bei '
+                                  'WOW'}]}),
+ ('https://fussballgucken.info/match/192732/uefa-europa-league/ac-mailand-afc-sunderland',
+  {'channels': ['Sky Sport 3',
+                'Sky Sport Austria 1 (AT, Konferenz)',
+                'Sky Sport Austria 4 (AT)',
+                'Sky Sport Mix (Konferenz)',
+                'WOW',
+                'WOW (AT)'],
+   'url': 'https://www.tvinfo.de/tv-programm/sky-sport-austria/10.12.2026',
+   'name': 'Sky Sport Austria 1: Konferenz I und II; Einzelkanäle laut FuGu-Partiedetails',
+   'additionalSources': [{'url': 'https://www.sky.de/sport/fussball/uefa-europa-league-uefa-conference-league/sendeplan',
+                          'name': 'Sky Deutschland: bestätigte Einzelkanäle und Konferenz-Sendezeiten, keine '
+                                  'Änderung der Anstoßzeiten'},
+                         {'url': 'https://sport.sky.de/fussball/artikel/sky-sport-baut-sein-live-angebot-aus-der-uefa-europa-league-und-uefa-conference-league-massiv-aus/13585773/34130',
+                          'name': 'Sky Deutschland: bestätigte Verfügbarkeit der Sky-Sport-Übertragungen bei '
+                                  'WOW'}]}),
+ ('https://fussballgucken.info/match/192733/uefa-europa-league/afc-bournemouth-viktoria-pilsen',
+  {'channels': ['Sky Sport Austria 1 (AT, Konferenz)', 'Sky Sport Austria 7 (AT)', 'WOW (AT)'],
+   'url': 'https://www.tvinfo.de/tv-programm/sky-sport-austria/10.12.2026',
+   'name': 'Sky Sport Austria 1: Konferenz I und II; Einzelkanäle laut FuGu-Partiedetails',
+   'additionalSources': []}),
+ ('https://fussballgucken.info/match/192734/uefa-europa-league/bayer-leverkusen-besiktas-istanbul',
+  {'channels': ['Sky Sport 1',
+                'Sky Sport Austria 1 (AT, Konferenz)',
+                'Sky Sport Austria 3 (AT)',
+                'Sky Sport Mix (Konferenz)',
+                'Sky Sport Top Event',
+                'WOW',
+                'WOW (AT)'],
+   'url': 'https://www.tvinfo.de/tv-programm/sky-sport-austria/10.12.2026',
+   'name': 'Sky Sport Austria 1: Konferenz I und II; Einzelkanäle laut FuGu-Partiedetails',
+   'additionalSources': [{'url': 'https://www.sky.de/sport/fussball/uefa-europa-league-uefa-conference-league/sendeplan',
+                          'name': 'Sky Deutschland: bestätigte Einzelkanäle und Konferenz-Sendezeiten, keine '
+                                  'Änderung der Anstoßzeiten'},
+                         {'url': 'https://sport.sky.de/fussball/artikel/sky-sport-baut-sein-live-angebot-aus-der-uefa-europa-league-und-uefa-conference-league-massiv-aus/13585773/34130',
+                          'name': 'Sky Deutschland: bestätigte Verfügbarkeit der Sky-Sport-Übertragungen bei '
+                                  'WOW'}]}),
+ ('https://fussballgucken.info/match/192741/uefa-europa-league/benfica-lissabon-ofi-crete',
+  {'channels': ['Sky Sport Austria 1 (AT, Konferenz)', 'Sky Sport Austria 8 (AT)', 'WOW (AT)'],
+   'url': 'https://www.tvinfo.de/tv-programm/sky-sport-austria/10.12.2026',
+   'name': 'Sky Sport Austria 1: Konferenz I und II; Einzelkanäle laut FuGu-Partiedetails',
+   'additionalSources': []}),
+ ('https://fussballgucken.info/match/192738/uefa-europa-league/olympique-lyon-royale-union-saint-gilloise',
+  {'channels': ['Sky Sport 4',
+                'Sky Sport Austria 1 (AT, Konferenz)',
+                'Sky Sport Austria 6 (AT)',
+                'Sky Sport Mix (Konferenz)',
+                'WOW',
+                'WOW (AT)'],
+   'url': 'https://www.tvinfo.de/tv-programm/sky-sport-austria/10.12.2026',
+   'name': 'Sky Sport Austria 1: Konferenz I und II; Einzelkanäle laut FuGu-Partiedetails',
+   'additionalSources': [{'url': 'https://www.sky.de/sport/fussball/uefa-europa-league-uefa-conference-league/sendeplan',
+                          'name': 'Sky Deutschland: bestätigte Einzelkanäle und Konferenz-Sendezeiten, keine '
+                                  'Änderung der Anstoßzeiten'},
+                         {'url': 'https://sport.sky.de/fussball/artikel/sky-sport-baut-sein-live-angebot-aus-der-uefa-europa-league-und-uefa-conference-league-massiv-aus/13585773/34130',
+                          'name': 'Sky Deutschland: bestätigte Verfügbarkeit der Sky-Sport-Übertragungen bei '
+                                  'WOW'}]}),
+ ('https://fussballgucken.info/match/192735/uefa-europa-league/rb-salzburg-sparta-prag',
+  {'channels': ['Sky Sport 5',
+                'Sky Sport Austria 1 (AT, Konferenz)',
+                'Sky Sport Austria 2 (AT)',
+                'Sky Sport Mix (Konferenz)',
+                'WOW',
+                'WOW (AT)'],
+   'url': 'https://www.tvinfo.de/tv-programm/sky-sport-austria/10.12.2026',
+   'name': 'Sky Sport Austria 1: Konferenz I und II; Einzelkanäle laut FuGu-Partiedetails',
+   'additionalSources': [{'url': 'https://www.sky.de/sport/fussball/uefa-europa-league-uefa-conference-league/sendeplan',
+                          'name': 'Sky Deutschland: bestätigte Einzelkanäle und Konferenz-Sendezeiten, keine '
+                                  'Änderung der Anstoßzeiten'},
+                         {'url': 'https://sport.sky.de/fussball/artikel/sky-sport-baut-sein-live-angebot-aus-der-uefa-europa-league-und-uefa-conference-league-massiv-aus/13585773/34130',
+                          'name': 'Sky Deutschland: bestätigte Verfügbarkeit der Sky-Sport-Übertragungen bei '
+                                  'WOW'}]}),
+ ('https://fussballgucken.info/match/198683/uefa-conference-league/brighton-and-hove-albion-as-monaco',
+  {'channels': ['Sky Sport 2',
+                'WOW',
+                'Sky Sport Mix (Konferenz)',
+                'Sky Sport Austria 1 (AT, Konferenz)',
+                'Sky Sport Austria 5 (AT)',
+                'WOW (AT)'],
+   'url': 'https://www.tvinfo.de/tv-programm/sky-sport-austria/10.12.2026',
+   'name': 'Sky Sport Austria 1: Konferenz I und II; Einzelkanäle laut FuGu-Partiedetails',
+   'additionalSources': [{'url': 'https://www.sky.de/sport/fussball/uefa-europa-league-uefa-conference-league/sendeplan',
+                          'name': 'Sky Deutschland: bestätigte Einzelkanäle und Konferenz-Sendezeiten, keine '
+                                  'Änderung der Anstoßzeiten'},
+                         {'url': 'https://sport.sky.de/fussball/artikel/sky-sport-baut-sein-live-angebot-aus-der-uefa-europa-league-und-uefa-conference-league-massiv-aus/13585773/34130',
+                          'name': 'Sky Deutschland: bestätigte Verfügbarkeit der Sky-Sport-Übertragungen bei '
+                                  'WOW'}]})]:
+    _key = ('2026-12-10', _match_url)
+    _previous = VERIFIED_BROADCASTS.get(_key, {})
+    VERIFIED_BROADCASTS[_key] = {**_previous, **_broadcast,
+        'channels': list(dict.fromkeys(_previous.get('channels', []) + _broadcast['channels'])),
+        'additionalSources': _previous.get('additionalSources', []) + _broadcast.get('additionalSources', [])}
+    EXCLUDED_BROADCASTS.setdefault(_key, set()).update({'Sky Sport Austria 1 (AT)', 'Sky Sport Mix'})
+    if 'WOW (Konferenz)' in _broadcast['channels']:
+        EXCLUDED_BROADCASTS[_key].add('WOW')
+    # Generic WOW device listings do not establish a German full-match stream.
+    if '/192733/' in _match_url or '/192741/' in _match_url:
+        EXCLUDED_BROADCASTS[_key].add('WOW')
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--today')
