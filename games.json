@@ -2353,7 +2353,9 @@
     "channels": [
       "blue Sport (CH)",
       "DAZN",
-      "UEFA.tv"
+      "Sky Sport Austria 1 (AT)",
+      "UEFA.tv",
+      "WOW (AT)"
     ],
     "groups": [
       "other",
@@ -2375,9 +2377,13 @@
       {
         "url": "https://www.tvinfo.de/tv-programm/dazn/08.12.2026",
         "name": "TV-Programm: Bayern U19 gegen Slavia Prag am 8. Dezember auf DAZN"
+      },
+      {
+        "url": "https://www.tvinfo.de/tv-programm/sky-sport-austria/08.12.2026",
+        "name": "TV-Programm: Sky Sport Austria 1, einzelne Youth-League-Übertragung bestätigt"
       }
     ],
-    "verifiedAt": "2026-12-06T13:23:50.601557+00:00"
+    "verifiedAt": "2026-12-06T17:06:52.698131+00:00"
   },
   {
     "date": "2026-12-08",
@@ -2845,6 +2851,7 @@
     "away": "FC Middlesbrough",
     "channels": [
       "Sky Sport Premier League",
+      "Sky Sport Top Event",
       "WOW"
     ],
     "groups": [
@@ -2858,9 +2865,13 @@
       {
         "url": "https://fussballgucken.info/match/200187/efl-championship-england/west-ham-united-fc-middlesbrough",
         "name": "Übertragungsdetails"
+      },
+      {
+        "url": "https://www.fussball-im-tv.com/wettbewerbe/championship",
+        "name": "Zweiter Programmabgleich: 8. Dezember, 21 Uhr auf Sky Sport Top Event und Premier League"
       }
     ],
-    "verifiedAt": "2026-12-06T13:23:52.095381+00:00"
+    "verifiedAt": "2026-12-06T17:07:02.846161+00:00"
   },
   {
     "date": "2026-12-09",
@@ -2870,7 +2881,9 @@
     "home": "FC Arsenal (U19)",
     "away": "Real Madrid (U19)",
     "channels": [
-      "UEFA.tv"
+      "Sky Sport Austria 1 (AT)",
+      "UEFA.tv",
+      "WOW (AT)"
     ],
     "groups": [
       "other"
@@ -2887,9 +2900,13 @@
       {
         "url": "https://www.uefa.tv/section/home",
         "name": "UEFA.tv: bestätigter Live-Sendeplan, Uhrzeiten Europe/Berlin"
+      },
+      {
+        "url": "https://www.tvinfo.de/tv-programm/sky-sport-austria/09.12.2026",
+        "name": "TV-Programm: Sky Sport Austria 1, einzelne Youth-League-Übertragung bestätigt"
       }
     ],
-    "verifiedAt": "2026-12-06T13:23:54.481798+00:00"
+    "verifiedAt": "2026-12-06T17:07:17.932404+00:00"
   },
   {
     "date": "2026-12-09",
@@ -2923,7 +2940,9 @@
     "home": "PSV Eindhoven (U19)",
     "away": "Atletico Madrid (U19)",
     "channels": [
-      "UEFA.tv"
+      "Sky Sport Austria 1 (AT)",
+      "UEFA.tv",
+      "WOW (AT)"
     ],
     "groups": [
       "other"
@@ -2940,9 +2959,13 @@
       {
         "url": "https://www.uefa.tv/section/home",
         "name": "UEFA.tv: bestätigter Live-Sendeplan, Uhrzeiten Europe/Berlin"
+      },
+      {
+        "url": "https://www.tvinfo.de/tv-programm/sky-sport-austria/09.12.2026",
+        "name": "TV-Programm: Sky Sport Austria 1, einzelne Youth-League-Übertragung bestätigt"
       }
     ],
-    "verifiedAt": "2026-12-06T13:23:54.500551+00:00"
+    "verifiedAt": "2026-12-06T17:07:18.054097+00:00"
   },
   {
     "date": "2026-12-09",
@@ -5038,6 +5061,39 @@
   {
     "date": "2026-12-11",
     "time": "21:00",
+    "competition": "La Liga (Spanien)",
+    "country": "Spanien",
+    "home": "Elche C.F.",
+    "away": "FC Sevilla",
+    "channels": [
+      "DAZN"
+    ],
+    "groups": [
+      "dazn"
+    ],
+    "sources": [
+      {
+        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-11",
+        "name": "fußballgucken.info – Tagesplan 2026-12-11"
+      },
+      {
+        "url": "https://fussballgucken.info/match/200342/la-liga-spanien/elche-c-f-fc-sevilla",
+        "name": "Übertragungsdetails"
+      },
+      {
+        "url": "https://www.laliga.com/laliga-easports/resultados/2026-27/jornada-16",
+        "name": "LALIGA: offizieller Spielplan mit Datum und Anstoßzeit (MEZ)"
+      },
+      {
+        "url": "https://dazngroup.com/press-room/dazn-verlangert-mit-laliga-fur-die-saisons-2026-bis-2031-in-deutschland-osterreich-und-belgien-sowie-nun-auch-wieder-in-der-schweiz/",
+        "name": "DAZN: bestätigte LaLiga-Rechte in Deutschland, Österreich und Schweiz 2026–2031"
+      }
+    ],
+    "verifiedAt": "2026-12-06T17:08:15.368580+00:00"
+  },
+  {
+    "date": "2026-12-11",
+    "time": "21:00",
     "competition": "Première Ligue (Frankreich)",
     "country": "Frankreich",
     "home": "Paris FC ♀",
@@ -5860,6 +5916,39 @@
   {
     "date": "2026-12-12",
     "time": "14:00",
+    "competition": "La Liga (Spanien)",
+    "country": "Spanien",
+    "home": "UD Levante",
+    "away": "Deportivo Alaves",
+    "channels": [
+      "DAZN"
+    ],
+    "groups": [
+      "dazn"
+    ],
+    "sources": [
+      {
+        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-12",
+        "name": "fußballgucken.info – Tagesplan 2026-12-12"
+      },
+      {
+        "url": "https://fussballgucken.info/match/200344/la-liga-spanien/ud-levante-deportivo-alaves",
+        "name": "Übertragungsdetails"
+      },
+      {
+        "url": "https://www.laliga.com/laliga-easports/resultados/2026-27/jornada-16",
+        "name": "LALIGA: offizieller Spielplan mit Datum und Anstoßzeit (MEZ)"
+      },
+      {
+        "url": "https://dazngroup.com/press-room/dazn-verlangert-mit-laliga-fur-die-saisons-2026-bis-2031-in-deutschland-osterreich-und-belgien-sowie-nun-auch-wieder-in-der-schweiz/",
+        "name": "DAZN: bestätigte LaLiga-Rechte in Deutschland, Österreich und Schweiz 2026–2031"
+      }
+    ],
+    "verifiedAt": "2026-12-06T17:08:20.087108+00:00"
+  },
+  {
+    "date": "2026-12-12",
+    "time": "14:00",
     "competition": "3. Liga",
     "country": "Deutschland",
     "home": "Waldhof Mannheim",
@@ -6512,6 +6601,39 @@
   },
   {
     "date": "2026-12-12",
+    "time": "16:15",
+    "competition": "La Liga (Spanien)",
+    "country": "Spanien",
+    "home": "FC Villarreal",
+    "away": "Rayo Vallecano",
+    "channels": [
+      "DAZN"
+    ],
+    "groups": [
+      "dazn"
+    ],
+    "sources": [
+      {
+        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-12",
+        "name": "fußballgucken.info – Tagesplan 2026-12-12"
+      },
+      {
+        "url": "https://fussballgucken.info/match/200348/la-liga-spanien/fc-villarreal-rayo-vallecano",
+        "name": "Übertragungsdetails"
+      },
+      {
+        "url": "https://www.laliga.com/laliga-easports/resultados/2026-27/jornada-16",
+        "name": "LALIGA: offizieller Spielplan mit Datum und Anstoßzeit (MEZ)"
+      },
+      {
+        "url": "https://dazngroup.com/press-room/dazn-verlangert-mit-laliga-fur-die-saisons-2026-bis-2031-in-deutschland-osterreich-und-belgien-sowie-nun-auch-wieder-in-der-schweiz/",
+        "name": "DAZN: bestätigte LaLiga-Rechte in Deutschland, Österreich und Schweiz 2026–2031"
+      }
+    ],
+    "verifiedAt": "2026-12-06T17:08:54.470823+00:00"
+  },
+  {
+    "date": "2026-12-12",
     "time": "16:30",
     "competition": "Ekstraklasa (Polen)",
     "country": "Polen",
@@ -6880,6 +7002,39 @@
   },
   {
     "date": "2026-12-12",
+    "time": "18:30",
+    "competition": "La Liga (Spanien)",
+    "country": "Spanien",
+    "home": "FC Malaga",
+    "away": "FC Barcelona",
+    "channels": [
+      "DAZN"
+    ],
+    "groups": [
+      "dazn"
+    ],
+    "sources": [
+      {
+        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-12",
+        "name": "fußballgucken.info – Tagesplan 2026-12-12"
+      },
+      {
+        "url": "https://fussballgucken.info/match/200345/la-liga-spanien/fc-malaga-fc-barcelona",
+        "name": "Übertragungsdetails"
+      },
+      {
+        "url": "https://www.laliga.com/laliga-easports/resultados/2026-27/jornada-16",
+        "name": "LALIGA: offizieller Spielplan mit Datum und Anstoßzeit (MEZ)"
+      },
+      {
+        "url": "https://dazngroup.com/press-room/dazn-verlangert-mit-laliga-fur-die-saisons-2026-bis-2031-in-deutschland-osterreich-und-belgien-sowie-nun-auch-wieder-in-der-schweiz/",
+        "name": "DAZN: bestätigte LaLiga-Rechte in Deutschland, Österreich und Schweiz 2026–2031"
+      }
+    ],
+    "verifiedAt": "2026-12-06T17:09:06.036273+00:00"
+  },
+  {
+    "date": "2026-12-12",
     "time": "19:00",
     "competition": "Bundesliga (Österreich)",
     "country": "Österreich",
@@ -7152,6 +7307,39 @@
       }
     ],
     "verifiedAt": "2026-12-06T13:24:08.124356+00:00"
+  },
+  {
+    "date": "2026-12-12",
+    "time": "21:00",
+    "competition": "La Liga (Spanien)",
+    "country": "Spanien",
+    "home": "Real Betis Balompié",
+    "away": "Racing Santander",
+    "channels": [
+      "DAZN"
+    ],
+    "groups": [
+      "dazn"
+    ],
+    "sources": [
+      {
+        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-12",
+        "name": "fußballgucken.info – Tagesplan 2026-12-12"
+      },
+      {
+        "url": "https://fussballgucken.info/match/200340/la-liga-spanien/real-betis-balompie-racing-santander",
+        "name": "Übertragungsdetails"
+      },
+      {
+        "url": "https://www.laliga.com/laliga-easports/resultados/2026-27/jornada-16",
+        "name": "LALIGA: offizieller Spielplan mit Datum und Anstoßzeit (MEZ)"
+      },
+      {
+        "url": "https://dazngroup.com/press-room/dazn-verlangert-mit-laliga-fur-die-saisons-2026-bis-2031-in-deutschland-osterreich-und-belgien-sowie-nun-auch-wieder-in-der-schweiz/",
+        "name": "DAZN: bestätigte LaLiga-Rechte in Deutschland, Österreich und Schweiz 2026–2031"
+      }
+    ],
+    "verifiedAt": "2026-12-06T17:09:16.282367+00:00"
   },
   {
     "date": "2026-12-13",
@@ -7618,6 +7806,39 @@
       }
     ],
     "verifiedAt": "2026-12-06T13:24:04.848288+00:00"
+  },
+  {
+    "date": "2026-12-13",
+    "time": "14:00",
+    "competition": "La Liga (Spanien)",
+    "country": "Spanien",
+    "home": "Atletico Madrid",
+    "away": "FC Valencia",
+    "channels": [
+      "DAZN"
+    ],
+    "groups": [
+      "dazn"
+    ],
+    "sources": [
+      {
+        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-13",
+        "name": "fußballgucken.info – Tagesplan 2026-12-13"
+      },
+      {
+        "url": "https://fussballgucken.info/match/200339/la-liga-spanien/atletico-madrid-fc-valencia",
+        "name": "Übertragungsdetails"
+      },
+      {
+        "url": "https://www.laliga.com/laliga-easports/resultados/2026-27/jornada-16",
+        "name": "LALIGA: offizieller Spielplan mit Datum und Anstoßzeit (MEZ)"
+      },
+      {
+        "url": "https://dazngroup.com/press-room/dazn-verlangert-mit-laliga-fur-die-saisons-2026-bis-2031-in-deutschland-osterreich-und-belgien-sowie-nun-auch-wieder-in-der-schweiz/",
+        "name": "DAZN: bestätigte LaLiga-Rechte in Deutschland, Österreich und Schweiz 2026–2031"
+      }
+    ],
+    "verifiedAt": "2026-12-06T17:08:35.130129+00:00"
   },
   {
     "date": "2026-12-13",
@@ -8241,6 +8462,39 @@
   },
   {
     "date": "2026-12-13",
+    "time": "16:15",
+    "competition": "La Liga (Spanien)",
+    "country": "Spanien",
+    "home": "Deportivo La Coruña",
+    "away": "Athletic Bilbao",
+    "channels": [
+      "DAZN"
+    ],
+    "groups": [
+      "dazn"
+    ],
+    "sources": [
+      {
+        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-13",
+        "name": "fußballgucken.info – Tagesplan 2026-12-13"
+      },
+      {
+        "url": "https://fussballgucken.info/match/200341/la-liga-spanien/deportivo-la-coruna-athletic-bilbao",
+        "name": "Übertragungsdetails"
+      },
+      {
+        "url": "https://www.laliga.com/laliga-easports/resultados/2026-27/jornada-16",
+        "name": "LALIGA: offizieller Spielplan mit Datum und Anstoßzeit (MEZ)"
+      },
+      {
+        "url": "https://dazngroup.com/press-room/dazn-verlangert-mit-laliga-fur-die-saisons-2026-bis-2031-in-deutschland-osterreich-und-belgien-sowie-nun-auch-wieder-in-der-schweiz/",
+        "name": "DAZN: bestätigte LaLiga-Rechte in Deutschland, Österreich und Schweiz 2026–2031"
+      }
+    ],
+    "verifiedAt": "2026-12-06T17:09:01.015852+00:00"
+  },
+  {
+    "date": "2026-12-13",
     "time": "16:30",
     "competition": "3. Liga",
     "country": "Deutschland",
@@ -8499,6 +8753,39 @@
   {
     "date": "2026-12-13",
     "time": "18:30",
+    "competition": "La Liga (Spanien)",
+    "country": "Spanien",
+    "home": "Real Sociedad",
+    "away": "FC Getafe",
+    "channels": [
+      "DAZN"
+    ],
+    "groups": [
+      "dazn"
+    ],
+    "sources": [
+      {
+        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-13",
+        "name": "fußballgucken.info – Tagesplan 2026-12-13"
+      },
+      {
+        "url": "https://fussballgucken.info/match/200347/la-liga-spanien/real-sociedad-fc-getafe",
+        "name": "Übertragungsdetails"
+      },
+      {
+        "url": "https://www.laliga.com/laliga-easports/resultados/2026-27/jornada-16",
+        "name": "LALIGA: offizieller Spielplan mit Datum und Anstoßzeit (MEZ)"
+      },
+      {
+        "url": "https://dazngroup.com/press-room/dazn-verlangert-mit-laliga-fur-die-saisons-2026-bis-2031-in-deutschland-osterreich-und-belgien-sowie-nun-auch-wieder-in-der-schweiz/",
+        "name": "DAZN: bestätigte LaLiga-Rechte in Deutschland, Österreich und Schweiz 2026–2031"
+      }
+    ],
+    "verifiedAt": "2026-12-06T17:09:06.094601+00:00"
+  },
+  {
+    "date": "2026-12-13",
+    "time": "18:30",
     "competition": "Frauen-Bundesliga",
     "country": "Deutschland",
     "home": "VfB Stuttgart ♀",
@@ -8685,6 +8972,39 @@
       }
     ],
     "verifiedAt": "2026-12-06T13:24:09.088728+00:00"
+  },
+  {
+    "date": "2026-12-13",
+    "time": "21:00",
+    "competition": "La Liga (Spanien)",
+    "country": "Spanien",
+    "home": "Real Madrid",
+    "away": "CA Osasuna",
+    "channels": [
+      "DAZN"
+    ],
+    "groups": [
+      "dazn"
+    ],
+    "sources": [
+      {
+        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-13",
+        "name": "fußballgucken.info – Tagesplan 2026-12-13"
+      },
+      {
+        "url": "https://fussballgucken.info/match/200346/la-liga-spanien/real-madrid-ca-osasuna",
+        "name": "Übertragungsdetails"
+      },
+      {
+        "url": "https://www.laliga.com/laliga-easports/resultados/2026-27/jornada-16",
+        "name": "LALIGA: offizieller Spielplan mit Datum und Anstoßzeit (MEZ)"
+      },
+      {
+        "url": "https://dazngroup.com/press-room/dazn-verlangert-mit-laliga-fur-die-saisons-2026-bis-2031-in-deutschland-osterreich-und-belgien-sowie-nun-auch-wieder-in-der-schweiz/",
+        "name": "DAZN: bestätigte LaLiga-Rechte in Deutschland, Österreich und Schweiz 2026–2031"
+      }
+    ],
+    "verifiedAt": "2026-12-06T17:09:16.324879+00:00"
   },
   {
     "date": "2026-12-13",
