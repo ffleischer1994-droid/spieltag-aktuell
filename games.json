@@ -102,6 +102,30 @@
   {
     "date": "2026-12-06",
     "time": "11:00",
+    "competition": "Primavera 1 (Italien)",
+    "country": "Italien",
+    "home": "AC Mailand (Primavera)",
+    "away": "CFC Genua (Primavera)",
+    "channels": [
+      "Sportitalia (IT)"
+    ],
+    "sources": [
+      {
+        "url": "https://www.acmilan.com/it/news/articoli/agenda/2026-12-01/a-dicembre-gli-ultimi-appuntamenti-del-2026",
+        "name": "AC Milan: offizieller Dezember-Spielplan mit Anstoßzeit und Videoanbieter"
+      }
+    ],
+    "channelLinks": {
+      "Sportitalia (IT)": "https://www.acmilan.com/it/news/articoli/agenda/2026-12-01/a-dicembre-gli-ultimi-appuntamenti-del-2026"
+    },
+    "groups": [
+      "other"
+    ],
+    "verifiedAt": "2026-12-06T12:17:25.540504+00:00"
+  },
+  {
+    "date": "2026-12-06",
+    "time": "11:00",
     "competition": "U19-DFB-Nachwuchsliga",
     "country": "Deutschland",
     "home": "Fortuna Düsseldorf (U19)",
@@ -2869,6 +2893,30 @@
   },
   {
     "date": "2026-12-09",
+    "time": "14:30",
+    "competition": "Serie D (Italien)",
+    "country": "Italien",
+    "home": "AC Leon",
+    "away": "Milan Futuro",
+    "channels": [
+      "YouTube (IT)"
+    ],
+    "sources": [
+      {
+        "url": "https://www.acmilan.com/it/news/articoli/agenda/2026-12-01/a-dicembre-gli-ultimi-appuntamenti-del-2026",
+        "name": "AC Milan: offizieller Dezember-Spielplan mit Anstoßzeit und Videoanbieter"
+      }
+    ],
+    "channelLinks": {
+      "YouTube (IT)": "https://www.acmilan.com/it/news/articoli/agenda/2026-12-01/a-dicembre-gli-ultimi-appuntamenti-del-2026"
+    },
+    "groups": [
+      "other"
+    ],
+    "verifiedAt": "2026-12-06T12:17:25.540527+00:00"
+  },
+  {
+    "date": "2026-12-09",
     "time": "16:00",
     "competition": "UEFA Youth League",
     "country": "International",
@@ -5048,6 +5096,30 @@
   },
   {
     "date": "2026-12-12",
+    "time": "11:00",
+    "competition": "Primavera 1 (Italien)",
+    "country": "Italien",
+    "home": "US Sassuolo (Primavera)",
+    "away": "AC Mailand (Primavera)",
+    "channels": [
+      "Sportitalia (IT)"
+    ],
+    "sources": [
+      {
+        "url": "https://www.acmilan.com/it/news/articoli/agenda/2026-12-01/a-dicembre-gli-ultimi-appuntamenti-del-2026",
+        "name": "AC Milan: offizieller Dezember-Spielplan mit Anstoßzeit und Videoanbieter"
+      }
+    ],
+    "channelLinks": {
+      "Sportitalia (IT)": "https://www.acmilan.com/it/news/articoli/agenda/2026-12-01/a-dicembre-gli-ultimi-appuntamenti-del-2026"
+    },
+    "groups": [
+      "other"
+    ],
+    "verifiedAt": "2026-12-06T12:17:25.540539+00:00"
+  },
+  {
+    "date": "2026-12-12",
     "time": "12:00",
     "competition": "Premjer Liha (Ukraine)",
     "country": "Ukraine",
@@ -5139,6 +5211,39 @@
       }
     ],
     "verifiedAt": "2026-12-06T03:58:28.999334+00:00"
+  },
+  {
+    "date": "2026-12-12",
+    "time": "12:30",
+    "competition": "Serie A Femminile (Italien)",
+    "country": "Italien",
+    "home": "AC Mailand ♀",
+    "away": "AC Florenz ♀",
+    "channels": [
+      "DAZN"
+    ],
+    "groups": [
+      "dazn"
+    ],
+    "sources": [
+      {
+        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-12",
+        "name": "fußballgucken.info – Tagesplan 2026-12-12"
+      },
+      {
+        "url": "https://fussballgucken.info/match/200221/serie-a-femminile-italien/ac-mailand-frauen-ac-florenz-frauen",
+        "name": "Übertragungsdetails"
+      },
+      {
+        "url": "https://www.milannews.it/milan-femminile/serie-women-2026-2027-date-orari-7a-9a-giornata-633393",
+        "name": "Veröffentlichter FIGC-Spielplan: Anstoßzeiten, DAZN sowie RaiSport/RaiPlay für Roma–Inter"
+      },
+      {
+        "url": "https://www.acmilan.com/it/news/articoli/agenda/2026-12-01/a-dicembre-gli-ultimi-appuntamenti-del-2026",
+        "name": "Offizieller Vereins-Spielplan: Datum und Anstoßzeit bestätigt"
+      }
+    ],
+    "verifiedAt": "2026-12-06T12:14:54.696094+00:00"
   },
   {
     "date": "2026-12-12",
@@ -5777,6 +5882,42 @@
       }
     ],
     "verifiedAt": "2026-12-06T03:58:30.792438+00:00"
+  },
+  {
+    "date": "2026-12-12",
+    "time": "15:00",
+    "competition": "Serie A Femminile (Italien)",
+    "country": "Italien",
+    "home": "AS Rom ♀",
+    "away": "Inter Mailand ♀",
+    "channels": [
+      "Rai Sport",
+      "DAZN",
+      "Rai Sport (Livestream)"
+    ],
+    "groups": [
+      "other",
+      "dazn"
+    ],
+    "sources": [
+      {
+        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-12",
+        "name": "fußballgucken.info – Tagesplan 2026-12-12"
+      },
+      {
+        "url": "https://fussballgucken.info/match/200223/serie-a-femminile-italien/as-rom-frauen-inter-mailand-frauen",
+        "name": "Übertragungsdetails"
+      },
+      {
+        "url": "https://www.milannews.it/milan-femminile/serie-women-2026-2027-date-orari-7a-9a-giornata-633393",
+        "name": "Veröffentlichter FIGC-Spielplan: Anstoßzeiten, DAZN sowie RaiSport/RaiPlay für Roma–Inter"
+      },
+      {
+        "url": "https://www.inter.it/it/notizie/serie-a-women-2026-27-calendario-inter",
+        "name": "Offizieller Vereins-Spielplan: Datum und Anstoßzeit bestätigt"
+      }
+    ],
+    "verifiedAt": "2026-12-06T12:15:10.735265+00:00"
   },
   {
     "date": "2026-12-12",
@@ -6612,6 +6753,39 @@
       }
     ],
     "verifiedAt": "2026-12-06T03:58:35.003723+00:00"
+  },
+  {
+    "date": "2026-12-12",
+    "time": "18:00",
+    "competition": "Serie A Femminile (Italien)",
+    "country": "Italien",
+    "home": "Juventus Turin ♀",
+    "away": "FC Como Women ♀",
+    "channels": [
+      "DAZN"
+    ],
+    "groups": [
+      "dazn"
+    ],
+    "sources": [
+      {
+        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-12",
+        "name": "fußballgucken.info – Tagesplan 2026-12-12"
+      },
+      {
+        "url": "https://fussballgucken.info/match/200220/serie-a-femminile-italien/juventus-turin-frauen-fc-como-women-frauen",
+        "name": "Übertragungsdetails"
+      },
+      {
+        "url": "https://www.milannews.it/milan-femminile/serie-women-2026-2027-date-orari-7a-9a-giornata-633393",
+        "name": "Veröffentlichter FIGC-Spielplan: Anstoßzeiten, DAZN sowie RaiSport/RaiPlay für Roma–Inter"
+      },
+      {
+        "url": "https://www.juventus.com/it/news/articoli/serie-a-women-date-e-orari-dalla-settima-alla-nona-giornata",
+        "name": "Offizieller Vereins-Spielplan: Datum und Anstoßzeit bestätigt"
+      }
+    ],
+    "verifiedAt": "2026-12-06T12:15:29.647594+00:00"
   },
   {
     "date": "2026-12-12",
@@ -7745,6 +7919,30 @@
       }
     ],
     "verifiedAt": "2026-12-06T03:58:34.520516+00:00"
+  },
+  {
+    "date": "2026-12-13",
+    "time": "14:30",
+    "competition": "Serie D (Italien)",
+    "country": "Italien",
+    "home": "Milan Futuro",
+    "away": "Scanzorosciate",
+    "channels": [
+      "AC Milan Official App (IT)"
+    ],
+    "sources": [
+      {
+        "url": "https://www.acmilan.com/it/news/articoli/agenda/2026-12-01/a-dicembre-gli-ultimi-appuntamenti-del-2026",
+        "name": "AC Milan: offizieller Dezember-Spielplan mit Anstoßzeit und Videoanbieter"
+      }
+    ],
+    "channelLinks": {
+      "AC Milan Official App (IT)": "https://www.acmilan.com/it/news/articoli/agenda/2026-12-01/a-dicembre-gli-ultimi-appuntamenti-del-2026"
+    },
+    "groups": [
+      "other"
+    ],
+    "verifiedAt": "2026-12-06T12:17:25.540547+00:00"
   },
   {
     "date": "2026-12-13",
