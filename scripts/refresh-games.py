@@ -1702,6 +1702,23 @@ for _match_url, _broadcast in [('https://fussballgucken.info/match/192726/uefa-e
     if '/192733/' in _match_url or '/192741/' in _match_url:
         EXCLUDED_BROADCASTS[_key].add('WOW')
 
+# Verified December 14 fixture absent from the source day plan.
+VERIFIED_ADDITIONAL_FIXTURES += [{'date': '2026-12-14',
+  'time': '21:00',
+  'competition': 'Premier League (England)',
+  'country': 'England',
+  'home': 'Hull City AFC',
+  'away': 'Tottenham Hotspur',
+  'channels': ['Sky Sport Premier League', 'Sky Sport Top Event', 'WOW'],
+  'groups': ['sky'],
+  'sources': [{'url': 'https://sport.sky.de/premier-league-spielplan-ergebnisse',
+               'name': 'Sky Sport: bestätigte Paarung und Anstoßzeit 14. Dezember, 21 Uhr Europe/Berlin'},
+              {'url': 'https://www.fussball-im-tv.com/',
+               'name': 'Deutsches Live-TV-Programm: Hull gegen Tottenham am 14. Dezember auf Sky Sport '
+                       'Premier League und Sky Sport Top Event'},
+              {'url': 'https://sport.sky.de/fussball/artikel/premier-league-live-auf-sky-fussball-uebertragung-im-tv-stream/12543485/34946',
+               'name': 'Sky: bestätigte Übertragung der Premier League auch im Livestream bei WOW'}]}]
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--today')
