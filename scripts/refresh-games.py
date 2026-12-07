@@ -28,6 +28,11 @@ DAZN_REGION_LINKS = {
 
 # Official fixture confirmation takes precedence over a conflicting listing time.
 VERIFIED_KICKOFFS = {
+    # Ekstraklasa round 18: the Saturday listing was a stale duplicate of Friday's match.
+    'https://fussballgucken.info/match/200155/ekstraklasa-polen/legia-warschau-pogon-szczecin': (
+        '2026-12-11', '20:30', 'https://ekstraklasa.org/aktualnosci/terminarz-18-kolejki-oraz-terminy-meczow-zaleglych/'),
+    'https://fussballgucken.info/match/199534/ekstraklasa-polen/legia-warschau-pogon-szczecin': (
+        '2026-12-11', '20:30', 'https://ekstraklasa.org/aktualnosci/terminarz-18-kolejki-oraz-terminy-meczow-zaleglych/'),
     # UPL round 16: replace base-date midnight placeholders with official Kyiv times, converted to Berlin.
     'https://fussballgucken.info/match/200015/premjer-liha-ukraine/fc-veres-rivne-metalist-charkiw': ('2026-12-13', '12:00', 'https://upl.ua/ua/report/view/16007'),
     'https://fussballgucken.info/match/200014/premjer-liha-ukraine/polissya-schytomyr-fc-chornomorets-odessa': ('2026-12-13', '12:00', 'https://upl.ua/ua/report/view/16008'),
