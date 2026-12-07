@@ -1727,6 +1727,42 @@ VERIFIED_ADDITIONAL_FIXTURES += [{'date': '2026-12-14',
               {'url': 'https://sport.sky.de/fussball/artikel/premier-league-live-auf-sky-fussball-uebertragung-im-tv-stream/12543485/34946',
                'name': 'Sky: bestätigte Übertragung der Premier League auch im Livestream bei WOW'}]}]
 
+# Confirmed broadcasts missing from the source day plan; keep them across refreshes.
+VERIFIED_ADDITIONAL_FIXTURES += [{'date': '2026-12-15',
+  'time': '20:45',
+  'competition': 'National League (England)',
+  'country': 'England',
+  'home': 'Barrow AFC',
+  'away': 'Forest Green Rovers',
+  'channels': ['DAZN (National League TV)'],
+  'sources': [{'url': 'https://www.barrowafc.com/news?article=1135',
+               'name': 'Barrow AFC – verlegte Partie am 15. Dezember, 19:45 Uhr GMT (20:45 Berlin)'},
+              {'url': 'https://www.dazn.com/en-PM/help/articles/22284126500509-national-league-tv-on-dazn',
+               'name': 'DAZN – National League TV weltweit verfügbar, separates kostenpflichtiges Kanalabo'},
+              {'url': 'https://www.fussball-im-tv.com/',
+               'name': 'Deutscher TV-Plan – Barrow gegen Forest Green am 15. Dezember auf DAZN'}]},
+ {'date': '2026-12-15',
+  'time': '21:00',
+  'competition': 'League Cup (England)',
+  'country': 'England',
+  'home': 'Manchester City',
+  'away': 'Bradford City',
+  'channels': ['Sky Sport Premier League', 'Sky Sport Top Event', 'WOW', 'Sky (CH)'],
+  'sources': [{'url': 'https://www.bradfordcityafc.com/news/2026/november/04/man-city-v-bantams--date-confirmed/',
+               'name': 'Bradford City – Carabao-Cup-Viertelfinale am 15. Dezember, 20 Uhr GMT (21 Uhr '
+                       'Berlin)'},
+              {'url': 'https://sport.sky.de/fussball/man-city-vs-bradford/daten/9010647727141019232',
+               'name': 'Sky Sport Deutschland – bestätigte Partie und Anstoßzeit'},
+              {'url': 'https://www.tvspielfilm.de/tv-programm/sendung/fussball-league-cup,6aff1648328b063a1f60ff75.html',
+               'name': 'TV Spielfilm – Sky-Senderinfo, live auf Sky Sport Top Event'},
+              {'url': 'https://www.fussball-im-tv.com/',
+               'name': 'Deutscher TV-Plan – Sky Sport Top Event und Sky Sport Premier League'},
+              {'url': 'https://sport.sky.de/fussball/artikel/premier-league-live-auf-sky-fussball-uebertragung-im-tv-stream/12543485/34946',
+               'name': 'Sky Sport – englischer Fußball live im TV und Stream'},
+              {'url': 'https://sport.sky.ch/it/sp/discover/event',
+               'name': 'Sky Schweiz – bestätigte Carabao-Cup-Übertragung im Programmkatalog'}]}]
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--today')
