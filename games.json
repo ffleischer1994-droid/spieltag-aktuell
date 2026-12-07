@@ -860,6 +860,8 @@
       "blue Sport (CH)",
       "DAZN",
       "Sky Sport Austria 8 (AT)",
+      "TRT 1 (TR)",
+      "TRT 1 (TR, Livestream)",
       "WOW (AT)",
       "Sky Sport Austria 1 (AT, Konferenz)"
     ],
@@ -879,9 +881,13 @@
       {
         "url": "https://www.sky.at/sport/fussball/uefa-champions-league/sendeplan-der-dienstag",
         "name": "Sky Österreich: offizieller Einzelspiel-Sendeplan; Sky Sport Austria 1 zeigt die Konferenz"
+      },
+      {
+        "url": "https://www.trt1.com.tr/tv/haber-spor/aek-atina-galatasaray-or-uefa-sampiyonlar-ligi-grup-maclari",
+        "name": "TRT 1 – offiziell bestätigte Übertragung für die Türkei; türkische Zeit nach Europe/Berlin umgerechnet"
       }
     ],
-    "verifiedAt": "2026-12-07T07:59:32.128249+00:00"
+    "verifiedAt": "2026-12-07T10:13:58.651537+00:00"
   },
   {
     "date": "2026-12-08",
@@ -1590,7 +1596,9 @@
       "blue Sport (CH)",
       "CANAL+ (AT)",
       "DAZN",
-      "CANAL+ (AT, Livestream)"
+      "TRT 1 (TR)",
+      "CANAL+ (AT, Livestream)",
+      "TRT 1 (TR, Livestream)"
     ],
     "groups": [
       "other",
@@ -1608,9 +1616,13 @@
       {
         "url": "https://www.canalplus.at/sport/fussball/uefa-champions-league/teams/lask-linz/",
         "name": "CANAL+ Österreich – bestätigtes Liveprogramm"
+      },
+      {
+        "url": "https://www.trt1.com.tr/tv/haber-spor/lask-fenerbahce-or-uefa-sampiyonlar-ligi-grup-maclari",
+        "name": "TRT 1 – offiziell bestätigte Übertragung für die Türkei; türkische Zeit nach Europe/Berlin umgerechnet"
       }
     ],
-    "verifiedAt": "2026-12-07T07:59:34.702373+00:00"
+    "verifiedAt": "2026-12-07T10:14:21.419564+00:00"
   },
   {
     "date": "2026-12-09",
@@ -2182,7 +2194,9 @@
     "home": "Trabzonspor Kulübü",
     "away": "FK Jablonec",
     "channels": [
+      "TRT 1 (TR)",
       "RTL+",
+      "TRT 1 (TR, Livestream)",
       "RTL+ (MagentaTV)",
       "RTL+ (Prime Video)",
       "RTL+ (Sky Q)"
@@ -2200,9 +2214,13 @@
       {
         "url": "https://fussballgucken.info/match/198681/uefa-conference-league/trabzonspor-kuluebue-fk-jablonec",
         "name": "Übertragungsdetails"
+      },
+      {
+        "url": "https://www.trt1.com.tr/tv/haber-spor/trabzonspor-jablonec-or-uefa-konferans-ligi-grup-maclari",
+        "name": "TRT 1 – offiziell bestätigte Übertragung für die Türkei; türkische Zeit nach Europe/Berlin umgerechnet"
       }
     ],
-    "verifiedAt": "2026-12-07T07:59:33.614114+00:00"
+    "verifiedAt": "2026-12-07T10:14:13.450131+00:00"
   },
   {
     "date": "2026-12-10",
@@ -2322,7 +2340,9 @@
       "Sky Sport 1",
       "Sky Sport Austria 3 (AT)",
       "Sky Sport Top Event",
+      "TRT 1 (TR)",
       "RTL+",
+      "TRT 1 (TR, Livestream)",
       "WOW",
       "WOW (AT)",
       "RTL+ (MagentaTV)",
@@ -2363,9 +2383,13 @@
       {
         "url": "https://media.bundesliga-gruppe.de/sites/3/2026/11/6dGjDeP9_BL_Spieltage-12-18_barrierefrei.pdf",
         "name": "DFL – offizielle Anstoßzeit 21 Uhr"
+      },
+      {
+        "url": "https://www.trt1.com.tr/tv/haber-spor/leverkusen-besiktas-or-uefa-avrupa-ligi-grup-maclari",
+        "name": "TRT 1 – offiziell bestätigte Übertragung für die Türkei; türkische Zeit nach Europe/Berlin umgerechnet"
       }
     ],
-    "verifiedAt": "2026-12-07T07:59:35.960589+00:00",
+    "verifiedAt": "2026-12-07T10:14:37.730480+00:00",
     "channelLinks": {
       "RTL+": "https://plus.rtl.de/rtlplus-root/bayer-leverkusen-besiktas-istanbul-rtl-f_253"
     }

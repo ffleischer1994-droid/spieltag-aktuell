@@ -1112,6 +1112,9 @@ def channels_from(element):
         elif label.startswith('blue Sport'): label = 'blue Sport (CH)'
         elif label.startswith('blue Zoom'): label = 'blue Zoom (CH)'
         elif label in {'ÖFB TV', 'ÖFB TV (via ÖFB App)'}: label = 'ÖFB TV (AT)'
+        elif label in {'TRT 1', 'TRT Spor'}: label += ' (TR)'
+        elif label in {'TRT 1 (Livestream)', 'TRT Spor (Livestream)'}:
+            label = label.replace(' (Livestream)', ' (TR, Livestream)')
         elif label.lower() == 'orf sport+': label = 'ORF SPORT+ (AT)'
         elif label.startswith(('ORF', 'Sky Sport Austria')) or '(Austria)' in label:
             label = re.sub(r' \(.*$', '', label) + ' (AT)'
