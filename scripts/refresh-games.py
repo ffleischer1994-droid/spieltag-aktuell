@@ -1763,6 +1763,75 @@ VERIFIED_ADDITIONAL_FIXTURES += [{'date': '2026-12-15',
                'name': 'Sky Schweiz – bestätigte Carabao-Cup-Übertragung im Programmkatalog'}]}]
 
 
+# Confirmed December 16 coverage and fixtures missing from the source day plan.
+VERIFIED_ADDITIONAL_FIXTURES += [{'date': '2026-12-16',
+  'time': '21:00',
+  'competition': 'Coppa Italia',
+  'country': 'Italien',
+  'home': 'SSC Neapel',
+  'away': 'AC Florenz',
+  'channels': ['DAZN'],
+  'sources': [{'url': 'https://sscnapoli.it/news/coppa-italia-napoli-fiorentina-si-giochera-mercoledi-16-dicembre-alle-ore-21',
+               'name': 'SSC Napoli: Achtelfinale am 16. Dezember, Anstoß 21:00 Uhr'},
+              {'url': 'https://dazngroup.com/press-room/dazn-verlaengert-serie-a-rechte-dach-bis-2029/',
+               'name': 'DAZN: Coppa Italia in Deutschland, Österreich und der Schweiz bis 2028/29'},
+              {'url': 'https://www.tvinfo.de/tv-programm/dazn/16.12.2026',
+               'name': 'Deutsches DAZN-Programm: Neapel gegen Florenz am 16. Dezember'}]},
+ {'date': '2026-12-16',
+  'time': '21:00',
+  'competition': 'Champions League (Frauen)',
+  'country': 'International',
+  'home': 'FC Bayern München ♀',
+  'away': 'FC Barcelona ♀',
+  'channels': ['ZDF-Streaming'],
+  'freeChannels': ['ZDF-Streaming'],
+  'channelLinks': {'ZDF-Streaming': 'https://www.zdf.de/video/kurzfassungen/uefa-champions-league-der-frauen-highlights-100/fc-bayern-muenchen-fc-barcelona-livestream-spieltag-6-100'},
+  'sources': [{'url': 'https://www.zdf.de/video/kurzfassungen/uefa-champions-league-der-frauen-highlights-100/fc-bayern-muenchen-fc-barcelona-livestream-spieltag-6-100',
+               'name': 'ZDF: kostenloser Livestream Bayern gegen Barcelona, 16. Dezember; keine '
+                       'lineare TV-Übertragung behauptet'},
+              {'url': 'https://www.uefa.com/womenschampionsleague/news/02a9-21848dfb62c3-1313bc23426c-1000--2026-27-women-s-champions-league-all-the-league-phase-fixt/',
+               'name': 'UEFA: alle Partien des sechsten Spieltags am 16. Dezember um 21:00 Uhr '
+                       'CET'}]},
+ {'date': '2026-12-16',
+  'time': '20:30',
+  'competition': 'League Cup (England)',
+  'country': 'England',
+  'home': 'Crystal Palace',
+  'away': 'AFC Sunderland',
+  'channels': ['Sky Sport Mix', 'WOW', 'Sky (CH)'],
+  'channelLinks': {'Sky (CH)': 'https://sport.sky.ch/fr/sp/event/335516'},
+  'sources': [{'url': 'https://www.cpfc.co.uk/match/2699433/men/league-cup/2026-27/crystal-palace-vs-sunderland-2026-12-16/',
+               'name': 'Crystal Palace: Viertelfinale am 16. Dezember, 19:30 UTC entspricht 20:30 '
+                       'Europe/Berlin'},
+              {'url': 'https://www.fussball-im-tv.com/',
+               'name': 'Deutsches Live-TV-Programm: Crystal Palace gegen Sunderland auf Sky Sport '
+                       'Mix'},
+              {'url': 'https://sport.sky.de/fussball/artikel/premier-league-live-auf-sky-fussball-uebertragung-im-tv-stream/12543485/34946',
+               'name': 'Sky Deutschland: Carabao Cup live im TV und Stream, verfügbar mit WOW'},
+              {'url': 'https://sport.sky.ch/fr/sp/event/335516',
+               'name': 'Sky Schweiz: bestätigter Live-Event Crystal Palace gegen Sunderland'}]},
+ {'date': '2026-12-16',
+  'time': '21:00',
+  'competition': 'League Cup (England)',
+  'country': 'England',
+  'home': 'FC Liverpool',
+  'away': 'AFC Bournemouth',
+  'channels': ['Sky Sport Premier League', 'Sky Sport Top Event', 'WOW', 'Sky (CH)'],
+  'channelLinks': {'Sky (CH)': 'https://sport.sky.ch/de/sp/event/335520'},
+  'sources': [{'url': 'https://www.liverpoolfc.com/tickets/ticket-info/2026-27/league-cup-home/bournemouth-home-carabao-cup-2627',
+               'name': 'Liverpool FC: Viertelfinale am 16. Dezember, 20:00 GMT entspricht 21:00 '
+                       'Europe/Berlin'},
+              {'url': 'https://www.tvspielfilm.de/tv-programm/sendung/fussball-league-cup,6aff38fa328b063a1f619380.html',
+               'name': 'Sky Sport Top Event: Liveübertragung Liverpool gegen Bournemouth ab 20:55 '
+                       'Uhr'},
+              {'url': 'https://www.fussball-im-tv.com/',
+               'name': 'Deutsches Live-TV-Programm: Sky Sport Premier League und Sky Sport Top '
+                       'Event'},
+              {'url': 'https://sport.sky.de/fussball/artikel/premier-league-live-auf-sky-fussball-uebertragung-im-tv-stream/12543485/34946',
+               'name': 'Sky Deutschland: Carabao Cup live im TV und Stream, verfügbar mit WOW'},
+              {'url': 'https://sport.sky.ch/de/sp/event/335520',
+               'name': 'Sky Schweiz: bestätigter Live-Event Liverpool gegen Bournemouth'}]}]
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--today')
