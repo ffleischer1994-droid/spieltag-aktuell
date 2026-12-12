@@ -1,5 +1,8 @@
 import importlib.util
 import unittest
+import json
+import tempfile
+from unittest.mock import patch
 from pathlib import Path
 from bs4 import BeautifulSoup
 
@@ -41,5 +44,23 @@ class CoverageTests(unittest.TestCase):
   # Real source structure, including free icons that must not imply free video.
   soup=BeautifulSoup('''<div class="box white gap"><h3><i class="fg-icon fg-icon-radio fg-icon-x5"></i>(Web-)Radio</h3><div class="coverage"><ul class="list list-unstyled list-coverage"><li><a href="/sender/energiefm">EnergieFM</a><span class="fg-icon-free"></span></li></ul></div></div>''',"html.parser")
   self.assertEqual(refresh.channels_from(soup.select_one('.list-coverage')),[])
+
+
+ def test_source_alias_merges_with_researched_fixture(self):
+  source = dict(date='2026-12-19', time='21:00', home='Saint-Pierre de Milizac',
+                away='Paris St. Germain', competition='Coupe de France', country='Frankreich',
+                channels=['Sportdigital1+'], groups=['other'], sources=[])
+  supplement = dict(source, away='Paris Saint-Germain', channels=['Sportdigital Fussball'],
+                    channelLinks={'Sportdigital Fussball': 'https://example.com/confirmed-stream'})
+  with tempfile.TemporaryDirectory() as directory:
+   root = Path(directory)
+   (root / 'games.json').write_text('[]')
+   with patch.object(refresh, 'ROOT', root), patch.object(refresh, 'read_day', side_effect=lambda date: [dict(source)] if date == source['date'] else []), patch.object(refresh, 'VERIFIED_ADDITIONAL_FIXTURES', [supplement]), patch('sys.argv', ['refresh-games.py', '--today', '2026-12-12']):
+    refresh.main()
+   games = json.loads((root / 'games.json').read_text())
+  self.assertEqual(len(games), 1)
+  self.assertEqual(games[0]['away'], 'Paris Saint-Germain')
+  self.assertEqual(set(games[0]['channels']), {'Sportdigital1+', 'Sportdigital Fussball'})
+  self.assertEqual(games[0]['channelLinks'], supplement['channelLinks'])
 
 if __name__=='__main__':unittest.main()

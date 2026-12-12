@@ -1045,8 +1045,15 @@ VERIFIED_ADDITIONAL_FIXTURES += [
 ]
 
 
+TEAM_NAME_ALIASES = {
+    "Paris St. Germain": "Paris Saint-Germain",
+    "Reddis": "Reus FC Reddis",
+}
+
+
 def fixture_key(fixture):
     def team_key(name):
+        name = TEAM_NAME_ALIASES.get(name, name)
         normalized = ''.join(c for c in unicodedata.normalize('NFKD', name.casefold())
                              if not unicodedata.combining(c))
         if normalized == 'fc erzgebirge aue':
@@ -1987,6 +1994,8 @@ def main():
     # A source can list the same fixture separately for different broadcasters.
     source_fixtures = {}
     for row in rows:
+        for side in ('home', 'away'):
+            row[side] = TEAM_NAME_ALIASES.get(row[side], row[side])
         key = (row['date'], row['time'], row['home'], row['away'])
         current = source_fixtures.setdefault(key, row)
         if current is row:
