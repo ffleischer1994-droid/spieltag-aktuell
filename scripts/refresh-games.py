@@ -1910,6 +1910,56 @@ CANCELLED_FIXTURES = {
         "https://www.fussball.de/spiel/vfb-1921-krieschow-ssc-weissenfels/-/spiel/031A7AMPFC000000VS5489BTVSK8S3O6",
 }
 
+# Confirmed December 18/19 Coupe de France broadcasts absent from earlier day plans.
+VERIFIED_ADDITIONAL_FIXTURES += [{'date': '2026-12-18',
+  'time': '20:45',
+  'competition': 'Coupe de France',
+  'country': 'Frankreich',
+  'home': 'US Oberlauterbach-Eberbach',
+  'away': 'Racing Straßburg',
+  'channels': ['Sportdigital Fussball',
+               'Sportdigital.de (Livestream)',
+               'Sportdigital+',
+               'Sportdigital Fussball (MagentaSport)',
+               'Sportdigital Fussball (MagentaTV)',
+               'Sportdigital Fussball (via DAZN)',
+               'Sportdigital Fussball HD (Sky)'],
+  'sources': [{'url': 'https://fussballgucken.info/fussball-heute?date=2026-12-18',
+               'name': 'fußballgucken.info – Tagesplan 2026-12-18'},
+              {'url': 'https://fussballgucken.info/match/200482/coupe-de-france/us-oberlauterbach-eberbach-racing-strassburg',
+               'name': 'Übertragungsdetails'},
+              {'url': 'https://start.sportdigital.de/tvprogramm/sdf/51890/US+Oberlauterbach+-+Racing+Strassburg',
+               'name': 'Sportdigital: bestätigte Liveübertragung am 18. Dezember, Sendebeginn '
+                       '20:30 Uhr'},
+              {'url': 'https://www.strasbourg.eu/evenement/-/entity/id/618152450/oberlauterbach-vs-strasbourg',
+               'name': 'Stadt Straßburg: Coupe de France am 18. Dezember 2026, Anstoß 20:45 Uhr'}],
+  'channelLinks': {'Sportdigital Fussball': 'https://start.sportdigital.de/tvprogramm/sdf/51890/US+Oberlauterbach+-+Racing+Strassburg',
+                   'Sportdigital.de (Livestream)': 'https://start.sportdigital.de/tvprogramm/sdf/51890/US+Oberlauterbach+-+Racing+Strassburg',
+                   'Sportdigital+': 'https://start.sportdigital.de/tvprogramm/sdf/51890/US+Oberlauterbach+-+Racing+Strassburg'}},
+ {'date': '2026-12-19',
+  'time': '21:00',
+  'competition': 'Coupe de France',
+  'country': 'Frankreich',
+  'home': 'Saint-Pierre de Milizac',
+  'away': 'Paris Saint-Germain',
+  'channels': ['Sportdigital Fussball',
+               'Sportdigital.de (Livestream)',
+               'Sportdigital+',
+               'Sportdigital Fussball (MagentaSport)',
+               'Sportdigital Fussball (MagentaTV)',
+               'Sportdigital Fussball (via DAZN)',
+               'Sportdigital Fussball HD (Sky)'],
+  'channelLinks': {'Sportdigital Fussball': 'https://start.sportdigital.de/tvprogramm/sdf/51892/Saint-Pierre+de+Milizac+-+Paris+Saint-Germain',
+                   'Sportdigital.de (Livestream)': 'https://start.sportdigital.de/tvprogramm/sdf/51892/Saint-Pierre+de+Milizac+-+Paris+Saint-Germain',
+                   'Sportdigital+': 'https://start.sportdigital.de/tvprogramm/sdf/51892/Saint-Pierre+de+Milizac+-+Paris+Saint-Germain'},
+  'sources': [{'url': 'https://start.sportdigital.de/tvprogramm/sdf/51892/Saint-Pierre+de+Milizac+-+Paris+Saint-Germain',
+               'name': 'Sportdigital: bestätigter Live-Videostream, Sendebeginn 20:45 Uhr'},
+              {'url': 'https://www.psg.fr/content/milizac-paris-le-1912-a-21h-psg-coupe-de-france-2026-2027',
+               'name': 'PSG: Coupe de France am 19. Dezember 2026, Anstoß 21:00 Uhr'}]}]
+
+# Club and official ticketing specify Kuwait local time (UTC+3), two hours ahead of Berlin.
+VERIFIED_KICKOFFS["https://fussballgucken.info/match/199818/saudi-super-cup/al-qadisiya-fc-al-ahli-sfc"] = ("2026-12-19", "17:00", 'https://alqadsiah.com/en/matches/al-qadsiah-vs-al-ahli-2026-12-19-6')
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--today')
