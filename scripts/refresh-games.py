@@ -1902,6 +1902,20 @@ VERIFIED_ADDITIONAL_FIXTURES += [{'date': '2026-12-19',
 
 # Official federation match status supersedes a stale broadcast listing.
 CANCELLED_FIXTURES = {
+    ('2026-12-12', 'VfB Auerbach 1906', 'VfB Germania Halberstadt'):
+        'https://www.fussball.de/spiel/vfb-auerbach-vfb-germania-halberstadt/-/spiel/031A7AMPIG000000VS5489BTVSK8S3O6',
+    ('2026-12-12', '1. FC Phönix Lübeck', 'VfB Oldenburg'):
+        'https://www.fussball.de/spiel/1fc-phoenix-luebeck-vfb-oldenburg/-/spiel/031D409FCK000000VS5489BTVUS470OH',
+    ('2026-12-12', 'FC Gütersloh', '1. FC Köln II'):
+        'https://wdfv.de/der-wdfv/aktuelles/1234/herren-regionalliga-west-spielabsagen',
+    ('2026-12-12', 'SC Wiedenbrück 2000', 'Westfalia Rhynern'):
+        'https://wdfv.de/der-wdfv/aktuelles/1234/herren-regionalliga-west-spielabsagen',
+    ('2026-12-13', '1. FC Lok Stendal', 'TuS Makkabi Berlin'):
+        'https://www.fussball.de/spiel/1-fc-lok-stendal-tus-makkabi/-/spiel/031AFMQJD4000000VS5489BUVV628VP4',
+    ('2026-12-13', 'FC St. Pauli II', 'SV Atlas Delmenhorst'):
+        'https://www.fussball.de/spiel/fc-st-pauli-ii-sv-atlas-delmenhorst/-/spiel/031D409JOK000000VS5489BTVUS470OH',
+    ('2026-12-13', 'VfR Warbeyen ♀', 'Borussia Dortmund ♀'):
+        'https://www.bvb.de/de/de/aktuelles/news/news.html/2026/12/8/Vorzeitige-Winterpause-Spiel-der-BVB-Frauen-in-Warbeyen-faellt-aus.html',
     ("2026-12-13", "Tasmania Berlin", "FC Rot-Weiß Erfurt"):
         "https://www.sv-tasmania-berlin.de/sportyresults/sv-tasmania-fc-rot-weiss-erfurt/",
     ("2026-12-13", "SV Tasmania Berlin", "FC Rot-Weiß Erfurt"):
