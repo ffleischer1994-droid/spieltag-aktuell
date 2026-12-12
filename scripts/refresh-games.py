@@ -1832,6 +1832,80 @@ VERIFIED_ADDITIONAL_FIXTURES += [{'date': '2026-12-16',
               {'url': 'https://sport.sky.ch/de/sp/event/335520',
                'name': 'Sky Schweiz: bestätigter Live-Event Liverpool gegen Bournemouth'}]}]
 
+# Official club streams and camera coverage missing from the source schedules.
+VERIFIED_ADDITIONAL_FIXTURES += [{'date': '2026-12-19',
+  'time': '13:00',
+  'competition': 'NOFV-Oberliga Süd',
+  'country': 'Deutschland',
+  'home': 'FC Einheit Wernigerode',
+  'away': 'VfB Germania Halberstadt',
+  'channels': ['Mediengruppe Mitteldeutschland'],
+  'channelLinks': {'Mediengruppe Mitteldeutschland': 'https://mediathek.mediengruppe-mitteldeutschland.de/event/85824/fc-einheit-wernigerode-vfb-germania-halberstadt'},
+  'sources': [{'url': 'https://mediathek.mediengruppe-mitteldeutschland.de/event/85824/fc-einheit-wernigerode-vfb-germania-halberstadt',
+               'name': 'Mediengruppe Mitteldeutschland: bestätigter Kamera-Livestream; Anstoß nach '
+                       'angekündigtem Vorlauf'},
+              {'url': 'https://www.fussball.de/mannschaft/fc-einheit-wernigerode-fc-einheit-wernigerode-sachsen-anhalt/-/saison/2627/team-id/011MICMVNG000000VTVG0001VTR8C1K7',
+               'name': 'Offizieller Spielplan: 19. Dezember 2026, 13 Uhr'}],
+  'freeChannels': ['Mediengruppe Mitteldeutschland']},
+ {'date': '2026-12-19',
+  'time': '13:00',
+  'competition': 'NOFV-Oberliga Nord',
+  'country': 'Deutschland',
+  'home': '1. FC Lok Stendal',
+  'away': 'Tennis Borussia Berlin',
+  'channels': ['Mediengruppe Mitteldeutschland'],
+  'channelLinks': {'Mediengruppe Mitteldeutschland': 'https://mediathek.mediengruppe-mitteldeutschland.de/event/89635/1-fc-lok-stendal-tennis-borussia-berlin'},
+  'sources': [{'url': 'https://mediathek.mediengruppe-mitteldeutschland.de/event/89635/1-fc-lok-stendal-tennis-borussia-berlin',
+               'name': 'Mediengruppe Mitteldeutschland: bestätigter Kamera-Livestream; Anstoß nach '
+                       'angekündigtem Vorlauf'},
+              {'url': 'https://www.tebe.de/teams/maenner/2026-27/spieltag-16/',
+               'name': 'Offizieller Spielplan: 19. Dezember 2026, 13 Uhr'}],
+  'freeChannels': ['Mediengruppe Mitteldeutschland']},
+ {'date': '2026-12-19',
+  'time': '13:00',
+  'competition': 'NOFV-Oberliga Süd',
+  'country': 'Deutschland',
+  'home': 'SSC Weißenfels',
+  'away': '1. FC Frankfurt (Oder)',
+  'channels': ['Mediengruppe Mitteldeutschland'],
+  'channelLinks': {'Mediengruppe Mitteldeutschland': 'https://mediathek.mediengruppe-mitteldeutschland.de/event/89656/ssc-weissenfels-1-fc-frankfurt-oder'},
+  'sources': [{'url': 'https://mediathek.mediengruppe-mitteldeutschland.de/event/89656/ssc-weissenfels-1-fc-frankfurt-oder',
+               'name': 'Mediengruppe Mitteldeutschland: bestätigter Kamera-Livestream; Anstoß nach '
+                       'angekündigtem Vorlauf'},
+              {'url': 'https://www.fussball.de/mannschaft/ssc-weissenfels-ssc-weissenfels-ev-sachsen-anhalt/-/saison/2627/team-id/02400SHVSK000000VS548984VS0FQV4H',
+               'name': 'Offizieller Spielplan: 19. Dezember 2026, 13 Uhr'}],
+  'freeChannels': ['Mediengruppe Mitteldeutschland']},
+ {'date': '2026-12-15',
+  'time': '20:00',
+  'competition': 'Premier League International Cup',
+  'country': 'International',
+  'home': 'Aston Villa (U21)',
+  'away': 'Borussia Dortmund (U21)',
+  'channels': ['BVB-TV'],
+  'channelLinks': {'BVB-TV': 'https://tv.bvb.de/'},
+  'sources': [{'url': 'https://www.bvb.de/de/de/aktuelles/news/news.html/Alle-BVB-Uebertragungen-auf-einen-Blick.html',
+               'name': 'BVB: bestätigter Livestream und Anstoß um 20 Uhr Europe/Berlin'},
+              {'url': 'https://www.bvb.de/de/de/aktuelles/news/news.html/2026/12/3/U23-mit-Rueckenwind-in-den-Jahresendspurt-U17-steht-als-Gruppensieger-fest.html',
+               'name': 'BVB: Gegner und Termine im Premier League International Cup'}]},
+ {'date': '2026-12-18',
+  'time': '20:00',
+  'competition': 'Premier League International Cup',
+  'country': 'International',
+  'home': 'Leicester City (U21)',
+  'away': 'Borussia Dortmund (U21)',
+  'channels': ['BVB-TV'],
+  'channelLinks': {'BVB-TV': 'https://tv.bvb.de/'},
+  'sources': [{'url': 'https://www.bvb.de/de/de/aktuelles/news/news.html/Alle-BVB-Uebertragungen-auf-einen-Blick.html',
+               'name': 'BVB: bestätigter Livestream und Anstoß um 20 Uhr Europe/Berlin'},
+              {'url': 'https://www.bvb.de/de/de/aktuelles/news/news.html/2026/12/3/U23-mit-Rueckenwind-in-den-Jahresendspurt-U17-steht-als-Gruppensieger-fest.html',
+               'name': 'BVB: Gegner und Termine im Premier League International Cup'}]}]
+
+# Official federation match status supersedes a stale broadcast listing.
+CANCELLED_FIXTURES = {
+    ("2026-12-13", "VfB 1921 Krieschow", "SSC Weißenfels"):
+        "https://www.fussball.de/spiel/vfb-1921-krieschow-ssc-weissenfels/-/spiel/031A7AMPFC000000VS5489BTVSK8S3O6",
+}
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--today')
@@ -1884,6 +1958,7 @@ def main():
         current.pop('freeChannels', None)
         if set(fixture.get('freeChannels', [])).intersection(current['channels']) and 'free' not in current['groups']:
             current['groups'].append('free')
+    rows = [g for g in rows if (g['date'], g['home'], g['away']) not in CANCELLED_FIXTURES]
     rows.sort(key=lambda g:(g['date'],g['time'],g['home'],g['away']))
     keys = [(g['date'],g['time'],g['home'],g['away']) for g in rows]
     if len(keys) != len(set(keys)): raise ValueError('Duplicate source fixtures')
