@@ -1902,6 +1902,10 @@ VERIFIED_ADDITIONAL_FIXTURES += [{'date': '2026-12-19',
 
 # Official federation match status supersedes a stale broadcast listing.
 CANCELLED_FIXTURES = {
+    ("2026-12-13", "Tasmania Berlin", "FC Rot-Weiß Erfurt"):
+        "https://www.sv-tasmania-berlin.de/sportyresults/sv-tasmania-fc-rot-weiss-erfurt/",
+    ("2026-12-13", "SV Tasmania Berlin", "FC Rot-Weiß Erfurt"):
+        "https://www.rot-weiss-erfurt.de/Profis/Spielplan.html",
     ("2026-12-13", "VfB 1921 Krieschow", "SSC Weißenfels"):
         "https://www.fussball.de/spiel/vfb-1921-krieschow-ssc-weissenfels/-/spiel/031A7AMPFC000000VS5489BTVSK8S3O6",
 }
