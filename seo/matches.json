@@ -12150,42 +12150,6 @@
     },
     "dataUpdated": "2026-12-12"
   },
-  "2026-12-13|Tasmania Berlin|FC Rot-Weiß Erfurt": {
-    "path": "spiel/tasmania-berlin-fc-rot-weiss-erfurt-2026-12-13",
-    "game": {
-      "date": "2026-12-13",
-      "time": "14:00",
-      "competition": "Regionalliga Nordost",
-      "country": "Deutschland",
-      "home": "Tasmania Berlin",
-      "away": "FC Rot-Weiß Erfurt",
-      "channels": [
-        "Mediengruppe Mitteldeutschland"
-      ],
-      "groups": [
-        "other"
-      ],
-      "sources": [
-        {
-          "url": "https://fussballgucken.info/fussball-heute?date=2026-12-13",
-          "name": "fußballgucken.info – Tagesplan 2026-12-13"
-        },
-        {
-          "url": "https://fussballgucken.info/match/200150/regionalliga-nordost/tasmania-berlin-fc-rot-weiss-erfurt",
-          "name": "Übertragungsdetails"
-        },
-        {
-          "url": "https://mediathek.mediengruppe-mitteldeutschland.de/event/90158/sv-tasmania-berlin-fc-rot-weiss-erfurt",
-          "name": "Mediengruppe Mitteldeutschland: bestätigter Abo-Videostream, Anstoß 14:00 Uhr"
-        }
-      ],
-      "verifiedAt": "2026-12-11T12:02:49.205515+00:00",
-      "channelLinks": {
-        "Mediengruppe Mitteldeutschland": "https://mediathek.mediengruppe-mitteldeutschland.de/event/90158/sv-tasmania-berlin-fc-rot-weiss-erfurt"
-      }
-    },
-    "dataUpdated": "2026-12-12"
-  },
   "2026-12-13|GAK 1902|SK Sturm Graz": {
     "path": "spiel/gak-1902-sk-sturm-graz-2026-12-13",
     "game": {
