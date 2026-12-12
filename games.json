@@ -1,2126 +1,5 @@
 [
   {
-    "date": "2026-12-12",
-    "time": "09:40",
-    "competition": "A-League (Australien)",
-    "country": "Australien",
-    "home": "Melbourne Victory",
-    "away": "Newcastle United Jets",
-    "channels": [
-      "blue Sport (CH)",
-      "Sportdigital Fussball",
-      "Sportdigital.de (Livestream)",
-      "Sportdigital+",
-      "Sportdigital Fussball (MagentaSport)",
-      "Sportdigital Fussball (MagentaTV)",
-      "Sportdigital Fussball (via DAZN)",
-      "Sportdigital Fussball HD (Sky)"
-    ],
-    "groups": [
-      "other",
-      "dazn",
-      "sky"
-    ],
-    "sources": [
-      {
-        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-12",
-        "name": "fußballgucken.info – Tagesplan 2026-12-12"
-      },
-      {
-        "url": "https://fussballgucken.info/match/199532/a-league-australien/melbourne-victory-newcastle-united-jets",
-        "name": "Übertragungsdetails"
-      }
-    ],
-    "verifiedAt": "2026-12-12T12:20:34.486966+00:00"
-  },
-  {
-    "date": "2026-12-12",
-    "time": "11:00",
-    "competition": "Primavera 1 (Italien)",
-    "country": "Italien",
-    "home": "US Sassuolo (Primavera)",
-    "away": "AC Mailand (Primavera)",
-    "channels": [
-      "Sportitalia (IT)"
-    ],
-    "sources": [
-      {
-        "url": "https://www.acmilan.com/it/news/articoli/agenda/2026-12-01/a-dicembre-gli-ultimi-appuntamenti-del-2026",
-        "name": "AC Milan: offizieller Dezember-Spielplan mit Anstoßzeit und Videoanbieter"
-      }
-    ],
-    "channelLinks": {
-      "Sportitalia (IT)": "https://www.acmilan.com/it/news/articoli/agenda/2026-12-01/a-dicembre-gli-ultimi-appuntamenti-del-2026"
-    },
-    "groups": [
-      "other"
-    ],
-    "verifiedAt": "2026-12-12T12:20:55.898078+00:00"
-  },
-  {
-    "date": "2026-12-12",
-    "time": "12:00",
-    "competition": "Premjer Liha (Ukraine)",
-    "country": "Ukraine",
-    "home": "FC Livyi Bereh",
-    "away": "Dynamo Kiew",
-    "channels": [
-      "OneFootball"
-    ],
-    "groups": [
-      "other"
-    ],
-    "sources": [
-      {
-        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-12",
-        "name": "fußballgucken.info – Tagesplan 2026-12-12"
-      },
-      {
-        "url": "https://fussballgucken.info/match/200011/premjer-liha-ukraine/fc-livyi-bereh-dynamo-kiew",
-        "name": "Übertragungsdetails"
-      },
-      {
-        "url": "https://upl.ua/ua/report/view/16005",
-        "name": "Offizielle Anstoßzeit (Europe/Berlin)"
-      },
-      {
-        "url": "https://upl.ua/ua/report/view/16005",
-        "name": "UPL: offizielle Anstoßzeit, von Europe/Kyiv nach Europe/Berlin umgerechnet"
-      }
-    ],
-    "verifiedAt": "2026-12-12T12:20:34.557142+00:00"
-  },
-  {
-    "date": "2026-12-12",
-    "time": "12:00",
-    "competition": "Premjer Liha (Ukraine)",
-    "country": "Ukraine",
-    "home": "LNZ Tscherkassy",
-    "away": "Bukowina Czernowitz",
-    "channels": [
-      "OneFootball"
-    ],
-    "groups": [
-      "other"
-    ],
-    "sources": [
-      {
-        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-12",
-        "name": "fußballgucken.info – Tagesplan 2026-12-12"
-      },
-      {
-        "url": "https://fussballgucken.info/match/200012/premjer-liha-ukraine/lnz-tscherkassy-bukowina-czernowitz",
-        "name": "Übertragungsdetails"
-      },
-      {
-        "url": "https://upl.ua/ua/report/view/16004",
-        "name": "Offizielle Anstoßzeit (Europe/Berlin)"
-      },
-      {
-        "url": "https://upl.ua/ua/report/view/16004",
-        "name": "UPL: offizielle Anstoßzeit, von Europe/Kyiv nach Europe/Berlin umgerechnet"
-      }
-    ],
-    "verifiedAt": "2026-12-12T12:20:34.499399+00:00"
-  },
-  {
-    "date": "2026-12-12",
-    "time": "12:00",
-    "competition": "Frauen-Bundesliga",
-    "country": "Deutschland",
-    "home": "SV Werder Bremen ♀",
-    "away": "Eintracht Frankfurt ♀",
-    "channels": [
-      "DAZN",
-      "MagentaSport",
-      "OneFootball"
-    ],
-    "groups": [
-      "dazn",
-      "other"
-    ],
-    "sources": [
-      {
-        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-12",
-        "name": "fußballgucken.info – Tagesplan 2026-12-12"
-      },
-      {
-        "url": "https://fussballgucken.info/match/199088/frauen-bundesliga/sv-werder-bremen-frauen-eintracht-frankfurt-frauen",
-        "name": "Übertragungsdetails"
-      }
-    ],
-    "verifiedAt": "2026-12-12T12:20:34.473215+00:00"
-  },
-  {
-    "date": "2026-12-12",
-    "time": "12:30",
-    "competition": "Serie A Femminile (Italien)",
-    "country": "Italien",
-    "home": "AC Mailand ♀",
-    "away": "AC Florenz ♀",
-    "channels": [
-      "DAZN"
-    ],
-    "groups": [
-      "dazn"
-    ],
-    "sources": [
-      {
-        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-12",
-        "name": "fußballgucken.info – Tagesplan 2026-12-12"
-      },
-      {
-        "url": "https://fussballgucken.info/match/200221/serie-a-femminile-italien/ac-mailand-frauen-ac-florenz-frauen",
-        "name": "Übertragungsdetails"
-      },
-      {
-        "url": "https://www.milannews.it/milan-femminile/serie-women-2026-2027-date-orari-7a-9a-giornata-633393",
-        "name": "Veröffentlichter FIGC-Spielplan: Anstoßzeiten, DAZN sowie RaiSport/RaiPlay für Roma–Inter"
-      },
-      {
-        "url": "https://www.acmilan.com/it/news/articoli/agenda/2026-12-01/a-dicembre-gli-ultimi-appuntamenti-del-2026",
-        "name": "Offizieller Vereins-Spielplan: Datum und Anstoßzeit bestätigt"
-      }
-    ],
-    "verifiedAt": "2026-12-12T12:20:34.562084+00:00"
-  },
-  {
-    "date": "2026-12-12",
-    "time": "13:00",
-    "competition": "2. Bundesliga",
-    "country": "Deutschland",
-    "home": "Eintracht Braunschweig",
-    "away": "Karlsruher SC",
-    "channels": [
-      "Sky Sport Bundesliga 2",
-      "Sky Sport Bundesliga 5",
-      "Sky Sport Bundesliga 7",
-      "Sky Sport Top Event",
-      "Sky (CH)",
-      "WOW",
-      "WOW (AT)",
-      "OneFootball"
-    ],
-    "groups": [
-      "sky",
-      "other"
-    ],
-    "sources": [
-      {
-        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-12",
-        "name": "fußballgucken.info – Tagesplan 2026-12-12"
-      },
-      {
-        "url": "https://fussballgucken.info/match/198497/2-bundesliga/eintracht-braunschweig-karlsruher-sc",
-        "name": "Übertragungsdetails"
-      }
-    ],
-    "verifiedAt": "2026-12-12T12:20:35.097013+00:00"
-  },
-  {
-    "date": "2026-12-12",
-    "time": "13:00",
-    "competition": "Premjer Liha (Ukraine)",
-    "country": "Ukraine",
-    "home": "FC Kudrivka",
-    "away": "Schachtjor Donezk",
-    "channels": [
-      "OneFootball"
-    ],
-    "groups": [
-      "other"
-    ],
-    "sources": [
-      {
-        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-12",
-        "name": "fußballgucken.info – Tagesplan 2026-12-12"
-      },
-      {
-        "url": "https://fussballgucken.info/match/198459/premjer-liha-ukraine/fc-kudrivka-schachtjor-donezk",
-        "name": "Übertragungsdetails"
-      }
-    ],
-    "verifiedAt": "2026-12-12T12:20:35.226984+00:00"
-  },
-  {
-    "date": "2026-12-12",
-    "time": "13:00",
-    "competition": "2. Bundesliga",
-    "country": "Deutschland",
-    "home": "Hertha BSC",
-    "away": "SV Darmstadt 98",
-    "channels": [
-      "Sky Sport Bundesliga 2",
-      "Sky Sport Bundesliga 3",
-      "Sky Sport Bundesliga 7",
-      "Sky Sport Top Event",
-      "Sky (CH)",
-      "WOW",
-      "WOW (AT)",
-      "OneFootball"
-    ],
-    "groups": [
-      "sky",
-      "other"
-    ],
-    "sources": [
-      {
-        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-12",
-        "name": "fußballgucken.info – Tagesplan 2026-12-12"
-      },
-      {
-        "url": "https://fussballgucken.info/match/198491/2-bundesliga/hertha-bsc-sv-darmstadt-98",
-        "name": "Übertragungsdetails"
-      }
-    ],
-    "verifiedAt": "2026-12-12T12:20:35.218190+00:00"
-  },
-  {
-    "date": "2026-12-12",
-    "time": "13:00",
-    "competition": "2. Bundesliga",
-    "country": "Deutschland",
-    "home": "Holstein Kiel",
-    "away": "Hannover 96",
-    "channels": [
-      "Sky Sport Bundesliga 2",
-      "Sky Sport Bundesliga 4",
-      "Sky Sport Bundesliga 7",
-      "Sky Sport Top Event",
-      "Sky (CH)",
-      "WOW",
-      "WOW (AT)",
-      "OneFootball"
-    ],
-    "groups": [
-      "sky",
-      "other"
-    ],
-    "sources": [
-      {
-        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-12",
-        "name": "fußballgucken.info – Tagesplan 2026-12-12"
-      },
-      {
-        "url": "https://fussballgucken.info/match/198494/2-bundesliga/holstein-kiel-hannover-96",
-        "name": "Übertragungsdetails"
-      }
-    ],
-    "verifiedAt": "2026-12-12T12:20:35.259021+00:00"
-  },
-  {
-    "date": "2026-12-12",
-    "time": "13:00",
-    "competition": "Kreisoberliga Saalekreis",
-    "country": "Deutschland",
-    "home": "SG Dölbau 90",
-    "away": "SV Merseburg 99",
-    "channels": [
-      "Mediengruppe Mitteldeutschland"
-    ],
-    "sources": [
-      {
-        "url": "https://mediathek.mediengruppe-mitteldeutschland.de/event/89644/sg-dolbau-sv-merseburg-99",
-        "name": "Mediengruppe Mitteldeutschland: bestätigter kostenloser Video-Livestream; Kameraproduktion und Anstoßzeit bestätigt"
-      },
-      {
-        "url": "https://www.fussball.de/mannschaft/sg-doelbau-90-ev-sg-doelbau-90-ev-sachsen-anhalt/-/saison/2627/team-id/011MIBU0NG000000VTVG0001VTR8C1K7",
-        "name": "Offizieller Spielplan: bestätigte Partie und Anstoßzeit"
-      }
-    ],
-    "channelLinks": {
-      "Mediengruppe Mitteldeutschland": "https://mediathek.mediengruppe-mitteldeutschland.de/event/89644/sg-dolbau-sv-merseburg-99"
-    },
-    "groups": [
-      "other",
-      "free"
-    ],
-    "verifiedAt": "2026-12-12T12:20:55.898044+00:00"
-  },
-  {
-    "date": "2026-12-12",
-    "time": "13:00",
-    "competition": "Verbandsliga Sachsen-Anhalt",
-    "country": "Deutschland",
-    "home": "SV Blau-Weiß Dölau",
-    "away": "SV Dessau 05",
-    "channels": [
-      "Mediengruppe Mitteldeutschland"
-    ],
-    "sources": [
-      {
-        "url": "https://mediathek.mediengruppe-mitteldeutschland.de/event/89631/sv-blau-weiss-dolau-sv-dessau-05",
-        "name": "Mediengruppe Mitteldeutschland: bestätigter kostenloser Video-Livestream; Kameraproduktion und Anstoßzeit bestätigt"
-      },
-      {
-        "url": "https://www.fussball.de/mannschaft/sv-blau-weiss-doelau-sv-blau-weiss-doelau-ev-sachsen-anhalt/-/saison/2627/team-id/011MIF6U4G000000VTVG0001VTR8C1K7",
-        "name": "Offizieller Spielplan: bestätigte Partie und Anstoßzeit"
-      }
-    ],
-    "channelLinks": {
-      "Mediengruppe Mitteldeutschland": "https://mediathek.mediengruppe-mitteldeutschland.de/event/89631/sv-blau-weiss-dolau-sv-dessau-05"
-    },
-    "groups": [
-      "other",
-      "free"
-    ],
-    "verifiedAt": "2026-12-12T12:20:55.898031+00:00"
-  },
-  {
-    "date": "2026-12-12",
-    "time": "13:00",
-    "competition": "Verbandsliga Sachsen-Anhalt",
-    "country": "Deutschland",
-    "home": "VfB Ottersleben",
-    "away": "VfB Merseburg",
-    "channels": [
-      "Mediengruppe Mitteldeutschland"
-    ],
-    "sources": [
-      {
-        "url": "https://mediathek.mediengruppe-mitteldeutschland.de/event/85823/vfb-ottersleben-vfb-merseburg",
-        "name": "Mediengruppe Mitteldeutschland: bestätigter kostenloser Video-Livestream; Kameraproduktion und Anstoßzeit bestätigt"
-      },
-      {
-        "url": "https://www.fussball.de/mannschaft/vfb-ottersleben-vfb-ottersleben-ev-sachsen-anhalt/-/saison/2627/team-id/011MIEVQT0000000VTVG0001VTR8C1K7",
-        "name": "Offizieller Spielplan: bestätigte Partie und Anstoßzeit"
-      }
-    ],
-    "channelLinks": {
-      "Mediengruppe Mitteldeutschland": "https://mediathek.mediengruppe-mitteldeutschland.de/event/85823/vfb-ottersleben-vfb-merseburg"
-    },
-    "groups": [
-      "other",
-      "free"
-    ],
-    "verifiedAt": "2026-12-12T12:20:55.898009+00:00"
-  },
-  {
-    "date": "2026-12-12",
-    "time": "13:30",
-    "competition": "Regionalliga Bayern",
-    "country": "Deutschland",
-    "home": "SpVgg Ansbach",
-    "away": "FC Bayern München II",
-    "channels": [
-      "FC Bayern.tv plus",
-      "FC Bayern.tv plus (mobil)",
-      "FC Bayern.tv plus (MagentaTV)"
-    ],
-    "groups": [
-      "other"
-    ],
-    "sources": [
-      {
-        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-12",
-        "name": "fußballgucken.info – Tagesplan 2026-12-12"
-      },
-      {
-        "url": "https://fussballgucken.info/match/197649/regionalliga-bayern/spvgg-ansbach-fc-bayern-muenchen-ii",
-        "name": "Übertragungsdetails"
-      }
-    ],
-    "verifiedAt": "2026-12-12T12:20:35.479400+00:00"
-  },
-  {
-    "date": "2026-12-12",
-    "time": "13:30",
-    "competition": "EFL Championship (England)",
-    "country": "England",
-    "home": "Stoke City",
-    "away": "West Bromwich Albion",
-    "channels": [
-      "Sky Sport Premier League",
-      "WOW"
-    ],
-    "groups": [
-      "sky"
-    ],
-    "sources": [
-      {
-        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-12",
-        "name": "fußballgucken.info – Tagesplan 2026-12-12"
-      },
-      {
-        "url": "https://fussballgucken.info/match/200480/efl-championship-england/stoke-city-west-bromwich-albion",
-        "name": "Übertragungsdetails"
-      }
-    ],
-    "verifiedAt": "2026-12-12T12:20:35.459412+00:00"
-  },
-  {
-    "date": "2026-12-12",
-    "time": "13:45",
-    "competition": "WSL - Women's Super League (England)",
-    "country": "England",
-    "home": "FC Chelsea LFC ♀",
-    "away": "London City Lionesses ♀",
-    "channels": [
-      "blue Sport (CH)",
-      "Sportdigital1+",
-      "OneFootball",
-      "Sportdigital1+ (Livestream)",
-      "Sportdigital+",
-      "Sportdigital1+ HD (MagentaTV)",
-      "Sportdigital1+ HD (Sky)"
-    ],
-    "groups": [
-      "other",
-      "sky"
-    ],
-    "sources": [
-      {
-        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-12",
-        "name": "fußballgucken.info – Tagesplan 2026-12-12"
-      },
-      {
-        "url": "https://fussballgucken.info/match/199397/wsl-women-s-super-league-england/fc-chelsea-lfc-frauen-london-city-lionesses-frauen",
-        "name": "Übertragungsdetails"
-      }
-    ],
-    "verifiedAt": "2026-12-12T12:20:35.878160+00:00"
-  },
-  {
-    "date": "2026-12-12",
-    "time": "14:00",
-    "competition": "Regionalliga West",
-    "country": "Deutschland",
-    "home": "1. FC Bocholt 1900",
-    "away": "Borussia Mönchengladbach II",
-    "channels": [
-      "Leagues"
-    ],
-    "groups": [
-      "other"
-    ],
-    "sources": [
-      {
-        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-12",
-        "name": "fußballgucken.info – Tagesplan 2026-12-12"
-      },
-      {
-        "url": "https://fussballgucken.info/match/200044/regionalliga-west/1-fc-bocholt-1900-borussia-moenchengladbach-ii",
-        "name": "Übertragungsdetails"
-      }
-    ],
-    "verifiedAt": "2026-12-12T12:20:36.043938+00:00"
-  },
-  {
-    "date": "2026-12-12",
-    "time": "14:00",
-    "competition": "3. Liga",
-    "country": "Deutschland",
-    "home": "1. FC Saarbrücken",
-    "away": "FC Würzburger Kickers",
-    "channels": [
-      "BR",
-      "MagentaSport",
-      "SR Fernsehen",
-      "BR (ARD Mediathek)",
-      "OneFootball",
-      "SR (ARD Mediathek)"
-    ],
-    "groups": [
-      "other",
-      "free"
-    ],
-    "sources": [
-      {
-        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-12",
-        "name": "fußballgucken.info – Tagesplan 2026-12-12"
-      },
-      {
-        "url": "https://fussballgucken.info/match/199158/3-liga/1-fc-saarbruecken-fc-wuerzburger-kickers",
-        "name": "Übertragungsdetails"
-      }
-    ],
-    "verifiedAt": "2026-12-12T12:20:36.684215+00:00"
-  },
-  {
-    "date": "2026-12-12",
-    "time": "14:00",
-    "competition": "Frauen-Bundesliga",
-    "country": "Deutschland",
-    "home": "1899 Hoffenheim ♀",
-    "away": "Hamburger SV ♀",
-    "channels": [
-      "DAZN",
-      "MagentaSport",
-      "OneFootball"
-    ],
-    "groups": [
-      "dazn",
-      "other"
-    ],
-    "sources": [
-      {
-        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-12",
-        "name": "fußballgucken.info – Tagesplan 2026-12-12"
-      },
-      {
-        "url": "https://fussballgucken.info/match/199090/frauen-bundesliga/1899-hoffenheim-frauen-hamburger-sv-frauen",
-        "name": "Übertragungsdetails"
-      }
-    ],
-    "verifiedAt": "2026-12-12T12:20:37.206757+00:00"
-  },
-  {
-    "date": "2026-12-12",
-    "time": "14:00",
-    "competition": "Ligue 2 (Frankreich)",
-    "country": "Frankreich",
-    "home": "FC Pau",
-    "away": "AS St. Etienne",
-    "channels": [
-      "DAZN"
-    ],
-    "groups": [
-      "dazn"
-    ],
-    "sources": [
-      {
-        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-12",
-        "name": "fußballgucken.info – Tagesplan 2026-12-12"
-      },
-      {
-        "url": "https://fussballgucken.info/match/200047/ligue-2-frankreich/fc-pau-as-st-etienne",
-        "name": "Übertragungsdetails"
-      },
-      {
-        "url": "https://www.asse.fr//fr/Actualites-du-club/actualites/le-deplacement-a-pau-est-programme-ac41243",
-        "name": "AS Saint-Étienne: offiziell Pau als Gastgeber am 12. Dezember um 14 Uhr"
-      }
-    ],
-    "verifiedAt": "2026-12-12T12:20:37.459460+00:00"
-  },
-  {
-    "date": "2026-12-12",
-    "time": "14:00",
-    "competition": "Regionalliga Nordost",
-    "country": "Deutschland",
-    "home": "FSV 63 Luckenwalde",
-    "away": "1. FC Magdeburg II",
-    "channels": [
-      "SENDER UNBEKANNT"
-    ],
-    "groups": [
-      "other"
-    ],
-    "sources": [
-      {
-        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-12",
-        "name": "fußballgucken.info – Tagesplan 2026-12-12"
-      },
-      {
-        "url": "https://fussballgucken.info/match/200151/regionalliga-nordost/fsv-63-luckenwalde-1-fc-magdeburg-ii",
-        "name": "Übertragungsdetails"
-      }
-    ],
-    "verifiedAt": "2026-12-12T12:20:37.125215+00:00"
-  },
-  {
-    "date": "2026-12-12",
-    "time": "14:00",
-    "competition": "3. Liga",
-    "country": "Deutschland",
-    "home": "Rot-Weiss Essen",
-    "away": "MSV Duisburg",
-    "channels": [
-      "MagentaSport",
-      "WDR Fernsehen",
-      "WDR",
-      "OneFootball",
-      "WDR Mediathek"
-    ],
-    "groups": [
-      "other",
-      "free"
-    ],
-    "sources": [
-      {
-        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-12",
-        "name": "fußballgucken.info – Tagesplan 2026-12-12"
-      },
-      {
-        "url": "https://fussballgucken.info/match/199152/3-liga/rot-weiss-essen-msv-duisburg",
-        "name": "Übertragungsdetails"
-      }
-    ],
-    "verifiedAt": "2026-12-12T12:20:36.854128+00:00"
-  },
-  {
-    "date": "2026-12-12",
-    "time": "14:00",
-    "competition": "DFB-Pokal der Juniorinnen",
-    "country": "Deutschland",
-    "home": "SC Freiburg ♀ (U17)",
-    "away": "Eintracht Frankfurt ♀ (U17)",
-    "channels": [
-      "DFB.TV",
-      "DAZN",
-      "DFB.TV+"
-    ],
-    "groups": [
-      "other",
-      "dazn"
-    ],
-    "sources": [
-      {
-        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-12",
-        "name": "fußballgucken.info – Tagesplan 2026-12-12"
-      },
-      {
-        "url": "https://fussballgucken.info/match/200469/dfb-pokal-der-juniorinnen/sc-freiburg-frauen-u17-eintracht-frankfurt-frauen-u17",
-        "name": "Übertragungsdetails"
-      }
-    ],
-    "verifiedAt": "2026-12-12T12:20:37.467188+00:00"
-  },
-  {
-    "date": "2026-12-12",
-    "time": "14:00",
-    "competition": "Regionalliga West",
-    "country": "Deutschland",
-    "home": "SG Wattenscheid 09",
-    "away": "VfB 03 Hilden",
-    "channels": [
-      "Leagues"
-    ],
-    "groups": [
-      "other"
-    ],
-    "sources": [
-      {
-        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-12",
-        "name": "fußballgucken.info – Tagesplan 2026-12-12"
-      },
-      {
-        "url": "https://fussballgucken.info/match/200038/regionalliga-west/sg-wattenscheid-09-vfb-03-hilden",
-        "name": "Übertragungsdetails"
-      }
-    ],
-    "verifiedAt": "2026-12-12T12:20:36.421094+00:00"
-  },
-  {
-    "date": "2026-12-12",
-    "time": "14:00",
-    "competition": "3. Liga",
-    "country": "Deutschland",
-    "home": "SV Wehen Wiesbaden",
-    "away": "VfB Stuttgart II",
-    "channels": [
-      "MagentaSport",
-      "OneFootball"
-    ],
-    "groups": [
-      "other"
-    ],
-    "sources": [
-      {
-        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-12",
-        "name": "fußballgucken.info – Tagesplan 2026-12-12"
-      },
-      {
-        "url": "https://fussballgucken.info/match/199154/3-liga/sv-wehen-wiesbaden-vfb-stuttgart-ii",
-        "name": "Übertragungsdetails"
-      }
-    ],
-    "verifiedAt": "2026-12-12T12:20:36.734027+00:00"
-  },
-  {
-    "date": "2026-12-12",
-    "time": "14:00",
-    "competition": "3. Liga",
-    "country": "Deutschland",
-    "home": "TSV Havelse",
-    "away": "1899 Hoffenheim II",
-    "channels": [
-      "MagentaSport",
-      "OneFootball"
-    ],
-    "groups": [
-      "other"
-    ],
-    "sources": [
-      {
-        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-12",
-        "name": "fußballgucken.info – Tagesplan 2026-12-12"
-      },
-      {
-        "url": "https://fussballgucken.info/match/199159/3-liga/tsv-havelse-1899-hoffenheim-ii",
-        "name": "Übertragungsdetails"
-      }
-    ],
-    "verifiedAt": "2026-12-12T12:20:36.590615+00:00"
-  },
-  {
-    "date": "2026-12-12",
-    "time": "14:00",
-    "competition": "La Liga (Spanien)",
-    "country": "Spanien",
-    "home": "UD Levante",
-    "away": "Deportivo Alaves",
-    "channels": [
-      "DAZN"
-    ],
-    "groups": [
-      "dazn"
-    ],
-    "sources": [
-      {
-        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-12",
-        "name": "fußballgucken.info – Tagesplan 2026-12-12"
-      },
-      {
-        "url": "https://fussballgucken.info/match/200344/la-liga-spanien/ud-levante-deportivo-alaves",
-        "name": "Übertragungsdetails"
-      },
-      {
-        "url": "https://www.laliga.com/laliga-easports/resultados/2026-27/jornada-16",
-        "name": "LALIGA: offizieller Spielplan mit Datum und Anstoßzeit (MEZ)"
-      },
-      {
-        "url": "https://dazngroup.com/press-room/dazn-verlangert-mit-laliga-fur-die-saisons-2026-bis-2031-in-deutschland-osterreich-und-belgien-sowie-nun-auch-wieder-in-der-schweiz/",
-        "name": "DAZN: bestätigte LaLiga-Rechte in Deutschland, Österreich und Schweiz 2026–2031"
-      }
-    ],
-    "verifiedAt": "2026-12-12T12:20:35.919905+00:00"
-  },
-  {
-    "date": "2026-12-12",
-    "time": "14:00",
-    "competition": "3. Liga",
-    "country": "Deutschland",
-    "home": "Waldhof Mannheim",
-    "away": "SSV Jahn Regensburg",
-    "channels": [
-      "MagentaSport",
-      "OneFootball"
-    ],
-    "groups": [
-      "other"
-    ],
-    "sources": [
-      {
-        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-12",
-        "name": "fußballgucken.info – Tagesplan 2026-12-12"
-      },
-      {
-        "url": "https://fussballgucken.info/match/199155/3-liga/waldhof-mannheim-ssv-jahn-regensburg",
-        "name": "Übertragungsdetails"
-      }
-    ],
-    "verifiedAt": "2026-12-12T12:20:36.747066+00:00"
-  },
-  {
-    "date": "2026-12-12",
-    "time": "15:00",
-    "competition": "Serie A Femminile (Italien)",
-    "country": "Italien",
-    "home": "AS Rom ♀",
-    "away": "Inter Mailand ♀",
-    "channels": [
-      "Rai Sport",
-      "DAZN",
-      "Rai Sport (Livestream)"
-    ],
-    "groups": [
-      "other",
-      "dazn"
-    ],
-    "sources": [
-      {
-        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-12",
-        "name": "fußballgucken.info – Tagesplan 2026-12-12"
-      },
-      {
-        "url": "https://fussballgucken.info/match/200223/serie-a-femminile-italien/as-rom-frauen-inter-mailand-frauen",
-        "name": "Übertragungsdetails"
-      },
-      {
-        "url": "https://www.milannews.it/milan-femminile/serie-women-2026-2027-date-orari-7a-9a-giornata-633393",
-        "name": "Veröffentlichter FIGC-Spielplan: Anstoßzeiten, DAZN sowie RaiSport/RaiPlay für Roma–Inter"
-      },
-      {
-        "url": "https://www.inter.it/it/notizie/serie-a-women-2026-27-calendario-inter",
-        "name": "Offizieller Vereins-Spielplan: Datum und Anstoßzeit bestätigt"
-      }
-    ],
-    "verifiedAt": "2026-12-12T12:20:37.441379+00:00"
-  },
-  {
-    "date": "2026-12-12",
-    "time": "15:00",
-    "competition": "Serie A (Italien)",
-    "country": "Italien",
-    "home": "Cagliari Calcio",
-    "away": "Venedig FC",
-    "channels": [
-      "DAZN"
-    ],
-    "groups": [
-      "dazn"
-    ],
-    "sources": [
-      {
-        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-12",
-        "name": "fußballgucken.info – Tagesplan 2026-12-12"
-      },
-      {
-        "url": "https://fussballgucken.info/match/199774/serie-a-italien/cagliari-calcio-venedig-fc",
-        "name": "Übertragungsdetails"
-      }
-    ],
-    "verifiedAt": "2026-12-12T12:20:38.145120+00:00"
-  },
-  {
-    "date": "2026-12-12",
-    "time": "15:00",
-    "competition": "Serie B (Italien)",
-    "country": "Italien",
-    "home": "Mantova 1911",
-    "away": "Benevento Calcio",
-    "channels": [
-      "OneFootball"
-    ],
-    "groups": [
-      "other"
-    ],
-    "sources": [
-      {
-        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-12",
-        "name": "fußballgucken.info – Tagesplan 2026-12-12"
-      },
-      {
-        "url": "https://fussballgucken.info/match/199575/serie-b-italien/mantova-1911-benevento-calcio",
-        "name": "Übertragungsdetails"
-      }
-    ],
-    "verifiedAt": "2026-12-12T12:20:37.652897+00:00"
-  },
-  {
-    "date": "2026-12-12",
-    "time": "15:00",
-    "competition": "Serie B (Italien)",
-    "country": "Italien",
-    "home": "Pisa Sporting Club",
-    "away": "Ascoli Calcio",
-    "channels": [
-      "blue Sport (CH)",
-      "OneFootball"
-    ],
-    "groups": [
-      "other"
-    ],
-    "sources": [
-      {
-        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-12",
-        "name": "fußballgucken.info – Tagesplan 2026-12-12"
-      },
-      {
-        "url": "https://fussballgucken.info/match/199577/serie-b-italien/pisa-sporting-club-ascoli-calcio",
-        "name": "Übertragungsdetails"
-      },
-      {
-        "url": "https://sport.sky.ch/it/sp/discover/event",
-        "name": "Sky Schweiz – bestätigte blue-Sport-Übertragung im Programmkatalog"
-      },
-      {
-        "url": "https://www.fussball-im-tv.ch/wettbewerbe/calcio-serie-b",
-        "name": "Schweizer TV-Programm – Serie B, konkreter blue-Sport-Sender und Anstoßzeit"
-      }
-    ],
-    "verifiedAt": "2026-12-12T12:20:37.593864+00:00"
-  },
-  {
-    "date": "2026-12-12",
-    "time": "15:00",
-    "competition": "Serie B (Italien)",
-    "country": "Italien",
-    "home": "SS Juve Stabia",
-    "away": "Calcio Padova",
-    "channels": [
-      "OneFootball"
-    ],
-    "groups": [
-      "other"
-    ],
-    "sources": [
-      {
-        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-12",
-        "name": "fußballgucken.info – Tagesplan 2026-12-12"
-      },
-      {
-        "url": "https://fussballgucken.info/match/199574/serie-b-italien/ss-juve-stabia-calcio-padova",
-        "name": "Übertragungsdetails"
-      }
-    ],
-    "verifiedAt": "2026-12-12T12:20:37.730651+00:00"
-  },
-  {
-    "date": "2026-12-12",
-    "time": "15:30",
-    "competition": "Bundesliga",
-    "country": "Deutschland",
-    "home": "1. FC Köln",
-    "away": "RB Leipzig",
-    "channels": [
-      "DAZN",
-      "Sky Sport Bundesliga 2",
-      "Sky (CH)",
-      "WOW",
-      "WOW (AT)"
-    ],
-    "groups": [
-      "dazn",
-      "sky",
-      "other"
-    ],
-    "sources": [
-      {
-        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-12",
-        "name": "fußballgucken.info – Tagesplan 2026-12-12"
-      },
-      {
-        "url": "https://fussballgucken.info/match/198299/bundesliga/1-fc-koeln-rb-leipzig",
-        "name": "Übertragungsdetails"
-      }
-    ],
-    "verifiedAt": "2026-12-12T12:20:38.506938+00:00"
-  },
-  {
-    "date": "2026-12-12",
-    "time": "15:30",
-    "competition": "Bundesliga",
-    "country": "Deutschland",
-    "home": "Borussia Dortmund",
-    "away": "FC Augsburg",
-    "channels": [
-      "DAZN",
-      "Sky Sport Bundesliga",
-      "Sky Sport Bundesliga 1",
-      "Sky Sport Top Event",
-      "Sky Sport Bundesliga UHD",
-      "Sky (CH)",
-      "WOW",
-      "WOW (AT)"
-    ],
-    "groups": [
-      "dazn",
-      "sky",
-      "other"
-    ],
-    "sources": [
-      {
-        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-12",
-        "name": "fußballgucken.info – Tagesplan 2026-12-12"
-      },
-      {
-        "url": "https://fussballgucken.info/match/198293/bundesliga/borussia-dortmund-fc-augsburg",
-        "name": "Übertragungsdetails"
-      }
-    ],
-    "verifiedAt": "2026-12-12T12:20:38.861953+00:00"
-  },
-  {
-    "date": "2026-12-12",
-    "time": "15:30",
-    "competition": "Bundesliga",
-    "country": "Deutschland",
-    "home": "SC Paderborn 07",
-    "away": "SV Elversberg",
-    "channels": [
-      "DAZN",
-      "Sky Sport Bundesliga 4",
-      "Sky (CH)",
-      "WOW",
-      "WOW (AT)"
-    ],
-    "groups": [
-      "dazn",
-      "sky",
-      "other"
-    ],
-    "sources": [
-      {
-        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-12",
-        "name": "fußballgucken.info – Tagesplan 2026-12-12"
-      },
-      {
-        "url": "https://fussballgucken.info/match/198301/bundesliga/sc-paderborn-07-sv-elversberg",
-        "name": "Übertragungsdetails"
-      }
-    ],
-    "verifiedAt": "2026-12-12T12:20:38.465346+00:00"
-  },
-  {
-    "date": "2026-12-12",
-    "time": "15:30",
-    "competition": "2. Liga (Österreich)",
-    "country": "Österreich",
-    "home": "SK Sturm Graz II",
-    "away": "SV Austria Salzburg",
-    "channels": [
-      "LAOLA1 (Livestream)",
-      "OneFootball"
-    ],
-    "groups": [
-      "other"
-    ],
-    "sources": [
-      {
-        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-12",
-        "name": "fußballgucken.info – Tagesplan 2026-12-12"
-      },
-      {
-        "url": "https://fussballgucken.info/match/199232/2-liga-oesterreich/sk-sturm-graz-ii-sv-austria-salzburg",
-        "name": "Übertragungsdetails"
-      }
-    ],
-    "verifiedAt": "2026-12-12T12:20:38.181055+00:00"
-  },
-  {
-    "date": "2026-12-12",
-    "time": "15:30",
-    "competition": "2. Liga (Österreich)",
-    "country": "Österreich",
-    "home": "Schwarz-Weiß Bregenz",
-    "away": "FC Liefering",
-    "channels": [
-      "LAOLA1 (Livestream)",
-      "OneFootball"
-    ],
-    "groups": [
-      "other"
-    ],
-    "sources": [
-      {
-        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-12",
-        "name": "fußballgucken.info – Tagesplan 2026-12-12"
-      },
-      {
-        "url": "https://fussballgucken.info/match/199233/2-liga-oesterreich/schwarz-weiss-bregenz-fc-liefering",
-        "name": "Übertragungsdetails"
-      }
-    ],
-    "verifiedAt": "2026-12-12T12:20:38.169403+00:00"
-  },
-  {
-    "date": "2026-12-12",
-    "time": "15:30",
-    "competition": "Bundesliga",
-    "country": "Deutschland",
-    "home": "VfB Stuttgart",
-    "away": "1. FC Union Berlin",
-    "channels": [
-      "DAZN",
-      "Sky Sport Bundesliga 3",
-      "Sky (CH)",
-      "WOW",
-      "WOW (AT)"
-    ],
-    "groups": [
-      "dazn",
-      "sky",
-      "other"
-    ],
-    "sources": [
-      {
-        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-12",
-        "name": "fußballgucken.info – Tagesplan 2026-12-12"
-      },
-      {
-        "url": "https://fussballgucken.info/match/198294/bundesliga/vfb-stuttgart-1-fc-union-berlin",
-        "name": "Übertragungsdetails"
-      }
-    ],
-    "verifiedAt": "2026-12-12T12:20:38.884626+00:00"
-  },
-  {
-    "date": "2026-12-12",
-    "time": "15:30",
-    "competition": "2. Liga (Österreich)",
-    "country": "Österreich",
-    "home": "Young Violets Austria Wien",
-    "away": "FC Wacker Innsbruck",
-    "channels": [
-      "LAOLA1 (Livestream)",
-      "OneFootball"
-    ],
-    "groups": [
-      "other"
-    ],
-    "sources": [
-      {
-        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-12",
-        "name": "fußballgucken.info – Tagesplan 2026-12-12"
-      },
-      {
-        "url": "https://fussballgucken.info/match/199230/2-liga-oesterreich/young-violets-austria-wien-fc-wacker-innsbruck",
-        "name": "Übertragungsdetails"
-      }
-    ],
-    "verifiedAt": "2026-12-12T12:20:38.488031+00:00"
-  },
-  {
-    "date": "2026-12-12",
-    "time": "16:00",
-    "competition": "Premier League (England)",
-    "country": "England",
-    "home": "FC Fulham",
-    "away": "Brentford FC",
-    "channels": [
-      "Sky Sport Mix",
-      "Sky (CH)",
-      "WOW",
-      "WOW (AT)"
-    ],
-    "groups": [
-      "sky",
-      "other"
-    ],
-    "sources": [
-      {
-        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-12",
-        "name": "fußballgucken.info – Tagesplan 2026-12-12"
-      },
-      {
-        "url": "https://fussballgucken.info/match/193684/premier-league-england/fc-fulham-brentford-fc",
-        "name": "Übertragungsdetails"
-      }
-    ],
-    "verifiedAt": "2026-12-12T12:20:39.219052+00:00"
-  },
-  {
-    "date": "2026-12-12",
-    "time": "16:00",
-    "competition": "Premier League (England)",
-    "country": "England",
-    "home": "FC Liverpool",
-    "away": "Leeds United",
-    "channels": [
-      "Sky Sport Premier League",
-      "RTL+",
-      "Sky (CH)",
-      "WOW",
-      "WOW (AT)",
-      "RTL+ (MagentaTV)",
-      "RTL+ (Prime Video)",
-      "RTL+ (Sky Q)"
-    ],
-    "groups": [
-      "sky",
-      "other",
-      "prime"
-    ],
-    "sources": [
-      {
-        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-12",
-        "name": "fußballgucken.info – Tagesplan 2026-12-12"
-      },
-      {
-        "url": "https://fussballgucken.info/match/193687/premier-league-england/fc-liverpool-leeds-united",
-        "name": "Übertragungsdetails"
-      }
-    ],
-    "verifiedAt": "2026-12-12T12:20:39.202353+00:00"
-  },
-  {
-    "date": "2026-12-12",
-    "time": "16:00",
-    "competition": "Regionalliga Nordost",
-    "country": "Deutschland",
-    "home": "Hallescher FC",
-    "away": "BSG Chemie Leipzig",
-    "channels": [
-      "MDR Fernsehen",
-      "MDR",
-      "MDR (ARD Mediathek)",
-      "MDR Mediathek",
-      "MDR+ Livestreams"
-    ],
-    "groups": [
-      "free"
-    ],
-    "sources": [
-      {
-        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-12",
-        "name": "fußballgucken.info – Tagesplan 2026-12-12"
-      },
-      {
-        "url": "https://fussballgucken.info/match/200144/regionalliga-nordost/hallescher-fc-bsg-chemie-leipzig",
-        "name": "Übertragungsdetails"
-      },
-      {
-        "url": "https://www.mdr.de/sport/live/livestreams/sport-livestreams-mdr-100.html",
-        "name": "MDR: aktueller TV-/Video-Liveplan, Halle–Chemie am 12. Dezember statt des auf Freitag verlegten Zwickau-Derbys"
-      }
-    ],
-    "verifiedAt": "2026-12-12T12:20:39.567677+00:00"
-  },
-  {
-    "date": "2026-12-12",
-    "time": "16:00",
-    "competition": "DFB-Pokal der Juniorinnen",
-    "country": "Deutschland",
-    "home": "Hamburger SV ♀ (U17)",
-    "away": "1. FFC Turbine Potsdam ♀ (U17)",
-    "channels": [
-      "DFB.TV",
-      "DAZN",
-      "DFB.TV+"
-    ],
-    "groups": [
-      "other",
-      "dazn"
-    ],
-    "sources": [
-      {
-        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-12",
-        "name": "fußballgucken.info – Tagesplan 2026-12-12"
-      },
-      {
-        "url": "https://fussballgucken.info/match/200474/dfb-pokal-der-juniorinnen/hamburger-sv-frauen-u17-1-ffc-turbine-potsdam-frauen-u17",
-        "name": "Übertragungsdetails"
-      }
-    ],
-    "verifiedAt": "2026-12-12T12:20:39.608923+00:00"
-  },
-  {
-    "date": "2026-12-12",
-    "time": "16:00",
-    "competition": "Premier League (England)",
-    "country": "England",
-    "home": "Ipswich Town",
-    "away": "Newcastle United",
-    "channels": [
-      "Sky (CH)"
-    ],
-    "groups": [
-      "other"
-    ],
-    "sources": [
-      {
-        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-12",
-        "name": "fußballgucken.info – Tagesplan 2026-12-12"
-      },
-      {
-        "url": "https://fussballgucken.info/match/193686/premier-league-england/ipswich-town-newcastle-united",
-        "name": "Übertragungsdetails"
-      }
-    ],
-    "verifiedAt": "2026-12-12T12:20:39.033865+00:00"
-  },
-  {
-    "date": "2026-12-12",
-    "time": "16:00",
-    "competition": "Premier League (England)",
-    "country": "England",
-    "home": "Manchester City",
-    "away": "FC Chelsea",
-    "channels": [
-      "Sky Sport Premier League",
-      "Sky (CH)",
-      "WOW",
-      "WOW (AT)"
-    ],
-    "groups": [
-      "sky",
-      "other"
-    ],
-    "sources": [
-      {
-        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-12",
-        "name": "fußballgucken.info – Tagesplan 2026-12-12"
-      },
-      {
-        "url": "https://fussballgucken.info/match/193688/premier-league-england/manchester-city-fc-chelsea",
-        "name": "Übertragungsdetails"
-      }
-    ],
-    "verifiedAt": "2026-12-12T12:20:38.896393+00:00"
-  },
-  {
-    "date": "2026-12-12",
-    "time": "16:15",
-    "competition": "La Liga (Spanien)",
-    "country": "Spanien",
-    "home": "FC Villarreal",
-    "away": "Rayo Vallecano",
-    "channels": [
-      "DAZN"
-    ],
-    "groups": [
-      "dazn"
-    ],
-    "sources": [
-      {
-        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-12",
-        "name": "fußballgucken.info – Tagesplan 2026-12-12"
-      },
-      {
-        "url": "https://fussballgucken.info/match/200348/la-liga-spanien/fc-villarreal-rayo-vallecano",
-        "name": "Übertragungsdetails"
-      },
-      {
-        "url": "https://www.laliga.com/laliga-easports/resultados/2026-27/jornada-16",
-        "name": "LALIGA: offizieller Spielplan mit Datum und Anstoßzeit (MEZ)"
-      },
-      {
-        "url": "https://dazngroup.com/press-room/dazn-verlangert-mit-laliga-fur-die-saisons-2026-bis-2031-in-deutschland-osterreich-und-belgien-sowie-nun-auch-wieder-in-der-schweiz/",
-        "name": "DAZN: bestätigte LaLiga-Rechte in Deutschland, Österreich und Schweiz 2026–2031"
-      }
-    ],
-    "verifiedAt": "2026-12-12T12:20:39.621470+00:00"
-  },
-  {
-    "date": "2026-12-12",
-    "time": "16:30",
-    "competition": "SuperLiga (Rumänien)",
-    "country": "Rumänien",
-    "home": "N.N.",
-    "away": "N.N.",
-    "channels": [
-      "blue Sport (CH)",
-      "Sportdigital Fussball",
-      "Sportdigital.de (Livestream)",
-      "Sportdigital+",
-      "Sportdigital Fussball (MagentaSport)",
-      "Sportdigital Fussball (MagentaTV)",
-      "Sportdigital Fussball (via DAZN)",
-      "Sportdigital Fussball HD (Sky)"
-    ],
-    "groups": [
-      "other",
-      "dazn",
-      "sky"
-    ],
-    "sources": [
-      {
-        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-12",
-        "name": "fußballgucken.info – Tagesplan 2026-12-12"
-      },
-      {
-        "url": "https://fussballgucken.info/match/199493/superliga-rumaenien/n-n-n-n",
-        "name": "Übertragungsdetails"
-      }
-    ],
-    "verifiedAt": "2026-12-12T12:20:39.895497+00:00"
-  },
-  {
-    "date": "2026-12-12",
-    "time": "16:30",
-    "competition": "3. Liga",
-    "country": "Deutschland",
-    "home": "SC Preußen Münster",
-    "away": "SV Meppen",
-    "channels": [
-      "MagentaSport",
-      "OneFootball"
-    ],
-    "groups": [
-      "other"
-    ],
-    "sources": [
-      {
-        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-12",
-        "name": "fußballgucken.info – Tagesplan 2026-12-12"
-      },
-      {
-        "url": "https://fussballgucken.info/match/199151/3-liga/sc-preussen-muenster-sv-meppen",
-        "name": "Übertragungsdetails"
-      }
-    ],
-    "verifiedAt": "2026-12-12T12:20:39.758875+00:00"
-  },
-  {
-    "date": "2026-12-12",
-    "time": "17:00",
-    "competition": "Bundesliga (Österreich)",
-    "country": "Österreich",
-    "home": "WSG Tirol",
-    "away": "SCR Altach",
-    "channels": [
-      "Sky Sport Austria 1 (AT)",
-      "WOW (AT)"
-    ],
-    "groups": [
-      "other"
-    ],
-    "sources": [
-      {
-        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-12",
-        "name": "fußballgucken.info – Tagesplan 2026-12-12"
-      },
-      {
-        "url": "https://fussballgucken.info/match/193799/bundesliga-oesterreich/wsg-tirol-scr-altach",
-        "name": "Übertragungsdetails"
-      }
-    ],
-    "verifiedAt": "2026-12-12T12:20:39.926587+00:00"
-  },
-  {
-    "date": "2026-12-12",
-    "time": "17:15",
-    "competition": "Serie B (Italien)",
-    "country": "Italien",
-    "home": "FC Cesena",
-    "away": "FC Palermo",
-    "channels": [
-      "blue Sport (CH)",
-      "OneFootball"
-    ],
-    "groups": [
-      "other"
-    ],
-    "sources": [
-      {
-        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-12",
-        "name": "fußballgucken.info – Tagesplan 2026-12-12"
-      },
-      {
-        "url": "https://fussballgucken.info/match/199572/serie-b-italien/fc-cesena-fc-palermo",
-        "name": "Übertragungsdetails"
-      },
-      {
-        "url": "https://sport.sky.ch/it/sp/discover/event",
-        "name": "Sky Schweiz – bestätigte blue-Sport-Übertragung im Programmkatalog"
-      },
-      {
-        "url": "https://www.fussball-im-tv.ch/wettbewerbe/calcio-serie-b",
-        "name": "Schweizer TV-Programm – Serie B, konkreter blue-Sport-Sender und Anstoßzeit"
-      }
-    ],
-    "verifiedAt": "2026-12-12T12:20:40.320248+00:00"
-  },
-  {
-    "date": "2026-12-12",
-    "time": "17:15",
-    "competition": "Ligue 1 (Frankreich)",
-    "country": "Frankreich",
-    "home": "Paris Saint-Germain",
-    "away": "Paris FC",
-    "channels": [
-      "DAZN"
-    ],
-    "groups": [
-      "dazn"
-    ],
-    "sources": [
-      {
-        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-12",
-        "name": "fußballgucken.info – Tagesplan 2026-12-12"
-      },
-      {
-        "url": "https://fussballgucken.info/match/197392/ligue-1-frankreich/paris-st-germain-paris-fc",
-        "name": "Übertragungsdetails"
-      }
-    ],
-    "verifiedAt": "2026-12-12T22:01:15.776395+00:00"
-  },
-  {
-    "date": "2026-12-12",
-    "time": "18:00",
-    "competition": "Super League (Schweiz)",
-    "country": "Schweiz",
-    "home": "FC St. Gallen",
-    "away": "FC Vaduz",
-    "channels": [
-      "blue Sport (CH)"
-    ],
-    "groups": [
-      "other"
-    ],
-    "sources": [
-      {
-        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-12",
-        "name": "fußballgucken.info – Tagesplan 2026-12-12"
-      },
-      {
-        "url": "https://fussballgucken.info/match/194358/super-league-schweiz/fc-st-gallen-fc-vaduz",
-        "name": "Übertragungsdetails"
-      }
-    ],
-    "verifiedAt": "2026-12-12T12:20:40.482668+00:00"
-  },
-  {
-    "date": "2026-12-12",
-    "time": "18:00",
-    "competition": "Challenge League (Schweiz)",
-    "country": "Schweiz",
-    "home": "FC Winterthur",
-    "away": "SC Kriens",
-    "channels": [
-      "blue Sport (CH)"
-    ],
-    "groups": [
-      "other"
-    ],
-    "sources": [
-      {
-        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-12",
-        "name": "fußballgucken.info – Tagesplan 2026-12-12"
-      },
-      {
-        "url": "https://fussballgucken.info/match/195881/challenge-league-schweiz/fc-winterthur-sc-kriens",
-        "name": "Übertragungsdetails"
-      }
-    ],
-    "verifiedAt": "2026-12-12T12:20:40.870346+00:00"
-  },
-  {
-    "date": "2026-12-12",
-    "time": "18:00",
-    "competition": "Super League (Schweiz)",
-    "country": "Schweiz",
-    "home": "FC Zürich",
-    "away": "Grasshopper Club Zürich",
-    "channels": [
-      "blue Sport (CH)"
-    ],
-    "groups": [
-      "other"
-    ],
-    "sources": [
-      {
-        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-12",
-        "name": "fußballgucken.info – Tagesplan 2026-12-12"
-      },
-      {
-        "url": "https://fussballgucken.info/match/194360/super-league-schweiz/fc-zuerich-grasshopper-club-zuerich",
-        "name": "Übertragungsdetails"
-      }
-    ],
-    "verifiedAt": "2026-12-12T12:20:40.589730+00:00"
-  },
-  {
-    "date": "2026-12-12",
-    "time": "18:00",
-    "competition": "Serie A Femminile (Italien)",
-    "country": "Italien",
-    "home": "Juventus Turin ♀",
-    "away": "FC Como Women ♀",
-    "channels": [
-      "DAZN"
-    ],
-    "groups": [
-      "dazn"
-    ],
-    "sources": [
-      {
-        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-12",
-        "name": "fußballgucken.info – Tagesplan 2026-12-12"
-      },
-      {
-        "url": "https://fussballgucken.info/match/200220/serie-a-femminile-italien/juventus-turin-frauen-fc-como-women-frauen",
-        "name": "Übertragungsdetails"
-      },
-      {
-        "url": "https://www.milannews.it/milan-femminile/serie-women-2026-2027-date-orari-7a-9a-giornata-633393",
-        "name": "Veröffentlichter FIGC-Spielplan: Anstoßzeiten, DAZN sowie RaiSport/RaiPlay für Roma–Inter"
-      },
-      {
-        "url": "https://www.juventus.com/it/news/articoli/serie-a-women-date-e-orari-dalla-settima-alla-nona-giornata",
-        "name": "Offizieller Vereins-Spielplan: Datum und Anstoßzeit bestätigt"
-      }
-    ],
-    "verifiedAt": "2026-12-12T12:20:40.341423+00:00"
-  },
-  {
-    "date": "2026-12-12",
-    "time": "18:00",
-    "competition": "Serie A (Italien)",
-    "country": "Italien",
-    "home": "US Lecce",
-    "away": "US Sassuolo Calcio",
-    "channels": [
-      "DAZN"
-    ],
-    "groups": [
-      "dazn"
-    ],
-    "sources": [
-      {
-        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-12",
-        "name": "fußballgucken.info – Tagesplan 2026-12-12"
-      },
-      {
-        "url": "https://fussballgucken.info/match/199779/serie-a-italien/us-lecce-us-sassuolo-calcio",
-        "name": "Übertragungsdetails"
-      }
-    ],
-    "verifiedAt": "2026-12-12T12:20:40.469973+00:00"
-  },
-  {
-    "date": "2026-12-12",
-    "time": "18:30",
-    "competition": "Saudi Professional League",
-    "country": "Saudi-Arabien",
-    "home": "Al-Nassr FC",
-    "away": "AL-Shabab Riad",
-    "channels": [
-      "blue Sport (CH)",
-      "Sportdigital Fussball",
-      "Sportdigital.de (Livestream)",
-      "Sportdigital+",
-      "Sportdigital Fussball (MagentaSport)",
-      "Sportdigital Fussball (MagentaTV)",
-      "Sportdigital Fussball (via DAZN)",
-      "Sportdigital Fussball HD (Sky)"
-    ],
-    "groups": [
-      "other",
-      "dazn",
-      "sky"
-    ],
-    "sources": [
-      {
-        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-12",
-        "name": "fußballgucken.info – Tagesplan 2026-12-12"
-      },
-      {
-        "url": "https://fussballgucken.info/match/199446/saudi-professional-league/al-nassr-fc-al-shabab-riad",
-        "name": "Übertragungsdetails"
-      }
-    ],
-    "verifiedAt": "2026-12-12T12:20:41.054953+00:00"
-  },
-  {
-    "date": "2026-12-12",
-    "time": "18:30",
-    "competition": "Bundesliga",
-    "country": "Deutschland",
-    "home": "Borussia Mönchengladbach",
-    "away": "Eintracht Frankfurt",
-    "channels": [
-      "Sky Sport Bundesliga",
-      "Sky Sport Bundesliga 1",
-      "Sky Sport Top Event",
-      "Sky Sport Bundesliga UHD",
-      "Sky (CH)",
-      "WOW",
-      "WOW (AT)"
-    ],
-    "groups": [
-      "sky",
-      "other"
-    ],
-    "sources": [
-      {
-        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-12",
-        "name": "fußballgucken.info – Tagesplan 2026-12-12"
-      },
-      {
-        "url": "https://fussballgucken.info/match/198297/bundesliga/borussia-moenchengladbach-eintracht-frankfurt",
-        "name": "Übertragungsdetails"
-      }
-    ],
-    "verifiedAt": "2026-12-12T12:20:41.232212+00:00"
-  },
-  {
-    "date": "2026-12-12",
-    "time": "18:30",
-    "competition": "La Liga (Spanien)",
-    "country": "Spanien",
-    "home": "FC Malaga",
-    "away": "FC Barcelona",
-    "channels": [
-      "DAZN"
-    ],
-    "groups": [
-      "dazn"
-    ],
-    "sources": [
-      {
-        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-12",
-        "name": "fußballgucken.info – Tagesplan 2026-12-12"
-      },
-      {
-        "url": "https://fussballgucken.info/match/200345/la-liga-spanien/fc-malaga-fc-barcelona",
-        "name": "Übertragungsdetails"
-      },
-      {
-        "url": "https://www.laliga.com/laliga-easports/resultados/2026-27/jornada-16",
-        "name": "LALIGA: offizieller Spielplan mit Datum und Anstoßzeit (MEZ)"
-      },
-      {
-        "url": "https://dazngroup.com/press-room/dazn-verlangert-mit-laliga-fur-die-saisons-2026-bis-2031-in-deutschland-osterreich-und-belgien-sowie-nun-auch-wieder-in-der-schweiz/",
-        "name": "DAZN: bestätigte LaLiga-Rechte in Deutschland, Österreich und Schweiz 2026–2031"
-      }
-    ],
-    "verifiedAt": "2026-12-12T12:20:41.039428+00:00"
-  },
-  {
-    "date": "2026-12-12",
-    "time": "19:00",
-    "competition": "Bundesliga (Österreich)",
-    "country": "Österreich",
-    "home": "SK Rapid Wien",
-    "away": "SV Ried",
-    "channels": [
-      "Sky Sport Austria 1 (AT)",
-      "WOW (AT)"
-    ],
-    "groups": [
-      "other"
-    ],
-    "sources": [
-      {
-        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-12",
-        "name": "fußballgucken.info – Tagesplan 2026-12-12"
-      },
-      {
-        "url": "https://fussballgucken.info/match/193797/bundesliga-oesterreich/sk-rapid-wien-sv-ried",
-        "name": "Übertragungsdetails"
-      }
-    ],
-    "verifiedAt": "2026-12-12T12:20:41.217321+00:00"
-  },
-  {
-    "date": "2026-12-12",
-    "time": "19:30",
-    "competition": "Serie B (Italien)",
-    "country": "Italien",
-    "home": "Sampdoria Genua",
-    "away": "L.R. Vicenza",
-    "channels": [
-      "OneFootball"
-    ],
-    "groups": [
-      "other"
-    ],
-    "sources": [
-      {
-        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-12",
-        "name": "fußballgucken.info – Tagesplan 2026-12-12"
-      },
-      {
-        "url": "https://fussballgucken.info/match/199578/serie-b-italien/sampdoria-genua-l-r-vicenza",
-        "name": "Übertragungsdetails"
-      }
-    ],
-    "verifiedAt": "2026-12-12T12:20:41.185867+00:00"
-  },
-  {
-    "date": "2026-12-12",
-    "time": "20:30",
-    "competition": "Super League (Schweiz)",
-    "country": "Schweiz",
-    "home": "BSC Young Boys",
-    "away": "FC Lausanne-Sport",
-    "channels": [
-      "blue Sport (CH)",
-      "RSI LA 2 (CH)",
-      "RTS 2 (CH)",
-      "SRF zwei (CH)",
-      "Play RSI (Livestream)",
-      "Play SRF",
-      "SRF Sport (CH)"
-    ],
-    "groups": [
-      "other"
-    ],
-    "sources": [
-      {
-        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-12",
-        "name": "fußballgucken.info – Tagesplan 2026-12-12"
-      },
-      {
-        "url": "https://fussballgucken.info/match/194359/super-league-schweiz/bsc-young-boys-fc-lausanne-sport",
-        "name": "Übertragungsdetails"
-      }
-    ],
-    "verifiedAt": "2026-12-12T12:20:41.563907+00:00"
-  },
-  {
-    "date": "2026-12-12",
-    "time": "20:30",
-    "competition": "2. Bundesliga",
-    "country": "Deutschland",
-    "home": "Dynamo Dresden",
-    "away": "Energie Cottbus",
-    "channels": [
-      "NITRO",
-      "Sky Sport Bundesliga 2",
-      "Sky Sport Top Event",
-      "Sky Sport Bundesliga UHD",
-      "NITRO (via RTL+)",
-      "RTL+",
-      "Sky (CH)",
-      "WOW",
-      "OneFootball",
-      "NITRO (MagentaTV)",
-      "NITRO HD (MagentaTV)",
-      "RTL+ (MagentaTV)",
-      "RTL+ (Sky Q)"
-    ],
-    "groups": [
-      "free",
-      "sky",
-      "other"
-    ],
-    "sources": [
-      {
-        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-12",
-        "name": "fußballgucken.info – Tagesplan 2026-12-12"
-      },
-      {
-        "url": "https://fussballgucken.info/match/198493/2-bundesliga/dynamo-dresden-energie-cottbus",
-        "name": "Übertragungsdetails"
-      }
-    ],
-    "verifiedAt": "2026-12-12T12:20:41.722977+00:00"
-  },
-  {
-    "date": "2026-12-12",
-    "time": "20:45",
-    "competition": "Serie A (Italien)",
-    "country": "Italien",
-    "home": "Como 1907",
-    "away": "FC Bologna",
-    "channels": [
-      "DAZN"
-    ],
-    "groups": [
-      "dazn"
-    ],
-    "sources": [
-      {
-        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-12",
-        "name": "fußballgucken.info – Tagesplan 2026-12-12"
-      },
-      {
-        "url": "https://fussballgucken.info/match/199775/serie-a-italien/como-1907-fc-bologna",
-        "name": "Übertragungsdetails"
-      }
-    ],
-    "verifiedAt": "2026-12-12T12:20:42.272214+00:00"
-  },
-  {
-    "date": "2026-12-12",
-    "time": "20:45",
-    "competition": "Ligue 1 (Frankreich)",
-    "country": "Frankreich",
-    "home": "Le Havre AC",
-    "away": "Le Mans FC",
-    "channels": [
-      "DAZN"
-    ],
-    "groups": [
-      "dazn"
-    ],
-    "sources": [
-      {
-        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-12",
-        "name": "fußballgucken.info – Tagesplan 2026-12-12"
-      },
-      {
-        "url": "https://fussballgucken.info/match/197388/ligue-1-frankreich/le-havre-ac-le-mans-fc",
-        "name": "Übertragungsdetails"
-      }
-    ],
-    "verifiedAt": "2026-12-12T12:20:41.868549+00:00"
-  },
-  {
-    "date": "2026-12-12",
-    "time": "20:45",
-    "competition": "Ligue 1 (Frankreich)",
-    "country": "Frankreich",
-    "home": "O.G.C. Nizza",
-    "away": "RC Lens",
-    "channels": [
-      "TV5 Monde Europe",
-      "DAZN",
-      "TV5 Monde Europe (Livestream)",
-      "TV5 Monde Europe (MagentaTV)"
-    ],
-    "groups": [
-      "other",
-      "dazn"
-    ],
-    "sources": [
-      {
-        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-12",
-        "name": "fußballgucken.info – Tagesplan 2026-12-12"
-      },
-      {
-        "url": "https://fussballgucken.info/match/197391/ligue-1-frankreich/o-g-c-nizza-rc-lens",
-        "name": "Übertragungsdetails"
-      }
-    ],
-    "verifiedAt": "2026-12-12T12:20:41.809684+00:00"
-  },
-  {
-    "date": "2026-12-12",
-    "time": "20:45",
-    "competition": "Ligue 1 (Frankreich)",
-    "country": "Frankreich",
-    "home": "SCO Angers",
-    "away": "Racing Straßburg",
-    "channels": [
-      "DAZN"
-    ],
-    "groups": [
-      "dazn"
-    ],
-    "sources": [
-      {
-        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-12",
-        "name": "fußballgucken.info – Tagesplan 2026-12-12"
-      },
-      {
-        "url": "https://fussballgucken.info/match/197385/ligue-1-frankreich/sco-angers-racing-strassburg",
-        "name": "Übertragungsdetails"
-      }
-    ],
-    "verifiedAt": "2026-12-12T12:20:41.934788+00:00"
-  },
-  {
-    "date": "2026-12-12",
-    "time": "20:45",
-    "competition": "Ligue 1 (Frankreich)",
-    "country": "Frankreich",
-    "home": "Stade Brest",
-    "away": "ES Troyes AC",
-    "channels": [
-      "DAZN"
-    ],
-    "groups": [
-      "dazn"
-    ],
-    "sources": [
-      {
-        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-12",
-        "name": "fußballgucken.info – Tagesplan 2026-12-12"
-      },
-      {
-        "url": "https://fussballgucken.info/match/197387/ligue-1-frankreich/stade-brest-es-troyes-ac",
-        "name": "Übertragungsdetails"
-      }
-    ],
-    "verifiedAt": "2026-12-12T12:20:41.946856+00:00"
-  },
-  {
-    "date": "2026-12-12",
-    "time": "21:00",
-    "competition": "Première Ligue (Frankreich)",
-    "country": "Frankreich",
-    "home": "FC Nantes ♀",
-    "away": "OL Lyonnes ♀",
-    "channels": [
-      "blue Sport (CH)"
-    ],
-    "groups": [
-      "other"
-    ],
-    "sources": [
-      {
-        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-12",
-        "name": "fußballgucken.info – Tagesplan 2026-12-12"
-      },
-      {
-        "url": "https://fussballgucken.info/match/200159/premiere-ligue-frankreich/fc-nantes-frauen-ol-lyonnes-frauen",
-        "name": "Übertragungsdetails"
-      }
-    ],
-    "verifiedAt": "2026-12-12T12:20:42.291667+00:00"
-  },
-  {
-    "date": "2026-12-12",
-    "time": "21:00",
-    "competition": "La Liga (Spanien)",
-    "country": "Spanien",
-    "home": "Real Betis Balompié",
-    "away": "Racing Santander",
-    "channels": [
-      "DAZN"
-    ],
-    "groups": [
-      "dazn"
-    ],
-    "sources": [
-      {
-        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-12",
-        "name": "fußballgucken.info – Tagesplan 2026-12-12"
-      },
-      {
-        "url": "https://fussballgucken.info/match/200340/la-liga-spanien/real-betis-balompie-racing-santander",
-        "name": "Übertragungsdetails"
-      },
-      {
-        "url": "https://www.laliga.com/laliga-easports/resultados/2026-27/jornada-16",
-        "name": "LALIGA: offizieller Spielplan mit Datum und Anstoßzeit (MEZ)"
-      },
-      {
-        "url": "https://dazngroup.com/press-room/dazn-verlangert-mit-laliga-fur-die-saisons-2026-bis-2031-in-deutschland-osterreich-und-belgien-sowie-nun-auch-wieder-in-der-schweiz/",
-        "name": "DAZN: bestätigte LaLiga-Rechte in Deutschland, Österreich und Schweiz 2026–2031"
-      }
-    ],
-    "verifiedAt": "2026-12-12T12:20:42.488816+00:00"
-  },
-  {
-    "date": "2026-12-12",
-    "time": "21:30",
-    "competition": "Liga Portugal",
-    "country": "Portugal",
-    "home": "Gil Vicente FC",
-    "away": "Sporting Lissabon",
-    "channels": [
-      "OneFootball",
-      "Sportdigital.de (Livestream)",
-      "Sportdigital+"
-    ],
-    "groups": [
-      "other"
-    ],
-    "sources": [
-      {
-        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-12",
-        "name": "fußballgucken.info – Tagesplan 2026-12-12"
-      },
-      {
-        "url": "https://fussballgucken.info/match/199518/liga-portugal/gil-vicente-fc-sporting-lissabon",
-        "name": "Übertragungsdetails"
-      }
-    ],
-    "verifiedAt": "2026-12-12T12:20:42.564228+00:00"
-  },
-  {
-    "date": "2026-12-12",
-    "time": "23:00",
-    "competition": "Liga Profesional (Argentinien)",
-    "country": "Argentinien",
-    "home": "Rosario Central",
-    "away": "CA River Plate",
-    "channels": [
-      "blue Sport (CH)",
-      "Sportdigital Fussball",
-      "OneFootball",
-      "Sportdigital.de (Livestream)",
-      "Sportdigital+",
-      "Sportdigital Fussball (MagentaSport)",
-      "Sportdigital Fussball (MagentaTV)",
-      "Sportdigital Fussball (via DAZN)",
-      "Sportdigital Fussball HD (Sky)"
-    ],
-    "groups": [
-      "other",
-      "dazn",
-      "sky"
-    ],
-    "sources": [
-      {
-        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-12",
-        "name": "fußballgucken.info – Tagesplan 2026-12-12"
-      },
-      {
-        "url": "https://fussballgucken.info/match/200395/liga-profesional-argentinien/rosario-central-ca-river-plate",
-        "name": "Übertragungsdetails"
-      }
-    ],
-    "verifiedAt": "2026-12-12T12:20:42.658136+00:00"
-  },
-  {
     "date": "2026-12-13",
     "time": "10:30",
     "competition": "2. Liga (Österreich)",
@@ -6857,6 +4736,49 @@
   },
   {
     "date": "2026-12-19",
+    "time": "13:30",
+    "competition": "Premier League (England)",
+    "country": "England",
+    "home": "Brentford FC",
+    "away": "Newcastle United",
+    "channels": [
+      "Sky (CH)",
+      "Sky Sport Premier League",
+      "WOW"
+    ],
+    "groups": [
+      "other",
+      "sky"
+    ],
+    "sources": [
+      {
+        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-19",
+        "name": "fußballgucken.info – Tagesplan 2026-12-19"
+      },
+      {
+        "url": "https://fussballgucken.info/match/193692/premier-league-england/brentford-fc-newcastle-united",
+        "name": "Übertragungsdetails"
+      },
+      {
+        "url": "https://www.premierleague.com/en/news/4743152/fixture-amendments-for-premier-league-matches-in-december",
+        "name": "Offizieller Veranstalter/Verein: bestätigter Termin und Anstoß"
+      },
+      {
+        "url": "https://www.wowtv.de/live-sport/premier-league",
+        "name": "WOW/Sky: konkrete Live-Übertragung und Sky Sport Premier League im Sendungsplan"
+      },
+      {
+        "url": "https://www.premierleague.com/en/news/4743152/fixture-amendments-for-premier-league-matches-in-december",
+        "name": "Premier League/Verein: bestätigter Termin und Anstoß (nach Europe/Berlin umgerechnet)"
+      }
+    ],
+    "verifiedAt": "2026-12-12T23:02:59.520054+00:00",
+    "channelLinks": {
+      "WOW": "https://www.wowtv.de/live-sport/premier-league"
+    }
+  },
+  {
+    "date": "2026-12-19",
     "time": "13:45",
     "competition": "WSL - Women's Super League (England)",
     "country": "England",
@@ -7353,10 +5275,13 @@
     "home": "AFC Bournemouth",
     "away": "Coventry City",
     "channels": [
-      "Sky (CH)"
+      "Sky (CH)",
+      "Sky Sport Premier League",
+      "WOW"
     ],
     "groups": [
-      "other"
+      "other",
+      "sky"
     ],
     "sources": [
       {
@@ -7366,159 +5291,20 @@
       {
         "url": "https://fussballgucken.info/match/193690/premier-league-england/afc-bournemouth-coventry-city",
         "name": "Übertragungsdetails"
-      }
-    ],
-    "verifiedAt": "2026-12-12T12:20:54.030499+00:00"
-  },
-  {
-    "date": "2026-12-19",
-    "time": "16:00",
-    "competition": "Premier League (England)",
-    "country": "England",
-    "home": "AFC Sunderland",
-    "away": "Crystal Palace",
-    "channels": [
-      "Sky (CH)"
-    ],
-    "groups": [
-      "other"
-    ],
-    "sources": [
-      {
-        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-19",
-        "name": "fußballgucken.info – Tagesplan 2026-12-19"
       },
       {
-        "url": "https://fussballgucken.info/match/193699/premier-league-england/afc-sunderland-crystal-palace",
-        "name": "Übertragungsdetails"
-      }
-    ],
-    "verifiedAt": "2026-12-12T12:20:52.878028+00:00"
-  },
-  {
-    "date": "2026-12-19",
-    "time": "16:00",
-    "competition": "Premier League (England)",
-    "country": "England",
-    "home": "Brentford FC",
-    "away": "Newcastle United",
-    "channels": [
-      "Sky (CH)"
-    ],
-    "groups": [
-      "other"
-    ],
-    "sources": [
-      {
-        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-19",
-        "name": "fußballgucken.info – Tagesplan 2026-12-19"
+        "url": "https://www.wowtv.de/live-sport/premier-league",
+        "name": "WOW/Sky: konkrete Live-Übertragung und Sky Sport Premier League im Sendungsplan"
       },
       {
-        "url": "https://fussballgucken.info/match/193692/premier-league-england/brentford-fc-newcastle-united",
-        "name": "Übertragungsdetails"
+        "url": "https://www.premierleague.com/en/news/4743152/fixture-amendments-for-premier-league-matches-in-december",
+        "name": "Premier League/Verein: bestätigter Termin und Anstoß (nach Europe/Berlin umgerechnet)"
       }
     ],
-    "verifiedAt": "2026-12-12T12:20:53.939459+00:00"
-  },
-  {
-    "date": "2026-12-19",
-    "time": "16:00",
-    "competition": "Premier League (England)",
-    "country": "England",
-    "home": "Brighton and Hove Albion",
-    "away": "Ipswich Town",
-    "channels": [
-      "Sky (CH)"
-    ],
-    "groups": [
-      "other"
-    ],
-    "sources": [
-      {
-        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-19",
-        "name": "fußballgucken.info – Tagesplan 2026-12-19"
-      },
-      {
-        "url": "https://fussballgucken.info/match/193693/premier-league-england/brighton-and-hove-albion-ipswich-town",
-        "name": "Übertragungsdetails"
-      }
-    ],
-    "verifiedAt": "2026-12-12T12:20:53.569102+00:00"
-  },
-  {
-    "date": "2026-12-19",
-    "time": "16:00",
-    "competition": "Premier League (England)",
-    "country": "England",
-    "home": "FC Arsenal",
-    "away": "Manchester United",
-    "channels": [
-      "Sky (CH)"
-    ],
-    "groups": [
-      "other"
-    ],
-    "sources": [
-      {
-        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-19",
-        "name": "fußballgucken.info – Tagesplan 2026-12-19"
-      },
-      {
-        "url": "https://fussballgucken.info/match/193691/premier-league-england/fc-arsenal-manchester-united",
-        "name": "Übertragungsdetails"
-      }
-    ],
-    "verifiedAt": "2026-12-12T12:20:54.002214+00:00"
-  },
-  {
-    "date": "2026-12-19",
-    "time": "16:00",
-    "competition": "Premier League (England)",
-    "country": "England",
-    "home": "FC Chelsea",
-    "away": "Aston Villa",
-    "channels": [
-      "Sky (CH)"
-    ],
-    "groups": [
-      "other"
-    ],
-    "sources": [
-      {
-        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-19",
-        "name": "fußballgucken.info – Tagesplan 2026-12-19"
-      },
-      {
-        "url": "https://fussballgucken.info/match/193694/premier-league-england/fc-chelsea-aston-villa",
-        "name": "Übertragungsdetails"
-      }
-    ],
-    "verifiedAt": "2026-12-12T12:20:53.527100+00:00"
-  },
-  {
-    "date": "2026-12-19",
-    "time": "16:00",
-    "competition": "Premier League (England)",
-    "country": "England",
-    "home": "FC Liverpool",
-    "away": "Tottenham Hotspur",
-    "channels": [
-      "Sky (CH)"
-    ],
-    "groups": [
-      "other"
-    ],
-    "sources": [
-      {
-        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-19",
-        "name": "fußballgucken.info – Tagesplan 2026-12-19"
-      },
-      {
-        "url": "https://fussballgucken.info/match/193696/premier-league-england/fc-liverpool-tottenham-hotspur",
-        "name": "Übertragungsdetails"
-      }
-    ],
-    "verifiedAt": "2026-12-12T12:20:53.443934+00:00"
+    "verifiedAt": "2026-12-12T23:02:59.644453+00:00",
+    "channelLinks": {
+      "WOW": "https://www.wowtv.de/live-sport/premier-league"
+    }
   },
   {
     "date": "2026-12-19",
@@ -7528,10 +5314,13 @@
     "home": "Leeds United",
     "away": "FC Fulham",
     "channels": [
-      "Sky (CH)"
+      "Sky (CH)",
+      "Sky Sport Premier League",
+      "WOW"
     ],
     "groups": [
-      "other"
+      "other",
+      "sky"
     ],
     "sources": [
       {
@@ -7541,9 +5330,20 @@
       {
         "url": "https://fussballgucken.info/match/193695/premier-league-england/leeds-united-fc-fulham",
         "name": "Übertragungsdetails"
+      },
+      {
+        "url": "https://www.wowtv.de/live-sport/premier-league",
+        "name": "WOW/Sky: konkrete Live-Übertragung und Sky Sport Premier League im Sendungsplan"
+      },
+      {
+        "url": "https://www.premierleague.com/en/news/4743152/fixture-amendments-for-premier-league-matches-in-december",
+        "name": "Premier League/Verein: bestätigter Termin und Anstoß (nach Europe/Berlin umgerechnet)"
       }
     ],
-    "verifiedAt": "2026-12-12T12:20:53.497802+00:00"
+    "verifiedAt": "2026-12-12T23:02:52.001960+00:00",
+    "channelLinks": {
+      "WOW": "https://www.wowtv.de/live-sport/premier-league"
+    }
   },
   {
     "date": "2026-12-19",
@@ -7557,7 +5357,9 @@
       "Sky (CH)",
       "RTL+ (MagentaTV)",
       "RTL+ (Prime Video)",
-      "RTL+ (Sky Q)"
+      "RTL+ (Sky Q)",
+      "Sky Sport Premier League",
+      "WOW"
     ],
     "groups": [
       "other",
@@ -7572,34 +5374,20 @@
       {
         "url": "https://fussballgucken.info/match/193697/premier-league-england/manchester-city-hull-city-afc",
         "name": "Übertragungsdetails"
-      }
-    ],
-    "verifiedAt": "2026-12-12T12:20:53.596227+00:00"
-  },
-  {
-    "date": "2026-12-19",
-    "time": "16:00",
-    "competition": "Premier League (England)",
-    "country": "England",
-    "home": "Nottingham Forest",
-    "away": "FC Everton",
-    "channels": [
-      "Sky (CH)"
-    ],
-    "groups": [
-      "other"
-    ],
-    "sources": [
-      {
-        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-19",
-        "name": "fußballgucken.info – Tagesplan 2026-12-19"
       },
       {
-        "url": "https://fussballgucken.info/match/193698/premier-league-england/nottingham-forest-fc-everton",
-        "name": "Übertragungsdetails"
+        "url": "https://www.wowtv.de/live-sport/premier-league",
+        "name": "WOW/Sky: konkrete Live-Übertragung und Sky Sport Premier League im Sendungsplan"
+      },
+      {
+        "url": "https://www.premierleague.com/en/news/4743152/fixture-amendments-for-premier-league-matches-in-december",
+        "name": "Premier League/Verein: bestätigter Termin und Anstoß (nach Europe/Berlin umgerechnet)"
       }
     ],
-    "verifiedAt": "2026-12-12T12:20:53.370649+00:00"
+    "verifiedAt": "2026-12-12T23:02:52.173406+00:00",
+    "channelLinks": {
+      "WOW": "https://www.wowtv.de/live-sport/premier-league"
+    }
   },
   {
     "date": "2026-12-19",
@@ -7916,6 +5704,49 @@
   {
     "date": "2026-12-19",
     "time": "18:30",
+    "competition": "Premier League (England)",
+    "country": "England",
+    "home": "FC Liverpool",
+    "away": "Tottenham Hotspur",
+    "channels": [
+      "Sky (CH)",
+      "Sky Sport Premier League",
+      "WOW"
+    ],
+    "groups": [
+      "other",
+      "sky"
+    ],
+    "sources": [
+      {
+        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-19",
+        "name": "fußballgucken.info – Tagesplan 2026-12-19"
+      },
+      {
+        "url": "https://fussballgucken.info/match/193696/premier-league-england/fc-liverpool-tottenham-hotspur",
+        "name": "Übertragungsdetails"
+      },
+      {
+        "url": "https://www.premierleague.com/en/news/4743152/fixture-amendments-for-premier-league-matches-in-december",
+        "name": "Offizieller Veranstalter/Verein: bestätigter Termin und Anstoß"
+      },
+      {
+        "url": "https://www.wowtv.de/live-sport/premier-league",
+        "name": "WOW/Sky: konkrete Live-Übertragung und Sky Sport Premier League im Sendungsplan"
+      },
+      {
+        "url": "https://www.premierleague.com/en/news/4743152/fixture-amendments-for-premier-league-matches-in-december",
+        "name": "Premier League/Verein: bestätigter Termin und Anstoß (nach Europe/Berlin umgerechnet)"
+      }
+    ],
+    "verifiedAt": "2026-12-12T23:02:52.168786+00:00",
+    "channelLinks": {
+      "WOW": "https://www.wowtv.de/live-sport/premier-league"
+    }
+  },
+  {
+    "date": "2026-12-19",
+    "time": "18:30",
     "competition": "Bundesliga",
     "country": "Deutschland",
     "home": "RB Leipzig",
@@ -8144,5 +5975,1232 @@
       "sky"
     ],
     "verifiedAt": "2026-12-12T22:02:49.390477+00:00"
+  },
+  {
+    "date": "2026-12-20",
+    "time": "12:30",
+    "competition": "Serie A (Italien)",
+    "country": "Italien",
+    "home": "AC Florenz",
+    "away": "FC Bologna",
+    "channels": [
+      "DAZN"
+    ],
+    "groups": [
+      "dazn"
+    ],
+    "sources": [
+      {
+        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-20",
+        "name": "fußballgucken.info – Tagesplan 2026-12-20"
+      },
+      {
+        "url": "https://fussballgucken.info/match/199786/serie-a-italien/ac-florenz-fc-bologna",
+        "name": "Übertragungsdetails"
+      }
+    ],
+    "verifiedAt": "2026-12-12T23:02:43.090098+00:00"
+  },
+  {
+    "date": "2026-12-20",
+    "time": "13:00",
+    "competition": "Scottish Premiership",
+    "country": "Schottland",
+    "home": "FC Aberdeen",
+    "away": "Celtic Glasgow",
+    "channels": [
+      "blue Sport (CH)",
+      "Sportdigital Fussball 2",
+      "Sportdigital.de (Livestream)",
+      "Sportdigital+"
+    ],
+    "groups": [
+      "other"
+    ],
+    "sources": [
+      {
+        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-20",
+        "name": "fußballgucken.info – Tagesplan 2026-12-20"
+      },
+      {
+        "url": "https://fussballgucken.info/match/200366/scottish-premiership/fc-aberdeen-celtic-glasgow",
+        "name": "Übertragungsdetails"
+      }
+    ],
+    "verifiedAt": "2026-12-12T23:02:42.819986+00:00"
+  },
+  {
+    "date": "2026-12-20",
+    "time": "13:00",
+    "competition": "Premier League 2 (England)",
+    "country": "England",
+    "home": "FC Arsenal (U21)",
+    "away": "Manchester City (U21)",
+    "channels": [
+      "OneFootball"
+    ],
+    "groups": [
+      "other"
+    ],
+    "sources": [
+      {
+        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-20",
+        "name": "fußballgucken.info – Tagesplan 2026-12-20"
+      },
+      {
+        "url": "https://fussballgucken.info/match/200175/premier-league-2-england/fc-arsenal-u21-manchester-city-u21",
+        "name": "Übertragungsdetails"
+      }
+    ],
+    "verifiedAt": "2026-12-12T23:02:43.024032+00:00"
+  },
+  {
+    "date": "2026-12-20",
+    "time": "13:00",
+    "competition": "WSL - Women's Super League (England)",
+    "country": "England",
+    "home": "Manchester City ♀",
+    "away": "LFC Everton ♀",
+    "channels": [
+      "Sportdigital1+",
+      "Sportdigital1+ (Livestream)",
+      "Sportdigital+",
+      "Sportdigital1+ HD (MagentaTV)",
+      "Sportdigital1+ HD (Sky)"
+    ],
+    "groups": [
+      "other",
+      "sky"
+    ],
+    "sources": [
+      {
+        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-20",
+        "name": "fußballgucken.info – Tagesplan 2026-12-20"
+      },
+      {
+        "url": "https://fussballgucken.info/match/199815/wsl-women-s-super-league-england/manchester-city-frauen-lfc-everton-frauen",
+        "name": "Übertragungsdetails"
+      }
+    ],
+    "verifiedAt": "2026-12-12T23:02:43.138299+00:00"
+  },
+  {
+    "date": "2026-12-20",
+    "time": "13:30",
+    "competition": "2. Bundesliga",
+    "country": "Deutschland",
+    "home": "1. FC Heidenheim 1846",
+    "away": "Eintracht Braunschweig",
+    "channels": [
+      "Sky Sport Bundesliga",
+      "Sky Sport Bundesliga 1",
+      "Sky Sport Top Event",
+      "Sky (CH)",
+      "WOW",
+      "WOW (AT)",
+      "OneFootball"
+    ],
+    "groups": [
+      "sky",
+      "other"
+    ],
+    "sources": [
+      {
+        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-20",
+        "name": "fußballgucken.info – Tagesplan 2026-12-20"
+      },
+      {
+        "url": "https://fussballgucken.info/match/198502/2-bundesliga/1-fc-heidenheim-1846-eintracht-braunschweig",
+        "name": "Übertragungsdetails"
+      }
+    ],
+    "verifiedAt": "2026-12-12T23:02:47.594820+00:00"
+  },
+  {
+    "date": "2026-12-20",
+    "time": "13:30",
+    "competition": "2. Bundesliga",
+    "country": "Deutschland",
+    "home": "Hannover 96",
+    "away": "1. FC Kaiserslautern",
+    "channels": [
+      "Sky Sport Bundesliga",
+      "Sky Sport Bundesliga 1",
+      "Sky Sport Top Event",
+      "Sky (CH)",
+      "WOW",
+      "WOW (AT)",
+      "OneFootball"
+    ],
+    "groups": [
+      "sky",
+      "other"
+    ],
+    "sources": [
+      {
+        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-20",
+        "name": "fußballgucken.info – Tagesplan 2026-12-20"
+      },
+      {
+        "url": "https://fussballgucken.info/match/198503/2-bundesliga/hannover-96-1-fc-kaiserslautern",
+        "name": "Übertragungsdetails"
+      }
+    ],
+    "verifiedAt": "2026-12-12T23:02:47.382910+00:00"
+  },
+  {
+    "date": "2026-12-20",
+    "time": "13:30",
+    "competition": "2. Bundesliga",
+    "country": "Deutschland",
+    "home": "SV Darmstadt 98",
+    "away": "SpVgg Greuther Fürth",
+    "channels": [
+      "Sky Sport Bundesliga",
+      "Sky Sport Bundesliga 1",
+      "Sky Sport Top Event",
+      "Sky (CH)",
+      "WOW",
+      "WOW (AT)",
+      "OneFootball"
+    ],
+    "groups": [
+      "sky",
+      "other"
+    ],
+    "sources": [
+      {
+        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-20",
+        "name": "fußballgucken.info – Tagesplan 2026-12-20"
+      },
+      {
+        "url": "https://fussballgucken.info/match/198504/2-bundesliga/sv-darmstadt-98-spvgg-greuther-fuerth",
+        "name": "Übertragungsdetails"
+      }
+    ],
+    "verifiedAt": "2026-12-12T23:02:42.829388+00:00"
+  },
+  {
+    "date": "2026-12-20",
+    "time": "13:30",
+    "competition": "3. Liga",
+    "country": "Deutschland",
+    "home": "VfB Stuttgart II",
+    "away": "1. FC Saarbrücken",
+    "channels": [
+      "MagentaSport",
+      "OneFootball"
+    ],
+    "groups": [
+      "other"
+    ],
+    "sources": [
+      {
+        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-20",
+        "name": "fußballgucken.info – Tagesplan 2026-12-20"
+      },
+      {
+        "url": "https://fussballgucken.info/match/199168/3-liga/vfb-stuttgart-ii-1-fc-saarbruecken",
+        "name": "Übertragungsdetails"
+      }
+    ],
+    "verifiedAt": "2026-12-12T23:02:43.186552+00:00"
+  },
+  {
+    "date": "2026-12-20",
+    "time": "14:00",
+    "competition": "Super League (Schweiz)",
+    "country": "Schweiz",
+    "home": "FC Thun",
+    "away": "FC Sion",
+    "channels": [
+      "blue Sport (CH)"
+    ],
+    "groups": [
+      "other"
+    ],
+    "sources": [
+      {
+        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-20",
+        "name": "fußballgucken.info – Tagesplan 2026-12-20"
+      },
+      {
+        "url": "https://fussballgucken.info/match/194365/super-league-schweiz/fc-thun-fc-sion",
+        "name": "Übertragungsdetails"
+      }
+    ],
+    "verifiedAt": "2026-12-12T23:02:47.486155+00:00"
+  },
+  {
+    "date": "2026-12-20",
+    "time": "14:00",
+    "competition": "Frauen-Bundesliga",
+    "country": "Deutschland",
+    "home": "RB Leipzig ♀",
+    "away": "1899 Hoffenheim ♀",
+    "channels": [
+      "MagentaSport",
+      "DAZN",
+      "OneFootball"
+    ],
+    "groups": [
+      "other",
+      "dazn"
+    ],
+    "sources": [
+      {
+        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-20",
+        "name": "fußballgucken.info – Tagesplan 2026-12-20"
+      },
+      {
+        "url": "https://fussballgucken.info/match/199098/frauen-bundesliga/rb-leipzig-frauen-1899-hoffenheim-frauen",
+        "name": "Übertragungsdetails"
+      }
+    ],
+    "verifiedAt": "2026-12-12T23:02:47.571821+00:00"
+  },
+  {
+    "date": "2026-12-20",
+    "time": "14:00",
+    "competition": "La Liga (Spanien)",
+    "country": "Spanien",
+    "home": "Rayo Vallecano",
+    "away": "FC Malaga",
+    "channels": [
+      "DAZN"
+    ],
+    "groups": [
+      "dazn"
+    ],
+    "sources": [
+      {
+        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-20",
+        "name": "fußballgucken.info – Tagesplan 2026-12-20"
+      },
+      {
+        "url": "https://fussballgucken.info/match/200356/la-liga-spanien/rayo-vallecano-fc-malaga",
+        "name": "Übertragungsdetails"
+      }
+    ],
+    "verifiedAt": "2026-12-12T23:02:47.214044+00:00"
+  },
+  {
+    "date": "2026-12-20",
+    "time": "14:30",
+    "competition": "Eredivisie (Niederlande)",
+    "country": "Niederlande",
+    "home": "Feyenoord Rotterdam",
+    "away": "FC Twente Enschede",
+    "channels": [
+      "blue Sport (CH)",
+      "Sportdigital Fussball",
+      "Sportdigital.de (Livestream)",
+      "Sportdigital+",
+      "Sportdigital Fussball (MagentaSport)",
+      "Sportdigital Fussball (MagentaTV)",
+      "Sportdigital Fussball (via DAZN)",
+      "Sportdigital Fussball HD (Sky)"
+    ],
+    "groups": [
+      "other",
+      "dazn",
+      "sky"
+    ],
+    "sources": [
+      {
+        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-20",
+        "name": "fußballgucken.info – Tagesplan 2026-12-20"
+      },
+      {
+        "url": "https://fussballgucken.info/match/199825/eredivisie-niederlande/feyenoord-rotterdam-fc-twente-enschede",
+        "name": "Übertragungsdetails"
+      }
+    ],
+    "verifiedAt": "2026-12-12T23:02:47.581612+00:00"
+  },
+  {
+    "date": "2026-12-20",
+    "time": "15:00",
+    "competition": "Premier League (England)",
+    "country": "England",
+    "home": "AFC Sunderland",
+    "away": "Crystal Palace",
+    "channels": [
+      "Sky (CH)",
+      "Sky Sport Premier League",
+      "WOW"
+    ],
+    "groups": [
+      "other",
+      "sky"
+    ],
+    "sources": [
+      {
+        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-19",
+        "name": "fußballgucken.info – Tagesplan 2026-12-19"
+      },
+      {
+        "url": "https://fussballgucken.info/match/193699/premier-league-england/afc-sunderland-crystal-palace",
+        "name": "Übertragungsdetails"
+      },
+      {
+        "url": "https://www.premierleague.com/en/news/4743152/fixture-amendments-for-premier-league-matches-in-december",
+        "name": "Offizieller Veranstalter/Verein: bestätigter Termin und Anstoß"
+      },
+      {
+        "url": "https://www.wowtv.de/live-sport/premier-league",
+        "name": "WOW/Sky: konkrete Live-Übertragung und Sky Sport Premier League im Sendungsplan"
+      },
+      {
+        "url": "https://www.premierleague.com/en/news/4743152/fixture-amendments-for-premier-league-matches-in-december",
+        "name": "Premier League/Verein: bestätigter Termin und Anstoß (nach Europe/Berlin umgerechnet)"
+      }
+    ],
+    "verifiedAt": "2026-12-12T23:02:47.523560+00:00",
+    "channelLinks": {
+      "WOW": "https://www.wowtv.de/live-sport/premier-league"
+    }
+  },
+  {
+    "date": "2026-12-20",
+    "time": "15:00",
+    "competition": "Premier League (England)",
+    "country": "England",
+    "home": "Brighton and Hove Albion",
+    "away": "Ipswich Town",
+    "channels": [
+      "Sky (CH)",
+      "Sky Sport Premier League",
+      "WOW"
+    ],
+    "groups": [
+      "other",
+      "sky"
+    ],
+    "sources": [
+      {
+        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-19",
+        "name": "fußballgucken.info – Tagesplan 2026-12-19"
+      },
+      {
+        "url": "https://fussballgucken.info/match/193693/premier-league-england/brighton-and-hove-albion-ipswich-town",
+        "name": "Übertragungsdetails"
+      },
+      {
+        "url": "https://www.premierleague.com/en/news/4743152/fixture-amendments-for-premier-league-matches-in-december",
+        "name": "Offizieller Veranstalter/Verein: bestätigter Termin und Anstoß"
+      },
+      {
+        "url": "https://www.wowtv.de/live-sport/premier-league",
+        "name": "WOW/Sky: konkrete Live-Übertragung und Sky Sport Premier League im Sendungsplan"
+      },
+      {
+        "url": "https://www.premierleague.com/en/news/4743152/fixture-amendments-for-premier-league-matches-in-december",
+        "name": "Premier League/Verein: bestätigter Termin und Anstoß (nach Europe/Berlin umgerechnet)"
+      }
+    ],
+    "verifiedAt": "2026-12-12T23:02:52.158764+00:00",
+    "channelLinks": {
+      "WOW": "https://www.wowtv.de/live-sport/premier-league"
+    }
+  },
+  {
+    "date": "2026-12-20",
+    "time": "15:00",
+    "competition": "Serie A (Italien)",
+    "country": "Italien",
+    "home": "FC Turin",
+    "away": "Cagliari Calcio",
+    "channels": [
+      "DAZN"
+    ],
+    "groups": [
+      "dazn"
+    ],
+    "sources": [
+      {
+        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-20",
+        "name": "fußballgucken.info – Tagesplan 2026-12-20"
+      },
+      {
+        "url": "https://fussballgucken.info/match/199791/serie-a-italien/fc-turin-cagliari-calcio",
+        "name": "Übertragungsdetails"
+      }
+    ],
+    "verifiedAt": "2026-12-12T23:02:51.818688+00:00"
+  },
+  {
+    "date": "2026-12-20",
+    "time": "15:00",
+    "competition": "Premier League (England)",
+    "country": "England",
+    "home": "Nottingham Forest",
+    "away": "FC Everton",
+    "channels": [
+      "Sky (CH)",
+      "Sky Sport Premier League",
+      "WOW"
+    ],
+    "groups": [
+      "other",
+      "sky"
+    ],
+    "sources": [
+      {
+        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-19",
+        "name": "fußballgucken.info – Tagesplan 2026-12-19"
+      },
+      {
+        "url": "https://fussballgucken.info/match/193698/premier-league-england/nottingham-forest-fc-everton",
+        "name": "Übertragungsdetails"
+      },
+      {
+        "url": "https://www.premierleague.com/en/news/4756414/nottingham-forest-v-everton-rescheduled-due-to-efl-cup-tie",
+        "name": "Offizieller Veranstalter/Verein: bestätigter Termin und Anstoß"
+      },
+      {
+        "url": "https://www.wowtv.de/live-sport/premier-league",
+        "name": "WOW/Sky: konkrete Live-Übertragung und Sky Sport Premier League im Sendungsplan"
+      },
+      {
+        "url": "https://www.premierleague.com/en/news/4756414/nottingham-forest-v-everton-rescheduled-due-to-efl-cup-tie",
+        "name": "Premier League/Verein: bestätigter Termin und Anstoß (nach Europe/Berlin umgerechnet)"
+      }
+    ],
+    "verifiedAt": "2026-12-12T23:02:52.087399+00:00",
+    "channelLinks": {
+      "WOW": "https://www.wowtv.de/live-sport/premier-league"
+    }
+  },
+  {
+    "date": "2026-12-20",
+    "time": "15:00",
+    "competition": "Serie B (Italien)",
+    "country": "Italien",
+    "home": "US Catanzaro",
+    "away": "US Arezzo",
+    "channels": [
+      "OneFootball"
+    ],
+    "groups": [
+      "other"
+    ],
+    "sources": [
+      {
+        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-20",
+        "name": "fußballgucken.info – Tagesplan 2026-12-20"
+      },
+      {
+        "url": "https://fussballgucken.info/match/199584/serie-b-italien/us-catanzaro-us-arezzo",
+        "name": "Übertragungsdetails"
+      }
+    ],
+    "verifiedAt": "2026-12-12T23:02:51.922710+00:00"
+  },
+  {
+    "date": "2026-12-20",
+    "time": "15:00",
+    "competition": "Serie A (Italien)",
+    "country": "Italien",
+    "home": "Venedig FC",
+    "away": "AC Monza",
+    "channels": [
+      "DAZN"
+    ],
+    "groups": [
+      "dazn"
+    ],
+    "sources": [
+      {
+        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-20",
+        "name": "fußballgucken.info – Tagesplan 2026-12-20"
+      },
+      {
+        "url": "https://fussballgucken.info/match/199792/serie-a-italien/venedig-fc-ac-monza",
+        "name": "Übertragungsdetails"
+      }
+    ],
+    "verifiedAt": "2026-12-12T23:02:52.102253+00:00"
+  },
+  {
+    "date": "2026-12-20",
+    "time": "15:30",
+    "competition": "Scottish Premiership",
+    "country": "Schottland",
+    "home": "Glasgow Rangers",
+    "away": "Heart of Midlothian FC",
+    "channels": [
+      "blue Sport (CH)",
+      "Sportdigital Fussball 2",
+      "Sportdigital.de (Livestream)",
+      "Sportdigital+"
+    ],
+    "groups": [
+      "other"
+    ],
+    "sources": [
+      {
+        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-20",
+        "name": "fußballgucken.info – Tagesplan 2026-12-20"
+      },
+      {
+        "url": "https://fussballgucken.info/match/200370/scottish-premiership/glasgow-rangers-heart-of-midlothian-fc",
+        "name": "Übertragungsdetails"
+      }
+    ],
+    "verifiedAt": "2026-12-12T23:02:51.967422+00:00"
+  },
+  {
+    "date": "2026-12-20",
+    "time": "15:30",
+    "competition": "WSL - Women's Super League (England)",
+    "country": "England",
+    "home": "Manchester United ♀",
+    "away": "Tottenham Hotspur ♀",
+    "channels": [
+      "Sportdigital1+",
+      "Sportdigital1+ (Livestream)",
+      "Sportdigital+",
+      "Sportdigital1+ HD (MagentaTV)",
+      "Sportdigital1+ HD (Sky)"
+    ],
+    "groups": [
+      "other",
+      "sky"
+    ],
+    "sources": [
+      {
+        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-20",
+        "name": "fußballgucken.info – Tagesplan 2026-12-20"
+      },
+      {
+        "url": "https://fussballgucken.info/match/199812/wsl-women-s-super-league-england/manchester-united-frauen-tottenham-hotspur-frauen",
+        "name": "Übertragungsdetails"
+      }
+    ],
+    "verifiedAt": "2026-12-12T23:02:51.996446+00:00"
+  },
+  {
+    "date": "2026-12-20",
+    "time": "15:30",
+    "competition": "Bundesliga",
+    "country": "Deutschland",
+    "home": "SC Freiburg",
+    "away": "VfB Stuttgart",
+    "channels": [
+      "DAZN",
+      "Sky (CH)"
+    ],
+    "groups": [
+      "dazn",
+      "other"
+    ],
+    "sources": [
+      {
+        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-20",
+        "name": "fußballgucken.info – Tagesplan 2026-12-20"
+      },
+      {
+        "url": "https://fussballgucken.info/match/198305/bundesliga/sc-freiburg-vfb-stuttgart",
+        "name": "Übertragungsdetails"
+      }
+    ],
+    "verifiedAt": "2026-12-12T23:02:51.824383+00:00"
+  },
+  {
+    "date": "2026-12-20",
+    "time": "16:00",
+    "competition": "Frauen-Bundesliga",
+    "country": "Deutschland",
+    "home": "Hamburger SV ♀",
+    "away": "FC Bayern München ♀",
+    "channels": [
+      "MagentaSport",
+      "DAZN",
+      "OneFootball"
+    ],
+    "groups": [
+      "other",
+      "dazn"
+    ],
+    "sources": [
+      {
+        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-20",
+        "name": "fußballgucken.info – Tagesplan 2026-12-20"
+      },
+      {
+        "url": "https://fussballgucken.info/match/199096/frauen-bundesliga/hamburger-sv-frauen-fc-bayern-muenchen-frauen",
+        "name": "Übertragungsdetails"
+      }
+    ],
+    "verifiedAt": "2026-12-12T23:02:59.545663+00:00"
+  },
+  {
+    "date": "2026-12-20",
+    "time": "16:15",
+    "competition": "La Liga (Spanien)",
+    "country": "Spanien",
+    "home": "R.C. Celta de Vigo",
+    "away": "Atletico Madrid",
+    "channels": [
+      "DAZN"
+    ],
+    "groups": [
+      "dazn"
+    ],
+    "sources": [
+      {
+        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-20",
+        "name": "fußballgucken.info – Tagesplan 2026-12-20"
+      },
+      {
+        "url": "https://fussballgucken.info/match/200351/la-liga-spanien/r-c-celta-de-vigo-atletico-madrid",
+        "name": "Übertragungsdetails"
+      }
+    ],
+    "verifiedAt": "2026-12-12T23:02:59.626586+00:00"
+  },
+  {
+    "date": "2026-12-20",
+    "time": "16:30",
+    "competition": "Super League (Schweiz)",
+    "country": "Schweiz",
+    "home": "FC Vaduz",
+    "away": "FC Lugano",
+    "channels": [
+      "blue Sport (CH)"
+    ],
+    "groups": [
+      "other"
+    ],
+    "sources": [
+      {
+        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-20",
+        "name": "fußballgucken.info – Tagesplan 2026-12-20"
+      },
+      {
+        "url": "https://fussballgucken.info/match/194366/super-league-schweiz/fc-vaduz-fc-lugano",
+        "name": "Übertragungsdetails"
+      }
+    ],
+    "verifiedAt": "2026-12-12T23:02:59.834437+00:00"
+  },
+  {
+    "date": "2026-12-20",
+    "time": "16:30",
+    "competition": "3. Liga",
+    "country": "Deutschland",
+    "home": "SC Verl",
+    "away": "TSV Havelse",
+    "channels": [
+      "MagentaSport",
+      "OneFootball"
+    ],
+    "groups": [
+      "other"
+    ],
+    "sources": [
+      {
+        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-20",
+        "name": "fußballgucken.info – Tagesplan 2026-12-20"
+      },
+      {
+        "url": "https://fussballgucken.info/match/199165/3-liga/sc-verl-tsv-havelse",
+        "name": "Übertragungsdetails"
+      }
+    ],
+    "verifiedAt": "2026-12-12T23:02:59.785138+00:00"
+  },
+  {
+    "date": "2026-12-20",
+    "time": "16:30",
+    "competition": "Super League (Schweiz)",
+    "country": "Schweiz",
+    "home": "Servette Genf",
+    "away": "BSC Young Boys",
+    "channels": [
+      "blue Sport (CH)"
+    ],
+    "groups": [
+      "other"
+    ],
+    "sources": [
+      {
+        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-20",
+        "name": "fußballgucken.info – Tagesplan 2026-12-20"
+      },
+      {
+        "url": "https://fussballgucken.info/match/194364/super-league-schweiz/servette-genf-bsc-young-boys",
+        "name": "Übertragungsdetails"
+      }
+    ],
+    "verifiedAt": "2026-12-12T23:02:59.765887+00:00"
+  },
+  {
+    "date": "2026-12-20",
+    "time": "16:45",
+    "competition": "Eredivisie (Niederlande)",
+    "country": "Niederlande",
+    "home": "Go Ahead Eagles Deventer",
+    "away": "Ajax Amsterdam",
+    "channels": [
+      "blue Sport (CH)",
+      "Sportdigital Fussball",
+      "Sportdigital.de (Livestream)",
+      "Sportdigital+",
+      "Sportdigital Fussball (MagentaSport)",
+      "Sportdigital Fussball (MagentaTV)",
+      "Sportdigital Fussball (via DAZN)",
+      "Sportdigital Fussball HD (Sky)"
+    ],
+    "groups": [
+      "other",
+      "dazn",
+      "sky"
+    ],
+    "sources": [
+      {
+        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-20",
+        "name": "fußballgucken.info – Tagesplan 2026-12-20"
+      },
+      {
+        "url": "https://fussballgucken.info/match/199826/eredivisie-niederlande/go-ahead-eagles-deventer-ajax-amsterdam",
+        "name": "Übertragungsdetails"
+      }
+    ],
+    "verifiedAt": "2026-12-12T23:02:59.717393+00:00"
+  },
+  {
+    "date": "2026-12-20",
+    "time": "17:00",
+    "competition": "Saudi Super Cup",
+    "country": "Saudi-Arabien",
+    "home": "Al-Nassr FC",
+    "away": "Al-Kholood",
+    "channels": [
+      "Sportdigital Fussball",
+      "Sportdigital Fussball 2",
+      "Sportdigital.de (Livestream)",
+      "Sportdigital+",
+      "Sportdigital Fussball (MagentaSport)",
+      "Sportdigital Fussball (MagentaTV)",
+      "Sportdigital Fussball (via DAZN)",
+      "Sportdigital Fussball HD (Sky)"
+    ],
+    "groups": [
+      "other",
+      "dazn",
+      "sky"
+    ],
+    "sources": [
+      {
+        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-20",
+        "name": "fußballgucken.info – Tagesplan 2026-12-20"
+      },
+      {
+        "url": "https://fussballgucken.info/match/199819/saudi-super-cup/al-nassr-fc-al-kholood",
+        "name": "Übertragungsdetails"
+      },
+      {
+        "url": "https://webook.com/en/page/saudi-super-cup-2026",
+        "name": "Offizieller Veranstalter/Verein: bestätigter Termin und Anstoß"
+      }
+    ],
+    "verifiedAt": "2026-12-12T23:03:08.444111+00:00"
+  },
+  {
+    "date": "2026-12-20",
+    "time": "17:15",
+    "competition": "Serie B (Italien)",
+    "country": "Italien",
+    "home": "FC Palermo",
+    "away": "ACD Virtus Entella",
+    "channels": [
+      "OneFootball"
+    ],
+    "groups": [
+      "other"
+    ],
+    "sources": [
+      {
+        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-20",
+        "name": "fußballgucken.info – Tagesplan 2026-12-20"
+      },
+      {
+        "url": "https://fussballgucken.info/match/199590/serie-b-italien/fc-palermo-acd-virtus-entella",
+        "name": "Übertragungsdetails"
+      }
+    ],
+    "verifiedAt": "2026-12-12T23:03:08.192115+00:00"
+  },
+  {
+    "date": "2026-12-20",
+    "time": "17:30",
+    "competition": "Bundesliga",
+    "country": "Deutschland",
+    "home": "1. FC Union Berlin",
+    "away": "1899 Hoffenheim",
+    "channels": [
+      "DAZN",
+      "Sky (CH)"
+    ],
+    "groups": [
+      "dazn",
+      "other"
+    ],
+    "sources": [
+      {
+        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-20",
+        "name": "fußballgucken.info – Tagesplan 2026-12-20"
+      },
+      {
+        "url": "https://fussballgucken.info/match/198308/bundesliga/1-fc-union-berlin-1899-hoffenheim",
+        "name": "Übertragungsdetails"
+      }
+    ],
+    "verifiedAt": "2026-12-12T23:03:08.188398+00:00"
+  },
+  {
+    "date": "2026-12-20",
+    "time": "17:30",
+    "competition": "Premier League (England)",
+    "country": "England",
+    "home": "FC Arsenal",
+    "away": "Manchester United",
+    "channels": [
+      "Sky (CH)",
+      "Sky Sport Premier League",
+      "WOW"
+    ],
+    "groups": [
+      "other",
+      "sky"
+    ],
+    "sources": [
+      {
+        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-19",
+        "name": "fußballgucken.info – Tagesplan 2026-12-19"
+      },
+      {
+        "url": "https://fussballgucken.info/match/193691/premier-league-england/fc-arsenal-manchester-united",
+        "name": "Übertragungsdetails"
+      },
+      {
+        "url": "https://help.arsenal.com/support/solutions/articles/101000594163-fixture-and-event-timings-for-local-residents",
+        "name": "Offizieller Veranstalter/Verein: bestätigter Termin und Anstoß"
+      },
+      {
+        "url": "https://www.wowtv.de/live-sport/premier-league",
+        "name": "WOW/Sky: konkrete Live-Übertragung und Sky Sport Premier League im Sendungsplan"
+      },
+      {
+        "url": "https://help.arsenal.com/support/solutions/articles/101000594163-fixture-and-event-timings-for-local-residents",
+        "name": "Premier League/Verein: bestätigter Termin und Anstoß (nach Europe/Berlin umgerechnet)"
+      }
+    ],
+    "verifiedAt": "2026-12-12T23:02:59.843479+00:00",
+    "channelLinks": {
+      "WOW": "https://www.wowtv.de/live-sport/premier-league"
+    }
+  },
+  {
+    "date": "2026-12-20",
+    "time": "17:30",
+    "competition": "Coupe de France",
+    "country": "Frankreich",
+    "home": "Riviera FC",
+    "away": "AS Monaco",
+    "channels": [
+      "Sportdigital1+",
+      "Sportdigital1+ (Livestream)",
+      "Sportdigital+",
+      "Sportdigital1+ HD (MagentaTV)",
+      "Sportdigital1+ HD (Sky)"
+    ],
+    "groups": [
+      "other",
+      "sky"
+    ],
+    "sources": [
+      {
+        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-20",
+        "name": "fußballgucken.info – Tagesplan 2026-12-20"
+      },
+      {
+        "url": "https://fussballgucken.info/match/200487/coupe-de-france/riviera-fc-as-monaco",
+        "name": "Übertragungsdetails"
+      }
+    ],
+    "verifiedAt": "2026-12-12T23:03:08.359839+00:00"
+  },
+  {
+    "date": "2026-12-20",
+    "time": "18:00",
+    "competition": "Serie A (Italien)",
+    "country": "Italien",
+    "home": "CFC Genua",
+    "away": "Udinese Calcio",
+    "channels": [
+      "DAZN"
+    ],
+    "groups": [
+      "dazn"
+    ],
+    "sources": [
+      {
+        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-20",
+        "name": "fußballgucken.info – Tagesplan 2026-12-20"
+      },
+      {
+        "url": "https://fussballgucken.info/match/199788/serie-a-italien/cfc-genua-udinese-calcio",
+        "name": "Übertragungsdetails"
+      }
+    ],
+    "verifiedAt": "2026-12-12T23:03:08.355871+00:00"
+  },
+  {
+    "date": "2026-12-20",
+    "time": "18:30",
+    "competition": "Frauen-Bundesliga",
+    "country": "Deutschland",
+    "home": "1. FSV Mainz 05 ♀",
+    "away": "Bayer Leverkusen ♀",
+    "channels": [
+      "MagentaSport",
+      "DAZN",
+      "OneFootball"
+    ],
+    "groups": [
+      "other",
+      "dazn"
+    ],
+    "sources": [
+      {
+        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-20",
+        "name": "fußballgucken.info – Tagesplan 2026-12-20"
+      },
+      {
+        "url": "https://fussballgucken.info/match/199094/frauen-bundesliga/1-fsv-mainz-05-frauen-bayer-leverkusen-frauen",
+        "name": "Übertragungsdetails"
+      }
+    ],
+    "verifiedAt": "2026-12-12T23:03:21.171359+00:00"
+  },
+  {
+    "date": "2026-12-20",
+    "time": "18:30",
+    "competition": "La Liga (Spanien)",
+    "country": "Spanien",
+    "home": "Deportivo Alaves",
+    "away": "Elche C.F.",
+    "channels": [
+      "DAZN"
+    ],
+    "groups": [
+      "dazn"
+    ],
+    "sources": [
+      {
+        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-20",
+        "name": "fußballgucken.info – Tagesplan 2026-12-20"
+      },
+      {
+        "url": "https://fussballgucken.info/match/200349/la-liga-spanien/deportivo-alaves-elche-c-f",
+        "name": "Übertragungsdetails"
+      }
+    ],
+    "verifiedAt": "2026-12-12T23:03:21.175018+00:00"
+  },
+  {
+    "date": "2026-12-20",
+    "time": "18:30",
+    "competition": "La Liga (Spanien)",
+    "country": "Spanien",
+    "home": "FC Getafe",
+    "away": "UD Levante",
+    "channels": [
+      "DAZN"
+    ],
+    "groups": [
+      "dazn"
+    ],
+    "sources": [
+      {
+        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-20",
+        "name": "fußballgucken.info – Tagesplan 2026-12-20"
+      },
+      {
+        "url": "https://fussballgucken.info/match/200354/la-liga-spanien/fc-getafe-ud-levante",
+        "name": "Übertragungsdetails"
+      }
+    ],
+    "verifiedAt": "2026-12-12T23:03:08.537218+00:00"
+  },
+  {
+    "date": "2026-12-20",
+    "time": "19:30",
+    "competition": "Bundesliga",
+    "country": "Deutschland",
+    "home": "FC Schalke 04",
+    "away": "Borussia Mönchengladbach",
+    "channels": [
+      "DAZN",
+      "Sky (CH)"
+    ],
+    "groups": [
+      "dazn",
+      "other"
+    ],
+    "sources": [
+      {
+        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-20",
+        "name": "fußballgucken.info – Tagesplan 2026-12-20"
+      },
+      {
+        "url": "https://fussballgucken.info/match/198309/bundesliga/fc-schalke-04-borussia-moenchengladbach",
+        "name": "Übertragungsdetails"
+      }
+    ],
+    "verifiedAt": "2026-12-12T23:03:20.955727+00:00"
+  },
+  {
+    "date": "2026-12-20",
+    "time": "19:30",
+    "competition": "3. Liga",
+    "country": "Deutschland",
+    "home": "Fortuna Düsseldorf",
+    "away": "Rot-Weiss Essen",
+    "channels": [
+      "MagentaSport",
+      "OneFootball"
+    ],
+    "groups": [
+      "other"
+    ],
+    "sources": [
+      {
+        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-20",
+        "name": "fußballgucken.info – Tagesplan 2026-12-20"
+      },
+      {
+        "url": "https://fussballgucken.info/match/199162/3-liga/fortuna-duesseldorf-rot-weiss-essen",
+        "name": "Übertragungsdetails"
+      }
+    ],
+    "verifiedAt": "2026-12-12T23:03:21.271983+00:00"
+  },
+  {
+    "date": "2026-12-20",
+    "time": "20:00",
+    "competition": "Eredivisie (Niederlande)",
+    "country": "Niederlande",
+    "home": "PSV Eindhoven",
+    "away": "PEC Zwolle",
+    "channels": [
+      "blue Sport (CH)",
+      "Sportdigital Fussball",
+      "Sportdigital.de (Livestream)",
+      "Sportdigital+",
+      "Sportdigital Fussball (MagentaSport)",
+      "Sportdigital Fussball (MagentaTV)",
+      "Sportdigital Fussball (via DAZN)",
+      "Sportdigital Fussball HD (Sky)"
+    ],
+    "groups": [
+      "other",
+      "dazn",
+      "sky"
+    ],
+    "sources": [
+      {
+        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-20",
+        "name": "fußballgucken.info – Tagesplan 2026-12-20"
+      },
+      {
+        "url": "https://fussballgucken.info/match/199828/eredivisie-niederlande/psv-eindhoven-pec-zwolle",
+        "name": "Übertragungsdetails"
+      }
+    ],
+    "verifiedAt": "2026-12-12T23:03:21.125731+00:00"
+  },
+  {
+    "date": "2026-12-20",
+    "time": "20:45",
+    "competition": "Serie A (Italien)",
+    "country": "Italien",
+    "home": "Atalanta Bergamo",
+    "away": "SSC Neapel",
+    "channels": [
+      "DAZN"
+    ],
+    "groups": [
+      "dazn"
+    ],
+    "sources": [
+      {
+        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-20",
+        "name": "fußballgucken.info – Tagesplan 2026-12-20"
+      },
+      {
+        "url": "https://fussballgucken.info/match/199785/serie-a-italien/atalanta-bergamo-ssc-neapel",
+        "name": "Übertragungsdetails"
+      }
+    ],
+    "verifiedAt": "2026-12-12T23:03:21.141638+00:00"
+  },
+  {
+    "date": "2026-12-20",
+    "time": "21:00",
+    "competition": "La Liga (Spanien)",
+    "country": "Spanien",
+    "home": "Deportivo La Coruña",
+    "away": "Real Madrid",
+    "channels": [
+      "DAZN"
+    ],
+    "groups": [
+      "dazn"
+    ],
+    "sources": [
+      {
+        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-20",
+        "name": "fußballgucken.info – Tagesplan 2026-12-20"
+      },
+      {
+        "url": "https://fussballgucken.info/match/200352/la-liga-spanien/deportivo-la-coruna-real-madrid",
+        "name": "Übertragungsdetails"
+      }
+    ],
+    "verifiedAt": "2026-12-12T23:03:37.450241+00:00"
+  },
+  {
+    "date": "2026-12-20",
+    "time": "21:00",
+    "competition": "Coupe de France",
+    "country": "Frankreich",
+    "home": "RC Lens",
+    "away": "US Reipertswiller",
+    "channels": [
+      "Sportdigital1+",
+      "Sportdigital1+ (Livestream)",
+      "Sportdigital+",
+      "Sportdigital1+ HD (MagentaTV)",
+      "Sportdigital1+ HD (Sky)"
+    ],
+    "groups": [
+      "other",
+      "sky"
+    ],
+    "sources": [
+      {
+        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-20",
+        "name": "fußballgucken.info – Tagesplan 2026-12-20"
+      },
+      {
+        "url": "https://fussballgucken.info/match/200486/coupe-de-france/rc-lens-us-reipertswiller",
+        "name": "Übertragungsdetails"
+      }
+    ],
+    "verifiedAt": "2026-12-12T23:03:37.474508+00:00"
   }
 ]
