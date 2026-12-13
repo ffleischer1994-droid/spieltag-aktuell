@@ -2193,6 +2193,25 @@ VERIFIED_ADDITIONAL_FIXTURES += [{'date': '2026-12-13',
                        'Abonnement'}],
   'channelLinks': {'Apple TV': 'https://tv.apple.com/de/sporting-event/vancouver-whitecaps-fc---new-england-revolution/umc.cse.64ubhyjt6dk5ffqapfhfetvn9?ctx_brand=tvs.sbd.7000'}}]
 
+# Exact EFL Friday selection confirmed by Sky, including German free video streams.
+VERIFIED_ADDITIONAL_FIXTURES += [{'date': '2026-12-18',
+  'time': '21:00',
+  'competition': 'EFL Championship (England)',
+  'country': 'England',
+  'home': 'West Bromwich Albion',
+  'away': 'Sheffield United',
+  'channels': ['Sky Sport Premier League', 'WOW', 'skysport.de', 'Sky Sport (YouTube)', 'Sky Sport App'],
+  'freeChannels': ['skysport.de', 'Sky Sport (YouTube)', 'Sky Sport App'],
+  'sources': [{'url': 'https://sport.sky.de/fussball/artikel/efl-live-auf-sky-sport-championship-league-one-league-two-kostenlos-im-stream/13569953/34174',
+               'name': 'Sky: bestätigter kostenloser Stream am 18. Dezember, Anstoß 21:00 Uhr, Sendestart '
+                       '20:55 Uhr'},
+              {'url': 'https://hospitality.wba.co.uk/selection/event/date?gtmStepTracking=true&lang=en&productId=10229260902524',
+               'name': 'West Bromwich Albion: offizieller Termin am 18. Dezember 2026, 20:00 Uhr britischer '
+                       'Zeit (21:00 Uhr Europe/Berlin)'}],
+  'channelLinks': {'skysport.de': 'https://sport.sky.de/fussball/artikel/efl-live-auf-sky-sport-championship-league-one-league-two-kostenlos-im-stream/13569953/34174',
+                   'Sky Sport App': 'https://sport.sky.de/fussball/artikel/efl-live-auf-sky-sport-championship-league-one-league-two-kostenlos-im-stream/13569953/34174',
+                   'Sky Sport (YouTube)': 'https://www.youtube.com/@SkySportDE/streams'}}]
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--today')
