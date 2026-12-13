@@ -63,4 +63,30 @@ class CoverageTests(unittest.TestCase):
   self.assertEqual(set(games[0]['channels']), {'Sportdigital1+', 'Sportdigital Fussball'})
   self.assertEqual(games[0]['channelLinks'], supplement['channelLinks'])
 
+
+ def test_removed_detail_requires_explicit_independent_verification(self):
+  date = '2026-12-13'
+  url = 'https://fussballgucken.info/match/199231/2-liga-oesterreich/fc-hertha-wels-skn-st-poelten'
+  day = BeautifulSoup('<h2 id="date-20261213"></h2><div class="item game"><div class="team-home">FC Hertha Wels</div><div class="team-guest">SKN St. Pölten</div><div class="meta-competition">2. Liga (Österreich)</div><div class="meta-time">10:30</div><a href="/match/199231/2-liga-oesterreich/fc-hertha-wels-skn-st-poelten">Details</a></div>', 'html.parser')
+  verified = refresh.VERIFIED_BROADCASTS[(date, url)]
+  for status, allowed in [(404, True), (404, False), (500, True)]:
+   with self.subTest(status=status, independently_verified=allowed):
+    response = refresh.requests.Response()
+    response.status_code = status
+    error = refresh.requests.HTTPError(response=response)
+    def fetch(source):
+     if source == url:
+      raise error
+     return day
+    with patch.object(refresh, 'fetch', side_effect=fetch), patch.object(refresh, 'VERIFIED_BROADCASTS', {(date, url): verified} if allowed else {}):
+     if status == 404 and allowed:
+      games = refresh.read_day(date)
+      self.assertEqual(len(games), 1)
+      self.assertEqual(games[0]['time'], '10:30')
+      self.assertEqual(games[0]['channels'], ['LAOLA1 (Livestream)', 'OneFootball'])
+      self.assertTrue(any(source['url'] == verified['url'] for source in games[0]['sources']))
+     else:
+      with self.assertRaises(refresh.requests.HTTPError):
+       refresh.read_day(date)
+
 if __name__=='__main__':unittest.main()

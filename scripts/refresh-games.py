@@ -1185,11 +1185,19 @@ def read_day(date):
         afcon_qualifier = competition == 'Afrika-Cup' and '2026-11-12' <= date <= '2026-11-17'
         if afcon_qualifier:
             competition = 'Afrika-Cup-Qualifikation'
-        detail = fetch(match_url)
+        researched = VERIFIED_BROADCASTS.get((date, match_url))
+        try:
+            detail = fetch(match_url)
+        except requests.HTTPError as exc:
+            # Only explicitly researched fixtures may survive a removed detail page.
+            if exc.response is None or exc.response.status_code != 404 or not (researched and researched.get('allowMissingDetail')):
+                raise
+            print(f'{date}: using independently verified video coverage for removed detail: {match_url}', flush=True)
+            detail = None
         expected_date = dt.date.fromisoformat(date).strftime('%d.%m.%Y')
-        if not detail.h1 or expected_date not in detail.h1.get_text(' ', strip=True):
+        if detail is not None and (not detail.h1 or expected_date not in detail.h1.get_text(' ', strip=True)):
             raise ValueError(f'{date}: wrong date on match detail: {match_url}')
-        coverage = detail.select('.list-coverage')
+        coverage = detail.select('.list-coverage') if detail is not None else []
         channels = list(dict.fromkeys(c for section in coverage for c in channels_from(section)))
         excluded = EXCLUDED_BROADCASTS.get((date, match_url), ())
         channels = [c for c in channels if c not in excluded]
@@ -2126,6 +2134,20 @@ VERIFIED_ADDITIONAL_FIXTURES += [{'date': '2026-12-19',
                'name': 'WOW/Sky: konkrete Live-Übertragung und Sky Sport Premier League im Sendungsplan'},
               {'url': 'https://www.premierleague.com/en/news/4756414/nottingham-forest-v-everton-rescheduled-due-to-efl-cup-tie',
                'name': 'Premier League/Verein: bestätigter Termin und Anstoß (nach Europe/Berlin umgerechnet)'}]}]
+
+# The source detail was removed; the current club preview and league confirm this video fixture.
+VERIFIED_BROADCASTS[('2026-12-13', 'https://fussballgucken.info/match/199231/2-liga-oesterreich/fc-hertha-wels-skn-st-poelten')] = {
+    'allowMissingDetail': True,
+    'channels': ['LAOLA1 (Livestream)', 'OneFootball'],
+    'url': 'https://www.fc-hertha.at/noch-einmal-alles-reinwerfen-fch-vor-skn/',
+    'name': 'FC Hertha Wels: 13. Dezember 2026, 10:30 Uhr, Livestream LAOLA1',
+    'additionalSources': [
+        {'url': 'https://www.bundesliga.at/de/spielbericht/saison-2026-2027/56917/vorbericht',
+         'name': 'Österreichische Bundesliga: bestätigte Partie, Uhrzeit und LAOLA1'},
+        {'url': 'https://fussballgucken.info/sender/laola1-livestream',
+         'name': 'Aktueller Senderplan: LAOLA1 und OneFootball für diese Partie'},
+    ],
+}
 
 def main():
     ap = argparse.ArgumentParser()
