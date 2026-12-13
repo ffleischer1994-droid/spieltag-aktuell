@@ -2149,6 +2149,50 @@ VERIFIED_BROADCASTS[('2026-12-13', 'https://fussballgucken.info/match/199231/2-l
     ],
 }
 
+# MLS and Apple TV Germany confirm these cross-midnight playoff broadcasts.
+VERIFIED_ADDITIONAL_FIXTURES += [{'date': '2026-12-13',
+  'time': '00:30',
+  'competition': 'Major League Soccer (MLS)',
+  'country': 'USA',
+  'home': 'New England Revolution',
+  'away': 'Charlotte FC',
+  'channels': ['Apple TV'],
+  'sources': [{'url': 'https://www.mlssoccer.com/news/audi-2026-mls-cup-playoffs-conference-final-matchups-schedule',
+               'name': 'MLS: bestätigte Playoff-Partie, Anstoßzeit (nach Europe/Berlin umgerechnet) und '
+                       'Apple TV'},
+              {'url': 'https://tv.apple.com/de/sporting-event/new-england-revolution---charlotte-fc/umc.cse.5daszus9ryen7mff54c6zpqy3?ctx_brand=tvs.sbd.7000',
+               'name': 'Apple TV Deutschland: bestätigte Videoübertragung dieser Partie im kostenpflichtigen '
+                       'Abonnement'}],
+  'channelLinks': {'Apple TV': 'https://tv.apple.com/de/sporting-event/new-england-revolution---charlotte-fc/umc.cse.5daszus9ryen7mff54c6zpqy3?ctx_brand=tvs.sbd.7000'}},
+ {'date': '2026-12-13',
+  'time': '03:00',
+  'competition': 'Major League Soccer (MLS)',
+  'country': 'USA',
+  'home': 'Vancouver Whitecaps',
+  'away': 'St. Louis City',
+  'channels': ['Apple TV'],
+  'sources': [{'url': 'https://www.mlssoccer.com/news/audi-2026-mls-cup-playoffs-conference-final-matchups-schedule',
+               'name': 'MLS: bestätigte Playoff-Partie, Anstoßzeit (nach Europe/Berlin umgerechnet) und '
+                       'Apple TV'},
+              {'url': 'https://tv.apple.com/de/sporting-event/vancouver-whitecaps-fc---st-louis-city-fc/umc.cse.2jz6b7jfrel4hexpkrud3djp6?ctx_brand=tvs.sbd.7000',
+               'name': 'Apple TV Deutschland: bestätigte Videoübertragung dieser Partie im kostenpflichtigen '
+                       'Abonnement'}],
+  'channelLinks': {'Apple TV': 'https://tv.apple.com/de/sporting-event/vancouver-whitecaps-fc---st-louis-city-fc/umc.cse.2jz6b7jfrel4hexpkrud3djp6?ctx_brand=tvs.sbd.7000'}},
+ {'date': '2026-12-19',
+  'time': '03:00',
+  'competition': 'Major League Soccer (MLS)',
+  'country': 'USA',
+  'home': 'Vancouver Whitecaps',
+  'away': 'New England Revolution',
+  'channels': ['Apple TV'],
+  'sources': [{'url': 'https://www.mlssoccer.com/news/vancouver-whitecaps-fc-to-host-the-new-england-revolution-in-2026-mls-cup-presented-by-audi',
+               'name': 'MLS: bestätigte Playoff-Partie, Anstoßzeit (nach Europe/Berlin umgerechnet) und '
+                       'Apple TV'},
+              {'url': 'https://tv.apple.com/de/sporting-event/vancouver-whitecaps-fc---new-england-revolution/umc.cse.64ubhyjt6dk5ffqapfhfetvn9?ctx_brand=tvs.sbd.7000',
+               'name': 'Apple TV Deutschland: bestätigte Videoübertragung dieser Partie im kostenpflichtigen '
+                       'Abonnement'}],
+  'channelLinks': {'Apple TV': 'https://tv.apple.com/de/sporting-event/vancouver-whitecaps-fc---new-england-revolution/umc.cse.64ubhyjt6dk5ffqapfhfetvn9?ctx_brand=tvs.sbd.7000'}}]
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--today')
