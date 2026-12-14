@@ -11539,10 +11539,14 @@
       "away": "Alemannia Aachen",
       "channels": [
         "MagentaSport",
-        "OneFootball"
+        "WDR Fernsehen",
+        "WDR",
+        "OneFootball",
+        "WDR Mediathek"
       ],
       "groups": [
-        "other"
+        "other",
+        "free"
       ],
       "sources": [
         {
@@ -11552,9 +11556,22 @@
         {
           "url": "https://fussballgucken.info/match/199163/3-liga/msv-duisburg-alemannia-aachen",
           "name": "Übertragungsdetails"
+        },
+        {
+          "url": "https://www.sportschau.de/fussball/bundesliga3/msv-duisburg-gegen-alemannia-aachen,livestream-3liga-duisburg-aachen-100.html",
+          "name": "Sportschau/WDR: bestätigter Livestream am 19.12.2026 um 14:00 Uhr"
+        },
+        {
+          "url": "https://www.ardmediathek.de/wdr/programm/2026-12-19",
+          "name": "WDR-Programm: Sport im Westen live ab 13:55 Uhr"
         }
       ],
-      "verifiedAt": "2026-12-14T10:45:53.240646+00:00"
+      "verifiedAt": "2026-12-14T12:01:42.129137+00:00",
+      "channelLinks": {
+        "WDR": "https://www.sportschau.de/fussball/bundesliga3/msv-duisburg-gegen-alemannia-aachen,livestream-3liga-duisburg-aachen-100.html",
+        "WDR Fernsehen": "https://www.sportschau.de/fussball/bundesliga3/msv-duisburg-gegen-alemannia-aachen,livestream-3liga-duisburg-aachen-100.html",
+        "WDR Mediathek": "https://www.sportschau.de/fussball/bundesliga3/msv-duisburg-gegen-alemannia-aachen,livestream-3liga-duisburg-aachen-100.html"
+      }
     },
     "dataUpdated": "2026-12-14"
   },
