@@ -1096,6 +1096,7 @@ def channels_from(element):
             label = 'WOW (AT)' if 'Austria' in label else 'WOW'
         if label.startswith('Sky (Schweiz)'): label = 'Sky (CH)'
         if label.startswith('Swisscom'): label = 'blue Sport (CH)'
+        if label == 'Canal+ (via Blue Sport)': label = 'Canal+ (via blue Sport, CH)'
         if label.startswith('DFB.TV') and not label.startswith('DFB.TV+'): label = 'DFB.TV'
         if label.casefold().replace("’", "'").startswith("l'équipe live foot"):
             label = "L'Équipe Live Foot (FR)"
