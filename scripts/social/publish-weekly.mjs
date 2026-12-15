@@ -15,7 +15,7 @@ const desired=mode==="weekend"?"Friday":"Monday",hour=mode==="free-tv"?17:mode==
 // Scheduled and successful broadcast-refresh backup triggers must both respect Berlin publishing hours.
 // The Friday recovery window runs until 22:00 to tolerate delayed GitHub cron delivery.
 const automatedTrigger=["schedule","workflow_run"].includes(process.env.GITHUB_EVENT_NAME);
-const publishEnd=mode==="weekend"?22:hour+2;
+const publishEnd=mode==="weekend"||mode==="free-tv"?22:hour+2;
 if(automatedTrigger&&!recovery&&(parts.weekday!==desired||Number(parts.hour)<hour||Number(parts.hour)>=publishEnd)){console.log("Outside Berlin publishing window: "+parts.weekday+" "+parts.hour+"h, expected "+desired+" "+hour+"-"+publishEnd+"h");process.exit(0)}
 const plus=(day,n)=>{let d=new Date(day+"T12:00:00Z");d.setUTCDate(d.getUTCDate()+n);return d.toISOString().slice(0,10)};
 // Always show Friday–Sunday for weekend posts, even when manually previewed earlier in the week.
