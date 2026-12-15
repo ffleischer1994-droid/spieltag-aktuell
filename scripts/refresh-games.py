@@ -1173,6 +1173,10 @@ def read_day(date):
             return None
         home_name = home.get_text(' ', strip=True)
         away_name = away.get_text(' ', strip=True)
+        # Official bracket roles describe the final without guessing either club.
+        if match_url == 'https://fussballgucken.info/match/200364/saudi-super-cup/n-n-n-n':
+            if home_name == 'N.N.': home_name = 'Sieger Halbfinale 1'
+            if away_name == 'N.N.': away_name = 'Sieger Halbfinale 2'
         if competition == 'ÖFB Frauen Bundesliga':
             competition = AUSTRIAN_WOMEN_COMPETITION
             home_name = AUSTRIAN_WOMEN_TEAM_NAMES.get(home_name, home_name)
@@ -2212,6 +2216,10 @@ VERIFIED_ADDITIONAL_FIXTURES += [{'date': '2026-12-18',
   'channelLinks': {'skysport.de': 'https://sport.sky.de/fussball/artikel/efl-live-auf-sky-sport-championship-league-one-league-two-kostenlos-im-stream/13569953/34174',
                    'Sky Sport App': 'https://sport.sky.de/fussball/artikel/efl-live-auf-sky-sport-championship-league-one-league-two-kostenlos-im-stream/13569953/34174',
                    'Sky Sport (YouTube)': 'https://www.youtube.com/@SkySportDE/streams'}}]
+
+# The organiser confirms 19:00 in Kuwait (17:00 Europe/Berlin), not FuGu's 16:00.
+VERIFIED_KICKOFFS['https://fussballgucken.info/match/200364/saudi-super-cup/n-n-n-n'] = (
+    '2026-12-23', '17:00', 'https://webook.com/en/page/saudi-super-cup-2026')
 
 def main():
     ap = argparse.ArgumentParser()

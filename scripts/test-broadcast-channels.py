@@ -10,6 +10,19 @@ spec=importlib.util.spec_from_file_location("refresh",Path(__file__).with_name("
 refresh=importlib.util.module_from_spec(spec);spec.loader.exec_module(refresh)
 
 class CoverageTests(unittest.TestCase):
+ def test_supercup_final_keeps_unknown_clubs_open_and_uses_official_time(self):
+  date = '2026-12-23'
+  path = '/match/200364/saudi-super-cup/n-n-n-n'
+  detail = BeautifulSoup('<h1>Saudi Super Cup 23.12.2026</h1><ul class="list-coverage"><a href="/sender/sportdigital">Sportdigital Fussball</a></ul>', 'html.parser')
+  for home, away in [('N.N.', 'N.N.'), ('Al-Qadsiah', 'Al-Nassr FC')]:
+   with self.subTest(home=home, away=away):
+    day = BeautifulSoup(f'<h2 id="date-20261223"></h2><div class="item game"><div class="team-home">{home}</div><div class="team-guest">{away}</div><div class="meta-competition">Saudi Super Cup</div><div class="meta-time">16:00</div><a href="{path}">Details</a></div>', 'html.parser')
+    with patch.object(refresh, 'fetch', side_effect=lambda url: detail if url.endswith(path) else day):
+     game, = refresh.read_day(date)
+    self.assertEqual(game['time'], '17:00')
+    self.assertEqual((game['home'], game['away']), ('Sieger Halbfinale 1', 'Sieger Halbfinale 2') if home == 'N.N.' else (home, away))
+    self.assertTrue(any(source['url'] == 'https://webook.com/en/page/saudi-super-cup-2026' for source in game['sources']))
+
  def test_heading_classifies_whole_radio_section(self):
   soup=BeautifulSoup('''<div class="box"><h3><i class="fg-icon-radio"></i>(Web-)Radio</h3><div class="coverage"><ul class="list-coverage"><li><a href="/sender/new">New club livestream</a></li></ul></div></div><div class="box"><h3>Internet (Livestream)</h3><ul class="list-coverage"><li><a href="/sender/leagues">Leagues</a></li></ul></div>''',"html.parser")
   channels=[c for section in soup.select('.list-coverage') for c in refresh.channels_from(section)]
