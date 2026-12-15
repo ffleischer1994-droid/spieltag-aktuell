@@ -1,7 +1,7 @@
 name: Instagram Weekly Carousels
 on:
   schedule:
-    - cron: "0,20,40 15-17 * * 1"
+    - cron: "7,27,47 15-20 * * 1"
     - cron: "0,20,40 10-11 * * 1"
     # Avoid GitHub Actions top-of-hour congestion and retry into the evening.
     - cron: "7,27,47 13-20 * * 5"
@@ -77,7 +77,7 @@ jobs:
             if [ "$MANUAL_DRY_RUN" = "true" ]; then echo "WEEKLY_DRY_RUN=1" >> "$GITHUB_ENV"; fi
           elif [ "$DAY" = "6" ] && [ "$HOUR" -ge 9 ] && [ "$HOUR" -lt 12 ]; then FORMAT="weekend"; MANUAL_RECOVER="true"
           elif [ "$DAY" = "1" ] && [ "$HOUR" -ge 12 ] && [ "$HOUR" -lt 14 ]; then FORMAT="women"
-          elif [ "$DAY" = "1" ] && [ "$HOUR" -ge 17 ] && [ "$HOUR" -lt 19 ]; then FORMAT="free-tv"
+          elif [ "$DAY" = "1" ] && [ "$HOUR" -ge 17 ] && [ "$HOUR" -lt 22 ]; then FORMAT="free-tv"
           elif [ "$DAY" = "5" ] && [ "$HOUR" -ge 15 ] && [ "$HOUR" -lt 22 ]; then FORMAT="weekend"
           else echo "::notice::Outside scheduled publication window (Berlin: $DATE $HOUR:00)"; echo "SKIP_WEEKLY=1" >> "$GITHUB_ENV"; exit 0; fi
           if [ "$MANUAL_REPOST" = "true" ] && [ "$MANUAL_FINAL" = "true" ]; then echo "::error::Choose only one repost type"; exit 1; fi
@@ -109,8 +109,8 @@ jobs:
           if [ "$MANUAL_DRY_RUN" != "true" ] && [ -f "$RECEIPT" ] && grep -q '"id"' "$RECEIPT"; then echo "::notice::Already published $FORMAT for $DATE; duplicate post blocked"; echo "SKIP_WEEKLY=1" >> "$GITHUB_ENV"; fi
           if [ "$FORMAT" = "weekend" ]; then COVER="social/weekly-assets/weekend-keyvisual (1).png"; elif [ "$FORMAT" = "women" ]; then COVER="social/weekly-assets/women-keyvisual.png"; else COVER="social/weekly-assets/free-tv-keyvisual.png"; fi
           if [ ! -f "$COVER" ]; then
-            echo "::warning::Approved cover missing; publication safely skipped"
-            echo "SKIP_WEEKLY=1" >> "$GITHUB_ENV"
+            echo "::error::Approved cover missing; publication blocked"
+            exit 1
           fi
       - name: Install Chromium
         if: env.SKIP_WEEKLY != '1'
