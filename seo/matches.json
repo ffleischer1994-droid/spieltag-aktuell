@@ -10561,7 +10561,7 @@
       "home": "1. FSV Mainz 05",
       "away": "1. FC Köln",
       "channels": [
-        "Sky Sport Bundesliga",
+        "Sky Sport Bundesliga 4",
         "DAZN",
         "Sky (CH)",
         "WOW",
@@ -10580,9 +10580,13 @@
         {
           "url": "https://fussballgucken.info/match/198307/bundesliga/1-fsv-mainz-05-1-fc-koeln",
           "name": "Übertragungsdetails"
+        },
+        {
+          "url": "https://www.wowtv.de/live-sport/bundesliga",
+          "name": "WOW: aktuelles Anbieterprogramm und Live-Streamingangebot"
         }
       ],
-      "verifiedAt": "2026-12-16T03:42:10.491932+00:00"
+      "verifiedAt": "2026-12-16T08:09:05.081900+00:00"
     },
     "dataUpdated": "2026-12-16"
   },
@@ -10597,6 +10601,9 @@
       "away": "Eintracht Frankfurt",
       "channels": [
         "Sky Sport Bundesliga",
+        "Sky Sport Bundesliga 1",
+        "Sky Sport Top Event",
+        "Sky Sport Bundesliga UHD",
         "DAZN",
         "Sky (CH)",
         "WOW",
@@ -10615,9 +10622,13 @@
         {
           "url": "https://fussballgucken.info/match/198304/bundesliga/bayer-leverkusen-eintracht-frankfurt",
           "name": "Übertragungsdetails"
+        },
+        {
+          "url": "https://www.wowtv.de/live-sport/bundesliga",
+          "name": "WOW: aktuelles Anbieterprogramm und Live-Streamingangebot"
         }
       ],
-      "verifiedAt": "2026-12-16T03:42:10.804411+00:00"
+      "verifiedAt": "2026-12-16T08:09:05.097058+00:00"
     },
     "dataUpdated": "2026-12-16"
   },
@@ -10631,7 +10642,7 @@
       "home": "FC Augsburg",
       "away": "SC Paderborn 07",
       "channels": [
-        "Sky Sport Bundesliga",
+        "Sky Sport Bundesliga 2",
         "DAZN",
         "Sky (CH)",
         "WOW",
@@ -10650,9 +10661,13 @@
         {
           "url": "https://fussballgucken.info/match/198306/bundesliga/fc-augsburg-sc-paderborn-07",
           "name": "Übertragungsdetails"
+        },
+        {
+          "url": "https://www.wowtv.de/live-sport/bundesliga",
+          "name": "WOW: aktuelles Anbieterprogramm und Live-Streamingangebot"
         }
       ],
-      "verifiedAt": "2026-12-16T03:42:10.810946+00:00"
+      "verifiedAt": "2026-12-16T08:09:05.038213+00:00"
     },
     "dataUpdated": "2026-12-16"
   },
@@ -10666,7 +10681,7 @@
       "home": "SV Elversberg",
       "away": "Hamburger SV",
       "channels": [
-        "Sky Sport Bundesliga",
+        "Sky Sport Bundesliga 3",
         "DAZN",
         "Sky (CH)",
         "WOW",
@@ -10685,9 +10700,13 @@
         {
           "url": "https://fussballgucken.info/match/198310/bundesliga/sv-elversberg-hamburger-sv",
           "name": "Übertragungsdetails"
+        },
+        {
+          "url": "https://www.wowtv.de/live-sport/bundesliga",
+          "name": "WOW: aktuelles Anbieterprogramm und Live-Streamingangebot"
         }
       ],
-      "verifiedAt": "2026-12-16T03:42:10.331685+00:00"
+      "verifiedAt": "2026-12-16T08:09:05.041930+00:00"
     },
     "dataUpdated": "2026-12-16"
   },
@@ -10703,7 +10722,6 @@
       "channels": [
         "Canal+ (via blue Sport, CH)",
         "Sky (CH)",
-        "Sky Sport Premier League",
         "WOW"
       ],
       "groups": [
@@ -10728,11 +10746,19 @@
           "name": "Premier League/Verein: bestätigter Termin und Anstoß (nach Europe/Berlin umgerechnet)"
         },
         {
+          "url": "https://sport.sky.de/fussball/artikel/premier-league-heute-live-9-spieltag-auf-sky-sport/12543485/34174",
+          "name": "Sky: exakter Livekanal; Bournemouth und Brighton auf Premier League nur zeitversetzt"
+        },
+        {
           "url": "https://www.blueplus.ch/de/sport",
           "name": "blue Sport: Premier League via Canal+ mit französischem Kommentar in der Schweiz"
+        },
+        {
+          "url": "https://www.wowtv.de/live-sport/premier-league",
+          "name": "WOW: aktuelles Anbieterprogramm und Live-Streamingangebot"
         }
       ],
-      "verifiedAt": "2026-12-16T03:42:10.927032+00:00",
+      "verifiedAt": "2026-12-16T08:09:05.146657+00:00",
       "channelLinks": {
         "WOW": "https://www.wowtv.de/live-sport/premier-league",
         "Canal+ (via blue Sport, CH)": "https://www.blueplus.ch/de/sport"
@@ -10751,9 +10777,11 @@
       "away": "Newcastle United",
       "channels": [
         "Canal+ (via blue Sport, CH)",
-        "Sky (CH)",
+        "Sky Sport Austria 2 (AT)",
         "Sky Sport Premier League",
-        "WOW"
+        "Sky (CH)",
+        "WOW",
+        "WOW (AT)"
       ],
       "groups": [
         "other",
@@ -10787,9 +10815,13 @@
         {
           "url": "https://www.blueplus.ch/de/sport",
           "name": "blue Sport: Premier League via Canal+ mit französischem Kommentar in der Schweiz"
+        },
+        {
+          "url": "https://www.wowtv.de/live-sport/premier-league",
+          "name": "WOW: aktuelles Anbieterprogramm und Live-Streamingangebot"
         }
       ],
-      "verifiedAt": "2026-12-16T03:42:08.696914+00:00",
+      "verifiedAt": "2026-12-16T08:09:04.780429+00:00",
       "channelLinks": {
         "WOW": "https://www.wowtv.de/live-sport/premier-league",
         "Canal+ (via blue Sport, CH)": "https://www.blueplus.ch/de/sport"
@@ -10808,9 +10840,11 @@
       "away": "Tottenham Hotspur",
       "channels": [
         "Canal+ (via blue Sport, CH)",
-        "Sky (CH)",
+        "Sky Sport Austria 2 (AT)",
         "Sky Sport Premier League",
-        "WOW"
+        "Sky (CH)",
+        "WOW",
+        "WOW (AT)"
       ],
       "groups": [
         "other",
@@ -10844,9 +10878,13 @@
         {
           "url": "https://www.blueplus.ch/de/sport",
           "name": "blue Sport: Premier League via Canal+ mit französischem Kommentar in der Schweiz"
+        },
+        {
+          "url": "https://www.wowtv.de/live-sport/premier-league",
+          "name": "WOW: aktuelles Anbieterprogramm und Live-Streamingangebot"
         }
       ],
-      "verifiedAt": "2026-12-16T03:42:12.058247+00:00",
+      "verifiedAt": "2026-12-16T08:09:05.396435+00:00",
       "channelLinks": {
         "WOW": "https://www.wowtv.de/live-sport/premier-league",
         "Canal+ (via blue Sport, CH)": "https://www.blueplus.ch/de/sport"
@@ -10865,9 +10903,10 @@
       "away": "FC Fulham",
       "channels": [
         "Canal+ (via blue Sport, CH)",
+        "Sky Sport Mix",
         "Sky (CH)",
-        "Sky Sport Premier League",
-        "WOW"
+        "WOW",
+        "WOW (AT)"
       ],
       "groups": [
         "other",
@@ -10891,11 +10930,19 @@
           "name": "Premier League/Verein: bestätigter Termin und Anstoß (nach Europe/Berlin umgerechnet)"
         },
         {
+          "url": "https://sport.sky.de/fussball/artikel/premier-league-heute-live-9-spieltag-auf-sky-sport/12543485/34174",
+          "name": "Sky: exakter Livekanal; Bournemouth und Brighton auf Premier League nur zeitversetzt"
+        },
+        {
           "url": "https://www.blueplus.ch/de/sport",
           "name": "blue Sport: Premier League via Canal+ mit französischem Kommentar in der Schweiz"
+        },
+        {
+          "url": "https://www.wowtv.de/live-sport/premier-league",
+          "name": "WOW: aktuelles Anbieterprogramm und Live-Streamingangebot"
         }
       ],
-      "verifiedAt": "2026-12-16T03:42:10.902729+00:00",
+      "verifiedAt": "2026-12-16T08:09:05.168865+00:00",
       "channelLinks": {
         "WOW": "https://www.wowtv.de/live-sport/premier-league",
         "Canal+ (via blue Sport, CH)": "https://www.blueplus.ch/de/sport"
@@ -10914,18 +10961,20 @@
       "away": "Hull City AFC",
       "channels": [
         "Canal+ (via blue Sport, CH)",
+        "Sky Sport Austria 2 (AT)",
+        "Sky Sport Premier League",
         "RTL+",
         "Sky (CH)",
+        "WOW",
+        "WOW (AT)",
         "RTL+ (MagentaTV)",
         "RTL+ (Prime Video)",
-        "RTL+ (Sky Q)",
-        "Sky Sport Premier League",
-        "WOW"
+        "RTL+ (Sky Q)"
       ],
       "groups": [
         "other",
-        "prime",
-        "sky"
+        "sky",
+        "prime"
       ],
       "sources": [
         {
@@ -10947,9 +10996,13 @@
         {
           "url": "https://www.blueplus.ch/de/sport",
           "name": "blue Sport: Premier League via Canal+ mit französischem Kommentar in der Schweiz"
+        },
+        {
+          "url": "https://www.wowtv.de/live-sport/premier-league",
+          "name": "WOW: aktuelles Anbieterprogramm und Live-Streamingangebot"
         }
       ],
-      "verifiedAt": "2026-12-16T03:42:10.756099+00:00",
+      "verifiedAt": "2026-12-16T08:09:05.096090+00:00",
       "channelLinks": {
         "WOW": "https://www.wowtv.de/live-sport/premier-league",
         "Canal+ (via blue Sport, CH)": "https://www.blueplus.ch/de/sport"
@@ -12470,9 +12523,10 @@
       "away": "Crystal Palace",
       "channels": [
         "Canal+ (via blue Sport, CH)",
+        "Sky Sport 7",
         "Sky (CH)",
-        "Sky Sport Premier League",
-        "WOW"
+        "WOW",
+        "WOW (AT)"
       ],
       "groups": [
         "other",
@@ -12500,6 +12554,10 @@
           "name": "Premier League/Verein: bestätigter Termin und Anstoß (nach Europe/Berlin umgerechnet)"
         },
         {
+          "url": "https://sport.sky.de/fussball/artikel/premier-league-heute-live-9-spieltag-auf-sky-sport/12543485/34174",
+          "name": "Sky: exakter Livekanal; Bournemouth und Brighton auf Premier League nur zeitversetzt"
+        },
+        {
           "url": "https://fussballgucken.info/fussball-heute?date=2026-12-19",
           "name": "fußballgucken.info – Tagesplan 2026-12-19"
         },
@@ -12510,9 +12568,13 @@
         {
           "url": "https://www.blueplus.ch/de/sport",
           "name": "blue Sport: Premier League via Canal+ mit französischem Kommentar in der Schweiz"
+        },
+        {
+          "url": "https://www.wowtv.de/live-sport/premier-league",
+          "name": "WOW: aktuelles Anbieterprogramm und Live-Streamingangebot"
         }
       ],
-      "verifiedAt": "2026-12-16T03:42:12.596729+00:00",
+      "verifiedAt": "2026-12-16T08:09:05.588885+00:00",
       "channelLinks": {
         "WOW": "https://www.wowtv.de/live-sport/premier-league",
         "Canal+ (via blue Sport, CH)": "https://www.blueplus.ch/de/sport"
@@ -12532,8 +12594,8 @@
       "channels": [
         "Canal+ (via blue Sport, CH)",
         "Sky (CH)",
-        "Sky Sport Premier League",
-        "WOW"
+        "WOW",
+        "WOW (AT)"
       ],
       "groups": [
         "other",
@@ -12561,6 +12623,10 @@
           "name": "Premier League/Verein: bestätigter Termin und Anstoß (nach Europe/Berlin umgerechnet)"
         },
         {
+          "url": "https://sport.sky.de/fussball/artikel/premier-league-heute-live-9-spieltag-auf-sky-sport/12543485/34174",
+          "name": "Sky: exakter Livekanal; Bournemouth und Brighton auf Premier League nur zeitversetzt"
+        },
+        {
           "url": "https://fussballgucken.info/fussball-heute?date=2026-12-19",
           "name": "fußballgucken.info – Tagesplan 2026-12-19"
         },
@@ -12571,9 +12637,13 @@
         {
           "url": "https://www.blueplus.ch/de/sport",
           "name": "blue Sport: Premier League via Canal+ mit französischem Kommentar in der Schweiz"
+        },
+        {
+          "url": "https://www.wowtv.de/live-sport/premier-league",
+          "name": "WOW: aktuelles Anbieterprogramm und Live-Streamingangebot"
         }
       ],
-      "verifiedAt": "2026-12-16T03:42:12.732356+00:00",
+      "verifiedAt": "2026-12-16T08:09:05.565783+00:00",
       "channelLinks": {
         "WOW": "https://www.wowtv.de/live-sport/premier-league",
         "Canal+ (via blue Sport, CH)": "https://www.blueplus.ch/de/sport"
@@ -12621,9 +12691,11 @@
       "away": "FC Everton",
       "channels": [
         "Canal+ (via blue Sport, CH)",
+        "Sky Sport 6",
+        "Sky Sport Austria 1 (AT)",
         "Sky (CH)",
-        "Sky Sport Premier League",
-        "WOW"
+        "WOW",
+        "WOW (AT)"
       ],
       "groups": [
         "other",
@@ -12651,6 +12723,10 @@
           "name": "Premier League/Verein: bestätigter Termin und Anstoß (nach Europe/Berlin umgerechnet)"
         },
         {
+          "url": "https://sport.sky.de/fussball/artikel/premier-league-heute-live-9-spieltag-auf-sky-sport/12543485/34174",
+          "name": "Sky: exakter Livekanal; Bournemouth und Brighton auf Premier League nur zeitversetzt"
+        },
+        {
           "url": "https://fussballgucken.info/fussball-heute?date=2026-12-19",
           "name": "fußballgucken.info – Tagesplan 2026-12-19"
         },
@@ -12661,9 +12737,13 @@
         {
           "url": "https://www.blueplus.ch/de/sport",
           "name": "blue Sport: Premier League via Canal+ mit französischem Kommentar in der Schweiz"
+        },
+        {
+          "url": "https://www.wowtv.de/live-sport/premier-league",
+          "name": "WOW: aktuelles Anbieterprogramm und Live-Streamingangebot"
         }
       ],
-      "verifiedAt": "2026-12-16T03:42:12.711172+00:00",
+      "verifiedAt": "2026-12-16T08:09:05.557504+00:00",
       "channelLinks": {
         "WOW": "https://www.wowtv.de/live-sport/premier-league",
         "Canal+ (via blue Sport, CH)": "https://www.blueplus.ch/de/sport"
@@ -13127,9 +13207,14 @@
       "away": "Manchester United",
       "channels": [
         "Canal+ (via blue Sport, CH)",
-        "Sky (CH)",
+        "Sky Sport Austria 1 (AT)",
         "Sky Sport Premier League",
-        "WOW"
+        "Sky Sport Top Event",
+        "Sky Sport UHD",
+        "Sky (CH)",
+        "WOW",
+        "WOW (AT)",
+        "Sky Sport UHD (Sky Q)"
       ],
       "groups": [
         "other",
@@ -13167,9 +13252,13 @@
         {
           "url": "https://www.blueplus.ch/de/sport",
           "name": "blue Sport: Premier League via Canal+ mit französischem Kommentar in der Schweiz"
+        },
+        {
+          "url": "https://www.wowtv.de/live-sport/premier-league",
+          "name": "WOW: aktuelles Anbieterprogramm und Live-Streamingangebot"
         }
       ],
-      "verifiedAt": "2026-12-16T03:42:14.536418+00:00",
+      "verifiedAt": "2026-12-16T08:09:05.874671+00:00",
       "channelLinks": {
         "WOW": "https://www.wowtv.de/live-sport/premier-league",
         "Canal+ (via blue Sport, CH)": "https://www.blueplus.ch/de/sport"
@@ -13843,9 +13932,14 @@
       "away": "Aston Villa",
       "channels": [
         "Canal+ (via blue Sport, CH)",
-        "Sky (CH)",
+        "Sky Sport Austria 1 (AT)",
         "Sky Sport Premier League",
-        "WOW"
+        "Sky Sport Top Event",
+        "Sky Sport UHD",
+        "Sky (CH)",
+        "WOW",
+        "WOW (AT)",
+        "Sky Sport UHD (Sky Q)"
       ],
       "groups": [
         "other",
@@ -13879,9 +13973,13 @@
         {
           "url": "https://www.blueplus.ch/de/sport",
           "name": "blue Sport: Premier League via Canal+ mit französischem Kommentar in der Schweiz"
+        },
+        {
+          "url": "https://www.wowtv.de/live-sport/premier-league",
+          "name": "WOW: aktuelles Anbieterprogramm und Live-Streamingangebot"
         }
       ],
-      "verifiedAt": "2026-12-16T03:42:14.622080+00:00",
+      "verifiedAt": "2026-12-16T08:09:06.120128+00:00",
       "channelLinks": {
         "WOW": "https://www.wowtv.de/live-sport/premier-league",
         "Canal+ (via blue Sport, CH)": "https://www.blueplus.ch/de/sport"
