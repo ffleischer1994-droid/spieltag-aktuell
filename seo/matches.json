@@ -1500,45 +1500,6 @@
     },
     "dataUpdated": "2026-12-10"
   },
-  "2026-12-09|FC Arsenal (U19)|Real Madrid (U19)": {
-    "path": "spiel/fc-arsenal-u19-real-madrid-u19-2026-12-09",
-    "game": {
-      "date": "2026-12-09",
-      "time": "14:00",
-      "competition": "UEFA Youth League",
-      "country": "International",
-      "home": "FC Arsenal (U19)",
-      "away": "Real Madrid (U19)",
-      "channels": [
-        "Sky Sport Austria 1 (AT)",
-        "UEFA.tv",
-        "WOW (AT)"
-      ],
-      "groups": [
-        "other"
-      ],
-      "sources": [
-        {
-          "url": "https://fussballgucken.info/fussball-heute?date=2026-12-09",
-          "name": "fußballgucken.info – Tagesplan 2026-12-09"
-        },
-        {
-          "url": "https://fussballgucken.info/match/200163/uefa-youth-league/fc-arsenal-u19-real-madrid-u19",
-          "name": "Übertragungsdetails"
-        },
-        {
-          "url": "https://www.uefa.tv/section/home",
-          "name": "UEFA.tv: bestätigter Live-Sendeplan, Uhrzeiten Europe/Berlin"
-        },
-        {
-          "url": "https://www.tvinfo.de/tv-programm/sky-sport-austria/09.12.2026",
-          "name": "TV-Programm: Sky Sport Austria 1, einzelne Youth-League-Übertragung bestätigt"
-        }
-      ],
-      "verifiedAt": "2026-12-09T11:13:02.250869+00:00"
-    },
-    "dataUpdated": "2026-12-09"
-  },
   "2026-12-09|PSV Eindhoven (U19)|Atletico Madrid (U19)": {
     "path": "spiel/psv-eindhoven-u19-atletico-madrid-u19-2026-12-09",
     "game": {
@@ -9900,39 +9861,6 @@
         "free"
       ],
       "verifiedAt": "2026-12-16T15:21:10.615589+00:00"
-    },
-    "dataUpdated": "2026-12-16"
-  },
-  "2026-12-19|FC Einheit Wernigerode|VfB Germania Halberstadt": {
-    "path": "spiel/fc-einheit-wernigerode-vfb-germania-halberstadt-2026-12-19",
-    "game": {
-      "date": "2026-12-19",
-      "time": "13:00",
-      "competition": "NOFV-Oberliga Süd",
-      "country": "Deutschland",
-      "home": "FC Einheit Wernigerode",
-      "away": "VfB Germania Halberstadt",
-      "channels": [
-        "Mediengruppe Mitteldeutschland"
-      ],
-      "channelLinks": {
-        "Mediengruppe Mitteldeutschland": "https://mediathek.mediengruppe-mitteldeutschland.de/event/85824/fc-einheit-wernigerode-vfb-germania-halberstadt"
-      },
-      "sources": [
-        {
-          "url": "https://mediathek.mediengruppe-mitteldeutschland.de/event/85824/fc-einheit-wernigerode-vfb-germania-halberstadt",
-          "name": "Mediengruppe Mitteldeutschland: bestätigter Kamera-Livestream; Anstoß nach angekündigtem Vorlauf"
-        },
-        {
-          "url": "https://www.fussball.de/mannschaft/fc-einheit-wernigerode-fc-einheit-wernigerode-sachsen-anhalt/-/saison/2627/team-id/011MICMVNG000000VTVG0001VTR8C1K7",
-          "name": "Offizieller Spielplan: 19. Dezember 2026, 13 Uhr"
-        }
-      ],
-      "groups": [
-        "other",
-        "free"
-      ],
-      "verifiedAt": "2026-12-16T15:21:10.615556+00:00"
     },
     "dataUpdated": "2026-12-16"
   },
