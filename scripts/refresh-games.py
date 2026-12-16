@@ -2279,6 +2279,23 @@ def main():
     rows.sort(key=lambda g:(g['date'],g['time'],g['home'],g['away']))
     keys = [(g['date'],g['time'],g['home'],g['away']) for g in rows]
     if len(keys) != len(set(keys)): raise ValueError('Duplicate source fixtures')
+    # Exact live channels from Sky's round-16 guide; PL also carries delayed replays.
+    linear_channels = {
+        ('2026-12-19', 'Leeds United'): 'Sky Sport Mix',
+        ('2026-12-20', 'Nottingham Forest'): 'Sky Sport 6',
+        ('2026-12-20', 'AFC Sunderland'): 'Sky Sport 7',
+        ('2026-12-19', 'AFC Bournemouth'): None,
+        ('2026-12-20', 'Brighton and Hove Albion'): None,
+    }
+    for g in rows:
+        key = (g['date'], g['home'])
+        if g['competition'] == 'Premier League (England)' and key in linear_channels:
+            g['channels'] = [c for c in g['channels'] if c != 'Sky Sport Premier League']
+            channel = linear_channels[key]
+            if channel and channel not in g['channels']: g['channels'].append(channel)
+            g['groups'] = groups_for(g['channels'])
+            g['sources'].append({'url': 'https://sport.sky.de/fussball/artikel/premier-league-heute-live-9-spieltag-auf-sky-sport/12543485/34174',
+                                 'name': 'Sky: exakter Livekanal; Bournemouth und Brighton auf Premier League nur zeitversetzt'})
     target = ROOT / 'games.json'
     # Keep researched supplemental evidence for otherwise identical fixtures.
     old = {(g['date'],g['home'],g['away']):g for g in json.loads(target.read_text())}
