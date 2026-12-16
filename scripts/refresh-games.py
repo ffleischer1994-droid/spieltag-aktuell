@@ -1853,21 +1853,9 @@ VERIFIED_ADDITIONAL_FIXTURES += [{'date': '2026-12-16',
                'name': 'Sky Schweiz: bestätigter Live-Event Liverpool gegen Bournemouth'}]}]
 
 # Official club streams and camera coverage missing from the source schedules.
+# Wernigerode–Halberstadt: provider withdrew event 85824 (404, 16 December).
+# The fixture remains scheduled; no alternative video broadcast is confirmed.
 VERIFIED_ADDITIONAL_FIXTURES += [{'date': '2026-12-19',
-  'time': '13:00',
-  'competition': 'NOFV-Oberliga Süd',
-  'country': 'Deutschland',
-  'home': 'FC Einheit Wernigerode',
-  'away': 'VfB Germania Halberstadt',
-  'channels': ['Mediengruppe Mitteldeutschland'],
-  'channelLinks': {'Mediengruppe Mitteldeutschland': 'https://mediathek.mediengruppe-mitteldeutschland.de/event/85824/fc-einheit-wernigerode-vfb-germania-halberstadt'},
-  'sources': [{'url': 'https://mediathek.mediengruppe-mitteldeutschland.de/event/85824/fc-einheit-wernigerode-vfb-germania-halberstadt',
-               'name': 'Mediengruppe Mitteldeutschland: bestätigter Kamera-Livestream; Anstoß nach '
-                       'angekündigtem Vorlauf'},
-              {'url': 'https://www.fussball.de/mannschaft/fc-einheit-wernigerode-fc-einheit-wernigerode-sachsen-anhalt/-/saison/2627/team-id/011MICMVNG000000VTVG0001VTR8C1K7',
-               'name': 'Offizieller Spielplan: 19. Dezember 2026, 13 Uhr'}],
-  'freeChannels': ['Mediengruppe Mitteldeutschland']},
- {'date': '2026-12-19',
   'time': '13:00',
   'competition': 'NOFV-Oberliga Nord',
   'country': 'Deutschland',
