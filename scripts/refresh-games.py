@@ -2209,6 +2209,18 @@ VERIFIED_ADDITIONAL_FIXTURES += [{'date': '2026-12-18',
 VERIFIED_KICKOFFS['https://fussballgucken.info/match/200364/saudi-super-cup/n-n-n-n'] = (
     '2026-12-23', '17:00', 'https://webook.com/en/page/saudi-super-cup-2026')
 
+
+# CAF's match centre gives UTC fixtures; three new FuGu listings still use
+# provisional Friday/17:00 slots. Keep the confirmed Berlin dates on refresh.
+VERIFIED_KICKOFFS.update({
+    'https://fussballgucken.info/match/200680/caf-champions-league/club-africain-mc-alger': (
+        '2026-12-19', '17:00', 'https://www.cafonline.com/en/caf-champions-league/'),
+    'https://fussballgucken.info/match/200686/caf-champions-league/esperance-tunis-petro-atletico-de-luanda': (
+        '2026-12-18', '20:00', 'https://www.cafonline.com/en/caf-champions-league/'),
+    'https://fussballgucken.info/match/200687/caf-champions-league/mas-fes-horoya-ac': (
+        '2026-12-19', '20:00', 'https://www.cafonline.com/en/caf-champions-league/'),
+})
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--today')
