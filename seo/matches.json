@@ -8203,6 +8203,7 @@
       "away": "VfL Osnabrück",
       "channels": [
         "Sky Sport Bundesliga 2",
+        "Sky Sport Bundesliga 3",
         "Sky Sport Top Event",
         "Sky (CH)",
         "WOW",
@@ -8221,9 +8222,16 @@
         {
           "url": "https://fussballgucken.info/match/198505/2-bundesliga/1-fc-nuernberg-vfl-osnabrueck",
           "name": "Übertragungsdetails"
+        },
+        {
+          "url": "https://www.wowtv.de/live-sport/2bundesliga",
+          "name": "WOW: bestätigter Einzelspielkanal am 18. Dezember"
         }
       ],
-      "verifiedAt": "2026-12-17T05:45:40.461235+00:00"
+      "verifiedAt": "2026-12-17T12:00:50.705944+00:00",
+      "channelLinks": {
+        "Sky Sport Bundesliga 3": "https://www.wowtv.de/live-sport/2bundesliga"
+      }
     },
     "dataUpdated": "2026-12-17"
   },
@@ -8270,6 +8278,7 @@
       "away": "Holstein Kiel",
       "channels": [
         "Sky Sport Bundesliga 2",
+        "Sky Sport Bundesliga 4",
         "Sky Sport Top Event",
         "Sky (CH)",
         "WOW",
@@ -8288,9 +8297,16 @@
         {
           "url": "https://fussballgucken.info/match/198508/2-bundesliga/energie-cottbus-holstein-kiel",
           "name": "Übertragungsdetails"
+        },
+        {
+          "url": "https://www.wowtv.de/live-sport/2bundesliga",
+          "name": "WOW: bestätigter Einzelspielkanal am 18. Dezember"
         }
       ],
-      "verifiedAt": "2026-12-17T05:45:40.518574+00:00"
+      "verifiedAt": "2026-12-17T12:00:50.518385+00:00",
+      "channelLinks": {
+        "Sky Sport Bundesliga 4": "https://www.wowtv.de/live-sport/2bundesliga"
+      }
     },
     "dataUpdated": "2026-12-17"
   },
