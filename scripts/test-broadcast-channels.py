@@ -10,6 +10,30 @@ spec=importlib.util.spec_from_file_location("refresh",Path(__file__).with_name("
 refresh=importlib.util.module_from_spec(spec);spec.loader.exec_module(refresh)
 
 class CoverageTests(unittest.TestCase):
+ def test_empty_day_requires_researched_date_and_valid_live_week(self):
+  valid = '<a class="active" href="/fussball-alle-termine?date=2026-12-25#carousel">25.12. - 31.12.</a><div id="matchtable"><div id="date-20261226"></div></div>'
+  cases = [
+   ('2026-12-25', 404, valid, True),
+   ('2026-12-24', 404, valid, False),
+   ('2026-12-25', 500, valid, False),
+   ('2026-12-25', 404, valid.replace('date-20261226', 'date-20261225'), False),
+   ('2026-12-25', 404, valid.replace('class="active"', ''), False),
+   ('2026-12-25', 404, valid.replace('date-20261226', 'date-20270102'), False),
+  ]
+  for date, status, markup, allowed in cases:
+   with self.subTest(date=date, status=status, markup=markup):
+    response = refresh.requests.Response(); response.status_code = status
+    error = refresh.requests.HTTPError(response=response)
+    def fetch(url):
+     if '/fussball-heute?' in url: raise error
+     return BeautifulSoup(markup, 'html.parser')
+    with patch.object(refresh, 'fetch', side_effect=fetch):
+     if allowed:
+      self.assertEqual(refresh.read_day(date), [])
+     else:
+      with self.assertRaises((refresh.requests.HTTPError, ValueError)):
+       refresh.read_day(date)
+
  def test_supercup_final_keeps_unknown_clubs_open_and_uses_official_time(self):
   date = '2026-12-23'
   path = '/match/200364/saudi-super-cup/n-n-n-n'

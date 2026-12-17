@@ -4,6 +4,7 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 ROOT=Path(__file__).resolve().parent.parent
+VERIFIED_EMPTY_DAYS=json.loads((ROOT/"scripts/verified-empty-days.json").read_text())
 AUDIO_RX=re.compile('|'.join(json.loads((ROOT/'scripts/broadcast-audio.json').read_text())),re.I)
 ALLOWED_GROUPS={"free","dazn","sky","prime","other"}
 PRIORITY_RX=re.compile(r"Bundesliga|2\. Bundesliga|3\. Liga|DFB-Pokal|Champions League|Europa League|Conference League|Nations League|Deutschland",re.I)
@@ -115,7 +116,7 @@ def main():
 
     window=[g for g in data if today.isoformat()<=g.get("date","")<=end.isoformat()]
     today_rows=[g for g in window if g.get("date")==today.isoformat()]
-    if not today_rows:
+    if not today_rows and today.isoformat() not in VERIFIED_EMPTY_DAYS:
         errors.append(f"Keine Spiele für heute ({today.isoformat()}) im 7-Tage-Datenfenster")
 
     # An empty future weekend is a strong signal that the editorial dataset
@@ -126,7 +127,7 @@ def main():
         for i in range(8)
         if (today+dt.timedelta(days=i)).weekday() >= 5
     ]
-    missing_weekend=[d for d in weekend_dates if d not in covered_dates]
+    missing_weekend=[d for d in weekend_dates if d not in covered_dates and d not in VERIFIED_EMPTY_DAYS]
     if len(covered_dates)<5 or missing_weekend:
         errors.append(
             f"7-Tage-Datenfenster unvollständig: nur {len(covered_dates)}/7 Tage mit Spielen; "

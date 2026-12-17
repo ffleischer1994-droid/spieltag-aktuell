@@ -17,6 +17,7 @@ from bs4 import BeautifulSoup
 
 ROOT = Path(__file__).resolve().parent.parent
 BASE = 'https://fussballgucken.info'
+VERIFIED_EMPTY_DAYS = json.loads((ROOT/'scripts/verified-empty-days.json').read_text())
 AUDIO_RX = re.compile('|'.join(json.loads((ROOT/'scripts/broadcast-audio.json').read_text())), re.I)
 
 DAZN_REGION_LABELS = {'DAZN (Austria)': 'DAZN (AT)', 'DAZN (Schweiz)': 'DAZN (CH)'}
@@ -1153,7 +1154,23 @@ def groups_for(channels):
 
 def read_day(date):
     url = f'{BASE}/fussball-heute?date={date}'
-    soup = fetch(url)
+    try:
+        soup = fetch(url)
+    except requests.HTTPError as exc:
+        # Never interpret a source failure as an empty day. Only a researched
+        # date may use its live weekly schedule, with an exact range check.
+        evidence = VERIFIED_EMPTY_DAYS.get(date)
+        if exc.response is None or exc.response.status_code != 404 or not evidence:
+            raise
+        week = fetch(evidence['url'])
+        start = dt.date.fromisoformat(evidence['weekStart'])
+        expected = {(start + dt.timedelta(days=i)).strftime('date-%Y%m%d') for i in range(7)}
+        active = week.select_one(f'a.active[href="/fussball-alle-termine?date={start.isoformat()}#carousel"]')
+        headings = {node.get('id') for node in week.select('#matchtable [id^="date-"]')}
+        if not active or not headings or not headings.issubset(expected) or 'date-' + date.replace('-', '') in headings:
+            raise ValueError(f'{date}: weekly schedule does not confirm the researched empty day')
+        print(f'{date}: confirmed empty by live weekly schedule: {evidence["url"]}', flush=True)
+        return []
     heading = soup.select_one('#date-' + date.replace('-', ''))
     if not heading:
         raise ValueError(f'{date}: source returned no matching date section')

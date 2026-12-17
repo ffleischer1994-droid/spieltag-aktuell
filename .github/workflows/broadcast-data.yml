@@ -26,6 +26,7 @@ jobs:
     timeout-minutes: 25
     outputs:
       games_digest: ${{ steps.dataset.outputs.digest }}
+      empty_dates: ${{ steps.dataset.outputs.empty_dates }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -76,6 +77,8 @@ jobs:
           digest = hashlib.sha256(json.dumps(data, sort_keys=True, separators=(',', ':')).encode()).hexdigest()
           with open(os.environ['GITHUB_OUTPUT'], 'a') as output:
               output.write('digest=' + digest + '\n')
+              empty_dates = json.load(open('scripts/verified-empty-days.json'))
+              output.write('empty_dates=' + json.dumps(list(empty_dates)) + '\n')
       - name: Prepare website with current data
         run: |
           mkdir -p /tmp/broadcast-site
@@ -102,11 +105,13 @@ jobs:
         env:
           EXPECTED_DIGEST: ${{ needs.refresh.outputs.games_digest }}
           DEPLOYMENT_OUTCOME: ${{ steps.deployment.outcome }}
+          VERIFIED_EMPTY_DATES: ${{ needs.refresh.outputs.empty_dates }}
         shell: python
         run: |
           import collections, datetime, hashlib, json, os, time, urllib.request
           from zoneinfo import ZoneInfo
           expected = os.environ['EXPECTED_DIGEST']
+          empty_dates = set(json.loads(os.environ['VERIFIED_EMPTY_DATES']))
           if not expected:
               raise SystemExit('Missing expected dataset digest')
           today = datetime.datetime.now(ZoneInfo('Europe/Berlin')).date()
@@ -119,7 +124,7 @@ jobs:
                       data = json.load(response)
                   actual = hashlib.sha256(json.dumps(data, sort_keys=True, separators=(',', ':')).encode()).hexdigest()
                   counts = collections.Counter(game['date'] for game in data)
-                  if actual == expected and all(counts[date] > 0 for date in dates):
+                  if actual == expected and all(counts[date] > 0 or date in empty_dates for date in dates):
                       print('Complete public dataset verified:', {date: counts[date] for date in dates})
                       if os.environ['DEPLOYMENT_OUTCOME'] != 'success':
                           print('::warning::Pages reported a failure, but the exact complete dataset is publicly delivered.')
