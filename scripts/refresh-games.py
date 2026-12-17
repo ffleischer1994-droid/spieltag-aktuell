@@ -2284,6 +2284,32 @@ def main():
             g['groups'] = groups_for(g['channels'])
             g['sources'].append({'url': 'https://sport.sky.de/fussball/artikel/premier-league-heute-live-9-spieltag-auf-sky-sport/12543485/34174',
                                  'name': 'Sky: exakter Livekanal; Bournemouth und Brighton auf Premier League nur zeitversetzt'})
+    # Provider programmes distinguish DE individual feeds from the AT conference.
+    conference_de = {'FK Kauno Zalgiris': 1, 'Ajax Amsterdam': 2,
+                     'Atalanta Bergamo': 3, 'AS Monaco': 4, 'Roter Stern Belgrad': 5}
+    conference_at = {'FK Kauno Zalgiris': 2, 'Ajax Amsterdam': 3,
+                     'Atalanta Bergamo': 4, 'AS Monaco': 5, 'Roter Stern Belgrad': 6,
+                     'FC Lugano': 7, 'Sporting Braga': 8}
+    rtl_streams = {'KAA Gent', 'Panathinaikos Athen', 'FC Lugano',
+                   'FC Twente Enschede', 'CS Universitatea Craiova'}
+    for g in rows:
+        if g['date'] != '2026-12-17' or g['competition'] != 'UEFA Conference League':
+            continue
+        home = g['home']
+        if home not in conference_at and home not in rtl_streams:
+            continue
+        g['channels'] = [c for c in g['channels'] if not c.startswith('Sky Sport') and c not in ('WOW', 'WOW (AT)')]
+        if home in conference_de:
+            g['channels'] += [f'Sky Sport {conference_de[home]}', 'Sky Sport Mix', 'WOW']
+        if home in conference_at:
+            g['channels'] += ['Sky Sport Austria 1 (AT)', f'Sky Sport Austria {conference_at[home]} (AT)', 'WOW (AT)']
+        if home in rtl_streams and 'RTL+' not in g['channels']:
+            g['channels'].append('RTL+')
+        g['groups'] = groups_for(g['channels'])
+        g['sources'] += [
+            {'url': 'https://www.sky.de/sport/fussball/uefa-europa-league-uefa-conference-league/sendeplan', 'name': 'Sky DE: Einzelspiele und Konferenz am 17. Dezember'},
+            {'url': 'https://sport.sky.de/fussball/artikel/conference-league-4-spieltag-uebertragung-heute-live-auf-sky-sport/13574708/36990', 'name': 'Sky: bestätigte Einzelspiele bei Sky/WOW und RTL+'},
+            {'url': 'https://www.wowtv.de/at/sport/fussball/uefa-conference-league', 'name': 'WOW Österreich: sieben Einzelspiele und Austria-1-Konferenz'}]
     target = ROOT / 'games.json'
     # Keep researched supplemental evidence for otherwise identical fixtures.
     old = {(g['date'],g['home'],g['away']):g for g in json.loads(target.read_text())}
