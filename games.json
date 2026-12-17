@@ -98,6 +98,10 @@
     "away": "Lincoln Red Imps FC",
     "channels": [
       "blue Sport (CH)",
+      "RTL+",
+      "RTL+ (MagentaTV)",
+      "RTL+ (Prime Video)",
+      "RTL+ (Sky Q)",
       "Sky Sport 4",
       "Sky Sport Mix",
       "WOW",
@@ -107,6 +111,7 @@
     ],
     "groups": [
       "other",
+      "prime",
       "sky"
     ],
     "sources": [
@@ -129,9 +134,17 @@
       {
         "url": "https://www.wowtv.de/at/sport/fussball/uefa-conference-league",
         "name": "WOW Österreich: sieben Einzelspiele und Austria-1-Konferenz"
+      },
+      {
+        "url": "https://media.rtl.com/pressemappe/Fussball-Wettbewerbe-bei-RTL-Deutschland/?text=true",
+        "name": "RTL: bestätigte Einzelspiele am 17. Dezember"
+      },
+      {
+        "url": "https://media.rtl.com/meldung/RTL-startet-eigenen-Zusatzkanal-bei-Prime-Video?text=true",
+        "name": "RTL: kostenpflichtiger Zusatzkanal inklusive Conference League"
       }
     ],
-    "verifiedAt": "2026-12-17T20:33:01.094271+00:00"
+    "verifiedAt": "2026-12-17T21:00:49.853991+00:00"
   },
   {
     "date": "2026-12-17",
@@ -142,6 +155,10 @@
     "away": "FC Getafe",
     "channels": [
       "blue Sport (CH)",
+      "RTL+",
+      "RTL+ (MagentaTV)",
+      "RTL+ (Prime Video)",
+      "RTL+ (Sky Q)",
       "Sky Sport 2",
       "Sky Sport Mix",
       "WOW",
@@ -151,6 +168,7 @@
     ],
     "groups": [
       "other",
+      "prime",
       "sky"
     ],
     "sources": [
@@ -173,9 +191,17 @@
       {
         "url": "https://www.wowtv.de/at/sport/fussball/uefa-conference-league",
         "name": "WOW Österreich: sieben Einzelspiele und Austria-1-Konferenz"
+      },
+      {
+        "url": "https://media.rtl.com/pressemappe/Fussball-Wettbewerbe-bei-RTL-Deutschland/?text=true",
+        "name": "RTL: bestätigte Einzelspiele am 17. Dezember"
+      },
+      {
+        "url": "https://media.rtl.com/meldung/RTL-startet-eigenen-Zusatzkanal-bei-Prime-Video?text=true",
+        "name": "RTL: kostenpflichtiger Zusatzkanal inklusive Conference League"
       }
     ],
-    "verifiedAt": "2026-12-17T20:33:01.081044+00:00"
+    "verifiedAt": "2026-12-17T21:00:49.820399+00:00"
   },
   {
     "date": "2026-12-17",
@@ -186,6 +212,10 @@
     "away": "Mjällby AIF",
     "channels": [
       "blue Sport (CH)",
+      "RTL+",
+      "RTL+ (MagentaTV)",
+      "RTL+ (Prime Video)",
+      "RTL+ (Sky Q)",
       "Sky Sport 3",
       "Sky Sport Mix",
       "WOW",
@@ -195,6 +225,7 @@
     ],
     "groups": [
       "other",
+      "prime",
       "sky"
     ],
     "sources": [
@@ -217,9 +248,17 @@
       {
         "url": "https://www.wowtv.de/at/sport/fussball/uefa-conference-league",
         "name": "WOW Österreich: sieben Einzelspiele und Austria-1-Konferenz"
+      },
+      {
+        "url": "https://media.rtl.com/pressemappe/Fussball-Wettbewerbe-bei-RTL-Deutschland/?text=true",
+        "name": "RTL: bestätigte Einzelspiele am 17. Dezember"
+      },
+      {
+        "url": "https://media.rtl.com/meldung/RTL-startet-eigenen-Zusatzkanal-bei-Prime-Video?text=true",
+        "name": "RTL: kostenpflichtiger Zusatzkanal inklusive Conference League"
       }
     ],
-    "verifiedAt": "2026-12-17T20:33:01.060366+00:00"
+    "verifiedAt": "2026-12-17T21:00:49.881218+00:00"
   },
   {
     "date": "2026-12-17",
@@ -230,10 +269,15 @@
     "away": "FC Kopenhagen",
     "channels": [
       "blue Sport (CH)",
-      "RTL+"
+      "RTL+",
+      "RTL+ (MagentaTV)",
+      "RTL+ (Prime Video)",
+      "RTL+ (Sky Q)"
     ],
     "groups": [
-      "other"
+      "other",
+      "prime",
+      "sky"
     ],
     "sources": [
       {
@@ -255,9 +299,17 @@
       {
         "url": "https://www.wowtv.de/at/sport/fussball/uefa-conference-league",
         "name": "WOW Österreich: sieben Einzelspiele und Austria-1-Konferenz"
+      },
+      {
+        "url": "https://media.rtl.com/pressemappe/Fussball-Wettbewerbe-bei-RTL-Deutschland/?text=true",
+        "name": "RTL: bestätigte Einzelspiele am 17. Dezember"
+      },
+      {
+        "url": "https://media.rtl.com/meldung/RTL-startet-eigenen-Zusatzkanal-bei-Prime-Video?text=true",
+        "name": "RTL: kostenpflichtiger Zusatzkanal inklusive Conference League"
       }
     ],
-    "verifiedAt": "2026-12-17T20:32:59.646910+00:00"
+    "verifiedAt": "2026-12-17T21:00:42.513620+00:00"
   },
   {
     "date": "2026-12-17",
@@ -306,14 +358,19 @@
       "SRF zwei (CH)",
       "Play RSI (Livestream)",
       "Play SRF",
+      "RTL+",
       "SRF Sport (CH)",
+      "RTL+ (MagentaTV)",
+      "RTL+ (Prime Video)",
+      "RTL+ (Sky Q)",
       "Sky Sport Austria 1 (AT)",
       "Sky Sport Austria 7 (AT)",
-      "WOW (AT)",
-      "RTL+"
+      "WOW (AT)"
     ],
     "groups": [
-      "other"
+      "other",
+      "prime",
+      "sky"
     ],
     "sources": [
       {
@@ -335,9 +392,17 @@
       {
         "url": "https://www.wowtv.de/at/sport/fussball/uefa-conference-league",
         "name": "WOW Österreich: sieben Einzelspiele und Austria-1-Konferenz"
+      },
+      {
+        "url": "https://media.rtl.com/pressemappe/Fussball-Wettbewerbe-bei-RTL-Deutschland/?text=true",
+        "name": "RTL: bestätigte Einzelspiele am 17. Dezember"
+      },
+      {
+        "url": "https://media.rtl.com/meldung/RTL-startet-eigenen-Zusatzkanal-bei-Prime-Video?text=true",
+        "name": "RTL: kostenpflichtiger Zusatzkanal inklusive Conference League"
       }
     ],
-    "verifiedAt": "2026-12-17T20:33:01.000306+00:00"
+    "verifiedAt": "2026-12-17T21:00:49.787337+00:00"
   },
   {
     "date": "2026-12-17",
@@ -398,10 +463,15 @@
     "away": "FK Qairat Almaty",
     "channels": [
       "blue Sport (CH)",
-      "RTL+"
+      "RTL+",
+      "RTL+ (MagentaTV)",
+      "RTL+ (Prime Video)",
+      "RTL+ (Sky Q)"
     ],
     "groups": [
-      "other"
+      "other",
+      "prime",
+      "sky"
     ],
     "sources": [
       {
@@ -423,9 +493,17 @@
       {
         "url": "https://www.wowtv.de/at/sport/fussball/uefa-conference-league",
         "name": "WOW Österreich: sieben Einzelspiele und Austria-1-Konferenz"
+      },
+      {
+        "url": "https://media.rtl.com/pressemappe/Fussball-Wettbewerbe-bei-RTL-Deutschland/?text=true",
+        "name": "RTL: bestätigte Einzelspiele am 17. Dezember"
+      },
+      {
+        "url": "https://media.rtl.com/meldung/RTL-startet-eigenen-Zusatzkanal-bei-Prime-Video?text=true",
+        "name": "RTL: kostenpflichtiger Zusatzkanal inklusive Conference League"
       }
     ],
-    "verifiedAt": "2026-12-17T20:33:00.350421+00:00"
+    "verifiedAt": "2026-12-17T21:00:46.266914+00:00"
   },
   {
     "date": "2026-12-17",
@@ -586,10 +664,15 @@
     "away": "SK Brann Bergen",
     "channels": [
       "blue Sport (CH)",
-      "RTL+"
+      "RTL+",
+      "RTL+ (MagentaTV)",
+      "RTL+ (Prime Video)",
+      "RTL+ (Sky Q)"
     ],
     "groups": [
-      "other"
+      "other",
+      "prime",
+      "sky"
     ],
     "sources": [
       {
@@ -611,9 +694,17 @@
       {
         "url": "https://www.wowtv.de/at/sport/fussball/uefa-conference-league",
         "name": "WOW Österreich: sieben Einzelspiele und Austria-1-Konferenz"
+      },
+      {
+        "url": "https://media.rtl.com/pressemappe/Fussball-Wettbewerbe-bei-RTL-Deutschland/?text=true",
+        "name": "RTL: bestätigte Einzelspiele am 17. Dezember"
+      },
+      {
+        "url": "https://media.rtl.com/meldung/RTL-startet-eigenen-Zusatzkanal-bei-Prime-Video?text=true",
+        "name": "RTL: kostenpflichtiger Zusatzkanal inklusive Conference League"
       }
     ],
-    "verifiedAt": "2026-12-17T20:32:59.550589+00:00"
+    "verifiedAt": "2026-12-17T21:00:42.579343+00:00"
   },
   {
     "date": "2026-12-17",
@@ -651,10 +742,15 @@
       "blue Sport (CH)",
       "CANAL+ (AT)",
       "CANAL+ (AT, Livestream)",
-      "RTL+"
+      "RTL+",
+      "RTL+ (MagentaTV)",
+      "RTL+ (Prime Video)",
+      "RTL+ (Sky Q)"
     ],
     "groups": [
-      "other"
+      "other",
+      "prime",
+      "sky"
     ],
     "sources": [
       {
@@ -676,9 +772,17 @@
       {
         "url": "https://www.wowtv.de/at/sport/fussball/uefa-conference-league",
         "name": "WOW Österreich: sieben Einzelspiele und Austria-1-Konferenz"
+      },
+      {
+        "url": "https://media.rtl.com/pressemappe/Fussball-Wettbewerbe-bei-RTL-Deutschland/?text=true",
+        "name": "RTL: bestätigte Einzelspiele am 17. Dezember"
+      },
+      {
+        "url": "https://media.rtl.com/meldung/RTL-startet-eigenen-Zusatzkanal-bei-Prime-Video?text=true",
+        "name": "RTL: kostenpflichtiger Zusatzkanal inklusive Conference League"
       }
     ],
-    "verifiedAt": "2026-12-17T20:32:59.622539+00:00"
+    "verifiedAt": "2026-12-17T21:00:42.595168+00:00"
   },
   {
     "date": "2026-12-17",
@@ -725,9 +829,13 @@
       "ServusTV (AT)",
       "TRT 1 (TR)",
       "ServusTV HD (AT)",
+      "RTL+",
       "ServusTV (Livestream, AT)",
       "ServusTV On (Livestream, AT)",
       "TRT 1 (TR, Livestream)",
+      "RTL+ (MagentaTV)",
+      "RTL+ (Prime Video)",
+      "RTL+ (Sky Q)",
       "Sky Sport 5",
       "Sky Sport Mix",
       "WOW",
@@ -737,6 +845,7 @@
     ],
     "groups": [
       "other",
+      "prime",
       "sky"
     ],
     "sources": [
@@ -763,9 +872,17 @@
       {
         "url": "https://presse.servustv.com/news-roter-stern-belgrad-vs-trabzonspor-live?id=251091&menueid=8008&l=deutsch",
         "name": "ServusTV: bestätigte Live-Übertragung am 17. Dezember in Österreich"
+      },
+      {
+        "url": "https://media.rtl.com/pressemappe/Fussball-Wettbewerbe-bei-RTL-Deutschland/?text=true",
+        "name": "RTL: bestätigte Einzelspiele am 17. Dezember"
+      },
+      {
+        "url": "https://media.rtl.com/meldung/RTL-startet-eigenen-Zusatzkanal-bei-Prime-Video?text=true",
+        "name": "RTL: kostenpflichtiger Zusatzkanal inklusive Conference League"
       }
     ],
-    "verifiedAt": "2026-12-17T20:33:00.403182+00:00"
+    "verifiedAt": "2026-12-17T21:00:46.083060+00:00"
   },
   {
     "date": "2026-12-17",
