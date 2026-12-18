@@ -10,6 +10,12 @@ spec=importlib.util.spec_from_file_location("refresh",Path(__file__).with_name("
 refresh=importlib.util.module_from_spec(spec);spec.loader.exec_module(refresh)
 
 class CoverageTests(unittest.TestCase):
+ def test_moved_games_keep_original_source_day_until_they_leave_window(self):
+  self.assertEqual(refresh.source_dates_for(['2026-12-19', '2026-12-20']),
+                   ['2026-12-18', '2026-12-19', '2026-12-20'])
+  self.assertEqual(refresh.source_dates_for(['2026-12-20', '2026-12-21']),
+                   ['2026-12-20', '2026-12-21'])
+
  def test_sat1_free_feed_excludes_paid_hd_and_uhd(self):
   for channel in ['SAT.1', 'SAT.1 (Joyn)']:
    self.assertIn('free', refresh.groups_for([channel]))

@@ -2238,6 +2238,37 @@ VERIFIED_KICKOFFS.update({
         '2026-12-19', '20:00', 'https://www.cafonline.com/en/caf-champions-league/'),
 })
 
+# Import the original guide day while an officially moved fixture is still current.
+RESCHEDULED_SOURCE_DATES = {
+    'https://fussballgucken.info/match/200680/caf-champions-league/club-africain-mc-alger': '2026-12-18',
+    'https://fussballgucken.info/match/200687/caf-champions-league/mas-fes-horoya-ac': '2026-12-18',
+}
+
+def source_dates_for(dates):
+    return sorted(set(dates) | {source_date for url, source_date in RESCHEDULED_SOURCE_DATES.items()
+                              if VERIFIED_KICKOFFS[url][0] in dates})
+
+# Sky's dated Boxing Day guide confirms individual German live feeds.
+for _slug, _channel in {
+    'aston-villa-leeds-united': 'Sky Sport Premier League',
+    'fc-everton-afc-sunderland': 'Sky Sport 2',
+    'fc-fulham-brighton-and-hove-albion': 'Sky Sport Mix',
+    'ipswich-town-brentford-fc': 'Sky Sport 3',
+    'tottenham-hotspur-afc-bournemouth': 'Sky Sport 1',
+    'hull-city-afc-fc-liverpool': 'Sky Sport Premier League',
+    'newcastle-united-manchester-city': 'Sky Sport Premier League',
+}.items():
+    _ids = {'aston-villa-leeds-united': 193595, 'fc-everton-afc-sunderland': 193598,
+            'fc-fulham-brighton-and-hove-albion': 193599, 'ipswich-town-brentford-fc': 193601,
+            'tottenham-hotspur-afc-bournemouth': 193604, 'hull-city-afc-fc-liverpool': 193600,
+            'newcastle-united-manchester-city': 193603}
+    VERIFIED_BROADCASTS[('2026-12-26', f'https://fussballgucken.info/match/{_ids[_slug]}/premier-league-england/{_slug}')] = {
+        'channels': [_channel, 'WOW'],
+        'channelLinks': {'WOW': 'https://www.wowtv.de/live-sport/premier-league'},
+        'url': 'https://sport.sky.de/fussball/artikel/premier-league-boxing-day-live-uebertragung-im-tv-stream/12500687/34356',
+        'name': 'Sky: bestätigte individuelle Livekanäle am Boxing Day; Stream bei WOW',
+    }
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--today')
@@ -2245,7 +2276,7 @@ def main():
     today = dt.date.fromisoformat(args.today) if args.today else dt.datetime.now(ZoneInfo('Europe/Berlin')).date()
     dates = [(today + dt.timedelta(days=i)).isoformat() for i in range(8)]
     with ThreadPoolExecutor(max_workers=2) as pool:
-        rows = [g for day in pool.map(read_day, dates) for g in day]
+        rows = [g for day in pool.map(read_day, source_dates_for(dates)) for g in day]
     # Official rescheduling may move a listing beyond the rolling window.
     rows = [g for g in rows if g['date'] in dates]
     # A source can list the same fixture separately for different broadcasters.
