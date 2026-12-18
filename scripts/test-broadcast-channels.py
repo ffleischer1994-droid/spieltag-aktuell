@@ -10,6 +10,12 @@ spec=importlib.util.spec_from_file_location("refresh",Path(__file__).with_name("
 refresh=importlib.util.module_from_spec(spec);spec.loader.exec_module(refresh)
 
 class CoverageTests(unittest.TestCase):
+ def test_sat1_free_feed_excludes_paid_hd_and_uhd(self):
+  for channel in ['SAT.1', 'SAT.1 (Joyn)']:
+   self.assertIn('free', refresh.groups_for([channel]))
+  for channel in ['SAT.1 HD (Joyn PLUS+)', 'ProSiebenSat.1 UHD']:
+   self.assertNotIn('free', refresh.groups_for([channel]))
+
  def test_empty_day_requires_researched_date_and_valid_live_week(self):
   valid = '<a class="active" href="/fussball-alle-termine?date=2026-12-25#carousel">25.12. - 31.12.</a><div id="matchtable"><div id="date-20261226"></div></div>'
   cases = [
