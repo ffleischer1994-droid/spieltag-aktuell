@@ -7377,6 +7377,7 @@
         "Sky Sport Bundesliga",
         "Sky Sport Bundesliga 1",
         "Sky Sport Top Event",
+        "ProSiebenSat.1 UHD",
         "Sky Showcase",
         "Sky Sport Bundesliga UHD",
         "WOW",
@@ -7385,8 +7386,9 @@
         "SAT.1 HD (Joyn PLUS+)"
       ],
       "groups": [
-        "other",
-        "sky"
+        "free",
+        "sky",
+        "other"
       ],
       "sources": [
         {
@@ -7396,9 +7398,16 @@
         {
           "url": "https://fussballgucken.info/match/198302/bundesliga/fc-bayern-muenchen-sv-werder-bremen",
           "name": "Übertragungsdetails"
+        },
+        {
+          "url": "https://www.joyn.de/bts/themen/sport/fc-bayern-muenchen-werder-bremen-heute-live-uebertragung-bundesliga-sat1-livestream-joyn-232952",
+          "name": "Joyn: Bayern–Bremen am 18. Dezember um 20:30 Uhr kostenlos in SAT.1 und auf Joyn"
         }
       ],
-      "verifiedAt": "2026-12-18T14:58:55.575794+00:00"
+      "verifiedAt": "2026-12-18T16:03:03.563064+00:00",
+      "channelLinks": {
+        "SAT.1 (Joyn)": "https://www.joyn.de/live-tv/sat1"
+      }
     },
     "dataUpdated": "2026-12-18"
   },
