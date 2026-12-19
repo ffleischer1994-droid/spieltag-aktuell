@@ -2269,6 +2269,17 @@ for _slug, _channel in {
         'name': 'Sky: bestätigte individuelle Livekanäle am Boxing Day; Stream bei WOW',
     }
 
+# Sunday live feeds confirmed by Sky's dated Boxing Day schedule.
+for _id, _slug in [(193596, 'coventry-city-fc-chelsea'),
+                   (193602, 'manchester-united-nottingham-forest'),
+                   (193597, 'crystal-palace-fc-arsenal')]:
+    VERIFIED_BROADCASTS[('2026-12-27', f'https://fussballgucken.info/match/{_id}/premier-league-england/{_slug}')] = {
+        'channels': ['Sky Sport Premier League', 'WOW'],
+        'channelLinks': {'WOW': 'https://www.wowtv.de/live-sport/premier-league'},
+        'url': 'https://sport.sky.de/fussball/artikel/premier-league-boxing-day-live-uebertragung-im-tv-stream/12500687/34356',
+        'name': 'Sky: bestätigte Liveübertragung am 27. Dezember, auch bei WOW',
+    }
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--today')
