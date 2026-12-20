@@ -1,222 +1,4 @@
 {
-  "2026-12-13|VfB Stuttgart ♀|RB Leipzig ♀": {
-    "path": "spiel/vfb-stuttgart-frauen-rb-leipzig-frauen-2026-12-13",
-    "game": {
-      "date": "2026-12-13",
-      "time": "18:30",
-      "competition": "Frauen-Bundesliga",
-      "country": "Deutschland",
-      "home": "VfB Stuttgart ♀",
-      "away": "RB Leipzig ♀",
-      "channels": [
-        "MagentaSport",
-        "DAZN",
-        "OneFootball"
-      ],
-      "groups": [
-        "other",
-        "dazn"
-      ],
-      "sources": [
-        {
-          "url": "https://fussballgucken.info/fussball-heute?date=2026-12-13",
-          "name": "fußballgucken.info – Tagesplan 2026-12-13"
-        },
-        {
-          "url": "https://fussballgucken.info/match/199091/frauen-bundesliga/vfb-stuttgart-frauen-rb-leipzig-frauen",
-          "name": "Übertragungsdetails"
-        }
-      ],
-      "verifiedAt": "2026-12-13T13:20:21.141998+00:00"
-    },
-    "dataUpdated": "2026-12-13"
-  },
-  "2026-12-13|Hansa Rostock|SC Verl": {
-    "path": "spiel/hansa-rostock-sc-verl-2026-12-13",
-    "game": {
-      "date": "2026-12-13",
-      "time": "19:30",
-      "competition": "3. Liga",
-      "country": "Deutschland",
-      "home": "Hansa Rostock",
-      "away": "SC Verl",
-      "channels": [
-        "MagentaSport",
-        "OneFootball"
-      ],
-      "groups": [
-        "other"
-      ],
-      "sources": [
-        {
-          "url": "https://fussballgucken.info/fussball-heute?date=2026-12-13",
-          "name": "fußballgucken.info – Tagesplan 2026-12-13"
-        },
-        {
-          "url": "https://fussballgucken.info/match/199153/3-liga/hansa-rostock-sc-verl",
-          "name": "Übertragungsdetails"
-        }
-      ],
-      "verifiedAt": "2026-12-13T13:20:21.498869+00:00"
-    },
-    "dataUpdated": "2026-12-13"
-  },
-  "2026-12-13|Modena FC|US Catanzaro": {
-    "path": "spiel/modena-fc-us-catanzaro-2026-12-13",
-    "game": {
-      "date": "2026-12-13",
-      "time": "19:30",
-      "competition": "Serie B (Italien)",
-      "country": "Italien",
-      "home": "Modena FC",
-      "away": "US Catanzaro",
-      "channels": [
-        "OneFootball"
-      ],
-      "groups": [
-        "other"
-      ],
-      "sources": [
-        {
-          "url": "https://fussballgucken.info/fussball-heute?date=2026-12-13",
-          "name": "fußballgucken.info – Tagesplan 2026-12-13"
-        },
-        {
-          "url": "https://fussballgucken.info/match/199576/serie-b-italien/modena-fc-us-catanzaro",
-          "name": "Übertragungsdetails"
-        }
-      ],
-      "verifiedAt": "2026-12-13T13:20:21.006221+00:00"
-    },
-    "dataUpdated": "2026-12-13"
-  },
-  "2026-12-13|SV Werder Bremen|Bayer Leverkusen": {
-    "path": "spiel/sv-werder-bremen-bayer-leverkusen-2026-12-13",
-    "game": {
-      "date": "2026-12-13",
-      "time": "19:30",
-      "competition": "Bundesliga",
-      "country": "Deutschland",
-      "home": "SV Werder Bremen",
-      "away": "Bayer Leverkusen",
-      "channels": [
-        "DAZN",
-        "Sky (CH)"
-      ],
-      "groups": [
-        "dazn",
-        "other"
-      ],
-      "sources": [
-        {
-          "url": "https://fussballgucken.info/fussball-heute?date=2026-12-13",
-          "name": "fußballgucken.info – Tagesplan 2026-12-13"
-        },
-        {
-          "url": "https://fussballgucken.info/match/198300/bundesliga/sv-werder-bremen-bayer-leverkusen",
-          "name": "Übertragungsdetails"
-        }
-      ],
-      "verifiedAt": "2026-12-13T13:20:21.521809+00:00"
-    },
-    "dataUpdated": "2026-12-13"
-  },
-  "2026-12-13|Ajax Amsterdam|SC Cambuur-Leeuwarden": {
-    "path": "spiel/ajax-amsterdam-sc-cambuur-leeuwarden-2026-12-13",
-    "game": {
-      "date": "2026-12-13",
-      "time": "20:00",
-      "competition": "Eredivisie (Niederlande)",
-      "country": "Niederlande",
-      "home": "Ajax Amsterdam",
-      "away": "SC Cambuur-Leeuwarden",
-      "channels": [
-        "blue Sport (CH)",
-        "Sportdigital Fussball",
-        "Sportdigital.de (Livestream)",
-        "Sportdigital+",
-        "Sportdigital Fussball (MagentaSport)",
-        "Sportdigital Fussball (MagentaTV)",
-        "Sportdigital Fussball (via DAZN)",
-        "Sportdigital Fussball HD (Sky)"
-      ],
-      "groups": [
-        "other",
-        "dazn",
-        "sky"
-      ],
-      "sources": [
-        {
-          "url": "https://fussballgucken.info/fussball-heute?date=2026-12-13",
-          "name": "fußballgucken.info – Tagesplan 2026-12-13"
-        },
-        {
-          "url": "https://fussballgucken.info/match/199465/eredivisie-niederlande/ajax-amsterdam-sc-cambuur-leeuwarden",
-          "name": "Übertragungsdetails"
-        }
-      ],
-      "verifiedAt": "2026-12-13T13:20:21.708182+00:00"
-    },
-    "dataUpdated": "2026-12-13"
-  },
-  "2026-12-13|Olympique Lyon|Olympique Marseille": {
-    "path": "spiel/olympique-lyon-olympique-marseille-2026-12-13",
-    "game": {
-      "date": "2026-12-13",
-      "time": "20:45",
-      "competition": "Ligue 1 (Frankreich)",
-      "country": "Frankreich",
-      "home": "Olympique Lyon",
-      "away": "Olympique Marseille",
-      "channels": [
-        "DAZN"
-      ],
-      "groups": [
-        "dazn"
-      ],
-      "sources": [
-        {
-          "url": "https://fussballgucken.info/fussball-heute?date=2026-12-13",
-          "name": "fußballgucken.info – Tagesplan 2026-12-13"
-        },
-        {
-          "url": "https://fussballgucken.info/match/197390/ligue-1-frankreich/olympique-lyon-olympique-marseille",
-          "name": "Übertragungsdetails"
-        }
-      ],
-      "verifiedAt": "2026-12-13T13:20:21.754586+00:00"
-    },
-    "dataUpdated": "2026-12-13"
-  },
-  "2026-12-13|SSC Neapel|AC Mailand": {
-    "path": "spiel/ssc-neapel-ac-mailand-2026-12-13",
-    "game": {
-      "date": "2026-12-13",
-      "time": "20:45",
-      "competition": "Serie A (Italien)",
-      "country": "Italien",
-      "home": "SSC Neapel",
-      "away": "AC Mailand",
-      "channels": [
-        "DAZN"
-      ],
-      "groups": [
-        "dazn"
-      ],
-      "sources": [
-        {
-          "url": "https://fussballgucken.info/fussball-heute?date=2026-12-13",
-          "name": "fußballgucken.info – Tagesplan 2026-12-13"
-        },
-        {
-          "url": "https://fussballgucken.info/match/199780/serie-a-italien/ssc-neapel-ac-mailand",
-          "name": "Übertragungsdetails"
-        }
-      ],
-      "verifiedAt": "2026-12-13T13:20:21.841720+00:00"
-    },
-    "dataUpdated": "2026-12-13"
-  },
   "2026-12-13|FC Porto|Estrela Amadora": {
     "path": "spiel/fc-porto-estrela-amadora-2026-12-13",
     "game": {
@@ -247,80 +29,6 @@
         }
       ],
       "verifiedAt": "2026-12-13T13:20:22.236605+00:00"
-    },
-    "dataUpdated": "2026-12-13"
-  },
-  "2026-12-13|Real Sociedad|FC Getafe": {
-    "path": "spiel/real-sociedad-fc-getafe-2026-12-13",
-    "game": {
-      "date": "2026-12-13",
-      "time": "18:30",
-      "competition": "La Liga (Spanien)",
-      "country": "Spanien",
-      "home": "Real Sociedad",
-      "away": "FC Getafe",
-      "channels": [
-        "DAZN"
-      ],
-      "groups": [
-        "dazn"
-      ],
-      "sources": [
-        {
-          "url": "https://fussballgucken.info/fussball-heute?date=2026-12-13",
-          "name": "fußballgucken.info – Tagesplan 2026-12-13"
-        },
-        {
-          "url": "https://fussballgucken.info/match/200347/la-liga-spanien/real-sociedad-fc-getafe",
-          "name": "Übertragungsdetails"
-        },
-        {
-          "url": "https://www.laliga.com/laliga-easports/resultados/2026-27/jornada-16",
-          "name": "LALIGA: offizieller Spielplan mit Datum und Anstoßzeit (MEZ)"
-        },
-        {
-          "url": "https://dazngroup.com/press-room/dazn-verlangert-mit-laliga-fur-die-saisons-2026-bis-2031-in-deutschland-osterreich-und-belgien-sowie-nun-auch-wieder-in-der-schweiz/",
-          "name": "DAZN: bestätigte LaLiga-Rechte in Deutschland, Österreich und Schweiz 2026–2031"
-        }
-      ],
-      "verifiedAt": "2026-12-13T13:20:21.061299+00:00"
-    },
-    "dataUpdated": "2026-12-13"
-  },
-  "2026-12-13|Real Madrid|CA Osasuna": {
-    "path": "spiel/real-madrid-ca-osasuna-2026-12-13",
-    "game": {
-      "date": "2026-12-13",
-      "time": "21:00",
-      "competition": "La Liga (Spanien)",
-      "country": "Spanien",
-      "home": "Real Madrid",
-      "away": "CA Osasuna",
-      "channels": [
-        "DAZN"
-      ],
-      "groups": [
-        "dazn"
-      ],
-      "sources": [
-        {
-          "url": "https://fussballgucken.info/fussball-heute?date=2026-12-13",
-          "name": "fußballgucken.info – Tagesplan 2026-12-13"
-        },
-        {
-          "url": "https://fussballgucken.info/match/200346/la-liga-spanien/real-madrid-ca-osasuna",
-          "name": "Übertragungsdetails"
-        },
-        {
-          "url": "https://www.laliga.com/laliga-easports/resultados/2026-27/jornada-16",
-          "name": "LALIGA: offizieller Spielplan mit Datum und Anstoßzeit (MEZ)"
-        },
-        {
-          "url": "https://dazngroup.com/press-room/dazn-verlangert-mit-laliga-fur-die-saisons-2026-bis-2031-in-deutschland-osterreich-und-belgien-sowie-nun-auch-wieder-in-der-schweiz/",
-          "name": "DAZN: bestätigte LaLiga-Rechte in Deutschland, Österreich und Schweiz 2026–2031"
-        }
-      ],
-      "verifiedAt": "2026-12-13T13:20:22.173481+00:00"
     },
     "dataUpdated": "2026-12-13"
   },
@@ -1501,40 +1209,6 @@
       "verifiedAt": "2026-12-16T15:21:00.091907+00:00"
     },
     "dataUpdated": "2026-12-16"
-  },
-  "2026-12-13|Crystal Palace|Manchester United": {
-    "path": "spiel/crystal-palace-manchester-united-2026-12-13",
-    "game": {
-      "date": "2026-12-13",
-      "time": "20:00",
-      "competition": "Premier League (England)",
-      "country": "England",
-      "home": "Crystal Palace",
-      "away": "Manchester United",
-      "channels": [
-        "Sky Sport Austria 4 (AT)",
-        "Sky Sport Premier League",
-        "Sky (CH)",
-        "WOW",
-        "WOW (AT)"
-      ],
-      "groups": [
-        "other",
-        "sky"
-      ],
-      "sources": [
-        {
-          "url": "https://fussballgucken.info/fussball-heute?date=2026-12-13",
-          "name": "fußballgucken.info – Tagesplan 2026-12-13"
-        },
-        {
-          "url": "https://fussballgucken.info/match/193683/premier-league-england/crystal-palace-manchester-united",
-          "name": "Übertragungsdetails"
-        }
-      ],
-      "verifiedAt": "2026-12-13T13:20:21.544543+00:00"
-    },
-    "dataUpdated": "2026-12-13"
   },
   "2026-12-17|Al-Riyadh SC|Al-Ittihad": {
     "path": "spiel/al-riyadh-sc-al-ittihad-2026-12-17",
@@ -7017,7 +6691,7 @@
         "Sport1 Livestream": "https://wp.sport1.de/tv-video/stream/frauen-bundesliga-live-vfl-wolfsburg-1-fc-union-berlin-13-spieltag__2378316"
       }
     },
-    "dataUpdated": "2026-12-20"
+    "dataUpdated": "2026-12-21"
   },
   "2026-12-21|Al-Ittihad|AL-Shabab Riad": {
     "path": "spiel/al-ittihad-al-shabab-riad-2026-12-21",
@@ -7049,7 +6723,7 @@
       ],
       "verifiedAt": "2026-12-20T20:00:15.542889+00:00"
     },
-    "dataUpdated": "2026-12-20"
+    "dataUpdated": "2026-12-21"
   },
   "2026-12-21|Athletic Bilbao|Real Betis Balompié": {
     "path": "spiel/athletic-bilbao-real-betis-balompie-2026-12-21",
@@ -7082,7 +6756,7 @@
       ],
       "verifiedAt": "2026-12-20T20:00:15.559734+00:00"
     },
-    "dataUpdated": "2026-12-20"
+    "dataUpdated": "2026-12-21"
   },
   "2026-12-21|FC Chelsea|Aston Villa": {
     "path": "spiel/fc-chelsea-aston-villa-2026-12-21",
@@ -7148,7 +6822,7 @@
         "Canal+ (via blue Sport, CH)": "https://www.blueplus.ch/de/sport"
       }
     },
-    "dataUpdated": "2026-12-20"
+    "dataUpdated": "2026-12-21"
   },
   "2026-12-21|FC Famalicao|FC Porto": {
     "path": "spiel/fc-famalicao-fc-porto-2026-12-21",
@@ -7196,7 +6870,7 @@
         "Sportdigital+": "https://start.sportdigital.de/tvprogramm/sdf/51792/FC%2BFamalicao%2B-%2BFC%2BPorto"
       }
     },
-    "dataUpdated": "2026-12-20"
+    "dataUpdated": "2026-12-21"
   },
   "2026-12-22|Konyaspor|Ümraniyespor": {
     "path": "spiel/konyaspor-umraniyespor-2026-12-22",
@@ -7244,7 +6918,7 @@
         "Sportdigital+": "https://start.sportdigital.de/tvprogramm/sdf/52438/Konyaspor%2B-%2BUemraniyespor"
       }
     },
-    "dataUpdated": "2026-12-20"
+    "dataUpdated": "2026-12-21"
   },
   "2026-12-22|Adana 01 FK|Amed SK": {
     "path": "spiel/adana-01-fk-amed-sk-2026-12-22",
@@ -7292,7 +6966,7 @@
         "Sportdigital+": "https://start.sportdigital.de/tvprogramm/sdf/52437/Adana%2B01%2BFK%2B-%2BAmed%2BSK"
       }
     },
-    "dataUpdated": "2026-12-20"
+    "dataUpdated": "2026-12-21"
   },
   "2026-12-22|Fenerbahçe Istanbul|24Erzincanspor": {
     "path": "spiel/fenerbahce-istanbul-24erzincanspor-2026-12-22",
@@ -7340,7 +7014,7 @@
         "Sportdigital+": "https://start.sportdigital.de/tvprogramm/sdf/51795/Fenerbahce%2B-%2BErzincanspor"
       }
     },
-    "dataUpdated": "2026-12-20"
+    "dataUpdated": "2026-12-21"
   },
   "2026-12-22|Sporting Lissabon|GD Estoril Praia": {
     "path": "spiel/sporting-lissabon-gd-estoril-praia-2026-12-22",
@@ -7389,7 +7063,7 @@
         "Sportdigital+": "https://start.sportdigital.de/tvprogramm/sdf/51793/Sporting%2BLissabon%2B-%2BGD%2BEstoril%2BPraia"
       }
     },
-    "dataUpdated": "2026-12-20"
+    "dataUpdated": "2026-12-21"
   },
   "2026-12-18|Olympique Marseille ♀|HSC Montpellier ♀": {
     "path": "spiel/olympique-marseille-frauen-hsc-montpellier-frauen-2026-12-18",
@@ -7547,7 +7221,7 @@
       ],
       "verifiedAt": "2026-12-20T20:00:15.535582+00:00"
     },
-    "dataUpdated": "2026-12-20"
+    "dataUpdated": "2026-12-21"
   },
   "2026-12-22|Sporting Braga|Academico Viseu": {
     "path": "spiel/sporting-braga-academico-viseu-2026-12-22",
@@ -7577,7 +7251,7 @@
       ],
       "verifiedAt": "2026-12-20T20:00:18.651620+00:00"
     },
-    "dataUpdated": "2026-12-20"
+    "dataUpdated": "2026-12-21"
   },
   "2026-12-23|Bandirmaspor|Gençlerbirliği Ankara": {
     "path": "spiel/bandirmaspor-genclerbirligi-ankara-2026-12-23",
@@ -7625,7 +7299,7 @@
         "Sportdigital+": "https://start.sportdigital.de/tvprogramm/sdf/52462/Bandirmaspor%2B-%2BGen%C3%A7lerbirligi"
       }
     },
-    "dataUpdated": "2026-12-20"
+    "dataUpdated": "2026-12-21"
   },
   "2026-12-23|Sivasspor|Samsunspor": {
     "path": "spiel/sivasspor-samsunspor-2026-12-23",
@@ -7672,7 +7346,7 @@
         "Sportdigital+": "https://start.sportdigital.de/tvprogramm/sdf/52463/Sivasspor%2B-%2BSamsunspor"
       }
     },
-    "dataUpdated": "2026-12-20"
+    "dataUpdated": "2026-12-21"
   },
   "2026-12-23|Sieger Halbfinale 1|Sieger Halbfinale 2": {
     "path": "spiel/sieger-halbfinale-1-sieger-halbfinale-2-2026-12-23",
@@ -7726,7 +7400,7 @@
         "Sportdigital+": "https://start.sportdigital.de/tvprogramm/sdf/51546/Finale"
       }
     },
-    "dataUpdated": "2026-12-20"
+    "dataUpdated": "2026-12-21"
   },
   "2026-12-23|Galatasaray Istanbul|Musspor": {
     "path": "spiel/galatasaray-istanbul-musspor-2026-12-23",
@@ -7780,7 +7454,7 @@
         "Sportdigital Fussball 2": "https://start.sportdigital.de/tvsender/sdf2"
       }
     },
-    "dataUpdated": "2026-12-20"
+    "dataUpdated": "2026-12-21"
   },
   "2026-12-24|Trabzonspor Kulübü|Sebat Genclik": {
     "path": "spiel/trabzonspor-kuluebue-sebat-genclik-2026-12-24",
@@ -7819,7 +7493,7 @@
       ],
       "verifiedAt": "2026-12-20T20:00:23.054790+00:00"
     },
-    "dataUpdated": "2026-12-20"
+    "dataUpdated": "2026-12-21"
   },
   "2026-12-24|Besiktas Istanbul|Eskisehirspor": {
     "path": "spiel/besiktas-istanbul-eskisehirspor-2026-12-24",
@@ -7858,7 +7532,7 @@
       ],
       "verifiedAt": "2026-12-20T20:00:23.043019+00:00"
     },
-    "dataUpdated": "2026-12-20"
+    "dataUpdated": "2026-12-21"
   },
   "2026-12-17|Sporting Braga|Egnatia Rrogozhine": {
     "path": "spiel/sporting-braga-egnatia-rrogozhine-2026-12-17",
@@ -8192,7 +7866,7 @@
       ],
       "verifiedAt": "2026-12-20T20:00:15.566036+00:00"
     },
-    "dataUpdated": "2026-12-20"
+    "dataUpdated": "2026-12-21"
   },
   "2026-12-22|Inter Mailand|Lazio Rom": {
     "path": "spiel/inter-mailand-lazio-rom-2026-12-22",
@@ -8221,7 +7895,7 @@
       ],
       "verifiedAt": "2026-12-20T20:00:18.800824+00:00"
     },
-    "dataUpdated": "2026-12-20"
+    "dataUpdated": "2026-12-21"
   },
   "2026-12-18|Pyramids FC|Al-Hilal Khartum": {
     "path": "spiel/pyramids-fc-al-hilal-khartum-2026-12-18",
@@ -8719,7 +8393,7 @@
       ],
       "verifiedAt": "2026-12-20T20:00:25.145747+00:00"
     },
-    "dataUpdated": "2026-12-20"
+    "dataUpdated": "2026-12-21"
   },
   "2026-12-26|Aston Villa|Leeds United": {
     "path": "spiel/aston-villa-leeds-united-2026-12-26",
@@ -8763,7 +8437,7 @@
         "WOW": "https://www.wowtv.de/live-sport/premier-league"
       }
     },
-    "dataUpdated": "2026-12-20"
+    "dataUpdated": "2026-12-21"
   },
   "2026-12-26|Club Brügge|Sporting Charleroi": {
     "path": "spiel/club-bruegge-sporting-charleroi-2026-12-26",
@@ -8792,7 +8466,7 @@
       ],
       "verifiedAt": "2026-12-20T20:00:25.184044+00:00"
     },
-    "dataUpdated": "2026-12-20"
+    "dataUpdated": "2026-12-21"
   },
   "2026-12-26|FC Everton|AFC Sunderland": {
     "path": "spiel/fc-everton-afc-sunderland-2026-12-26",
@@ -8831,7 +8505,7 @@
         "WOW": "https://www.wowtv.de/live-sport/premier-league"
       }
     },
-    "dataUpdated": "2026-12-20"
+    "dataUpdated": "2026-12-21"
   },
   "2026-12-26|FC Fulham|Brighton and Hove Albion": {
     "path": "spiel/fc-fulham-brighton-and-hove-albion-2026-12-26",
@@ -8870,7 +8544,7 @@
         "WOW": "https://www.wowtv.de/live-sport/premier-league"
       }
     },
-    "dataUpdated": "2026-12-20"
+    "dataUpdated": "2026-12-21"
   },
   "2026-12-26|Ipswich Town|Brentford FC": {
     "path": "spiel/ipswich-town-brentford-fc-2026-12-26",
@@ -8909,7 +8583,7 @@
         "WOW": "https://www.wowtv.de/live-sport/premier-league"
       }
     },
-    "dataUpdated": "2026-12-20"
+    "dataUpdated": "2026-12-21"
   },
   "2026-12-26|Tottenham Hotspur|AFC Bournemouth": {
     "path": "spiel/tottenham-hotspur-afc-bournemouth-2026-12-26",
@@ -8949,7 +8623,7 @@
         "WOW": "https://www.wowtv.de/live-sport/premier-league"
       }
     },
-    "dataUpdated": "2026-12-20"
+    "dataUpdated": "2026-12-21"
   },
   "2026-12-26|US Avellino 1912|SS Juve Stabia": {
     "path": "spiel/us-avellino-1912-ss-juve-stabia-2026-12-26",
@@ -8978,7 +8652,7 @@
       ],
       "verifiedAt": "2026-12-20T20:00:25.793336+00:00"
     },
-    "dataUpdated": "2026-12-20"
+    "dataUpdated": "2026-12-21"
   },
   "2026-12-26|Hull City AFC|FC Liverpool": {
     "path": "spiel/hull-city-afc-fc-liverpool-2026-12-26",
@@ -9018,7 +8692,7 @@
         "WOW": "https://www.wowtv.de/live-sport/premier-league"
       }
     },
-    "dataUpdated": "2026-12-20"
+    "dataUpdated": "2026-12-21"
   },
   "2026-12-26|Kilmarnock FC|Glasgow Rangers": {
     "path": "spiel/kilmarnock-fc-glasgow-rangers-2026-12-26",
@@ -9055,7 +8729,7 @@
       ],
       "verifiedAt": "2026-12-20T20:00:25.864441+00:00"
     },
-    "dataUpdated": "2026-12-20"
+    "dataUpdated": "2026-12-21"
   },
   "2026-12-26|Newcastle United|Manchester City": {
     "path": "spiel/newcastle-united-manchester-city-2026-12-26",
@@ -9095,7 +8769,7 @@
         "WOW": "https://www.wowtv.de/live-sport/premier-league"
       }
     },
-    "dataUpdated": "2026-12-20"
+    "dataUpdated": "2026-12-21"
   },
   "2026-12-27|Modena FC|FC Palermo": {
     "path": "spiel/modena-fc-fc-palermo-2026-12-27",
@@ -9124,7 +8798,7 @@
       ],
       "verifiedAt": "2026-12-20T20:00:27.867057+00:00"
     },
-    "dataUpdated": "2026-12-20"
+    "dataUpdated": "2026-12-21"
   },
   "2026-12-27|Heart of Midlothian FC|Hibernian FC Edinburgh": {
     "path": "spiel/heart-of-midlothian-fc-hibernian-fc-edinburgh-2026-12-27",
@@ -9161,7 +8835,7 @@
       ],
       "verifiedAt": "2026-12-20T20:00:27.983694+00:00"
     },
-    "dataUpdated": "2026-12-20"
+    "dataUpdated": "2026-12-21"
   },
   "2026-12-27|RSC Anderlecht|VV St. Truiden": {
     "path": "spiel/rsc-anderlecht-vv-st-truiden-2026-12-27",
@@ -9190,7 +8864,7 @@
       ],
       "verifiedAt": "2026-12-20T20:00:27.976680+00:00"
     },
-    "dataUpdated": "2026-12-20"
+    "dataUpdated": "2026-12-21"
   },
   "2026-12-27|ACD Virtus Entella|Benevento Calcio": {
     "path": "spiel/acd-virtus-entella-benevento-calcio-2026-12-27",
@@ -9219,7 +8893,7 @@
       ],
       "verifiedAt": "2026-12-20T20:00:27.886051+00:00"
     },
-    "dataUpdated": "2026-12-20"
+    "dataUpdated": "2026-12-21"
   },
   "2026-12-27|Coventry City|FC Chelsea": {
     "path": "spiel/coventry-city-fc-chelsea-2026-12-27",
@@ -9259,7 +8933,7 @@
         "WOW": "https://www.wowtv.de/live-sport/premier-league"
       }
     },
-    "dataUpdated": "2026-12-20"
+    "dataUpdated": "2026-12-21"
   },
   "2026-12-27|FC Südtirol|Carrarese Calcio": {
     "path": "spiel/fc-suedtirol-carrarese-calcio-2026-12-27",
@@ -9288,7 +8962,7 @@
       ],
       "verifiedAt": "2026-12-20T20:00:27.943221+00:00"
     },
-    "dataUpdated": "2026-12-20"
+    "dataUpdated": "2026-12-21"
   },
   "2026-12-27|Mantova 1911|Calcio Padova": {
     "path": "spiel/mantova-1911-calcio-padova-2026-12-27",
@@ -9317,7 +8991,7 @@
       ],
       "verifiedAt": "2026-12-20T20:00:28.646475+00:00"
     },
-    "dataUpdated": "2026-12-20"
+    "dataUpdated": "2026-12-21"
   },
   "2026-12-27|US Arezzo|L.R. Vicenza": {
     "path": "spiel/us-arezzo-l-r-vicenza-2026-12-27",
@@ -9346,7 +9020,7 @@
       ],
       "verifiedAt": "2026-12-20T20:00:28.721324+00:00"
     },
-    "dataUpdated": "2026-12-20"
+    "dataUpdated": "2026-12-21"
   },
   "2026-12-27|US Catanzaro|FC Empoli": {
     "path": "spiel/us-catanzaro-fc-empoli-2026-12-27",
@@ -9375,7 +9049,7 @@
       ],
       "verifiedAt": "2026-12-20T20:00:28.649617+00:00"
     },
-    "dataUpdated": "2026-12-20"
+    "dataUpdated": "2026-12-21"
   },
   "2026-12-27|US Cremonese|Ascoli Calcio": {
     "path": "spiel/us-cremonese-ascoli-calcio-2026-12-27",
@@ -9404,7 +9078,7 @@
       ],
       "verifiedAt": "2026-12-20T20:00:28.661573+00:00"
     },
-    "dataUpdated": "2026-12-20"
+    "dataUpdated": "2026-12-21"
   },
   "2026-12-27|CD Santa Clara|Estrela Amadora": {
     "path": "spiel/cd-santa-clara-estrela-amadora-2026-12-27",
@@ -9442,7 +9116,7 @@
       ],
       "verifiedAt": "2026-12-20T20:00:28.783077+00:00"
     },
-    "dataUpdated": "2026-12-20"
+    "dataUpdated": "2026-12-21"
   },
   "2026-12-27|Al-Nassr FC|al-Wasl": {
     "path": "spiel/al-nassr-fc-al-wasl-2026-12-27",
@@ -9476,7 +9150,7 @@
       ],
       "verifiedAt": "2026-12-20T20:00:28.764385+00:00"
     },
-    "dataUpdated": "2026-12-20"
+    "dataUpdated": "2026-12-21"
   },
   "2026-12-27|FC Cesena|Pisa Sporting Club": {
     "path": "spiel/fc-cesena-pisa-sporting-club-2026-12-27",
@@ -9505,7 +9179,7 @@
       ],
       "verifiedAt": "2026-12-20T20:00:29.450367+00:00"
     },
-    "dataUpdated": "2026-12-20"
+    "dataUpdated": "2026-12-21"
   },
   "2026-12-27|Manchester United|Nottingham Forest": {
     "path": "spiel/manchester-united-nottingham-forest-2026-12-27",
@@ -9545,7 +9219,7 @@
         "WOW": "https://www.wowtv.de/live-sport/premier-league"
       }
     },
-    "dataUpdated": "2026-12-20"
+    "dataUpdated": "2026-12-21"
   },
   "2026-12-27|KAA Gent|Royal Antwerpen FC": {
     "path": "spiel/kaa-gent-royal-antwerpen-fc-2026-12-27",
@@ -9574,7 +9248,7 @@
       ],
       "verifiedAt": "2026-12-20T20:00:29.425054+00:00"
     },
-    "dataUpdated": "2026-12-20"
+    "dataUpdated": "2026-12-21"
   },
   "2026-12-27|Sampdoria Genua|Hellas Verona": {
     "path": "spiel/sampdoria-genua-hellas-verona-2026-12-27",
@@ -9603,7 +9277,7 @@
       ],
       "verifiedAt": "2026-12-20T20:00:29.486973+00:00"
     },
-    "dataUpdated": "2026-12-20"
+    "dataUpdated": "2026-12-21"
   },
   "2026-12-27|Crystal Palace|FC Arsenal": {
     "path": "spiel/crystal-palace-fc-arsenal-2026-12-27",
@@ -9648,6 +9322,131 @@
         "WOW": "https://www.wowtv.de/live-sport/premier-league"
       }
     },
-    "dataUpdated": "2026-12-20"
+    "dataUpdated": "2026-12-21"
+  },
+  "2026-12-28|Sydney FC|Macarthur FC": {
+    "path": "spiel/sydney-fc-macarthur-fc-2026-12-28",
+    "game": {
+      "date": "2026-12-28",
+      "time": "09:00",
+      "competition": "A-League (Australien)",
+      "country": "Australien",
+      "home": "Sydney FC",
+      "away": "Macarthur FC",
+      "channels": [
+        "Sportdigital Fussball",
+        "Sportdigital.de (Livestream)",
+        "Sportdigital+",
+        "Sportdigital Fussball (MagentaSport)",
+        "Sportdigital Fussball (MagentaTV)",
+        "Sportdigital Fussball (via DAZN)",
+        "Sportdigital Fussball HD (Sky)"
+      ],
+      "groups": [
+        "other",
+        "dazn",
+        "sky"
+      ],
+      "sources": [
+        {
+          "url": "https://fussballgucken.info/fussball-heute?date=2026-12-28",
+          "name": "fußballgucken.info – Tagesplan 2026-12-28"
+        },
+        {
+          "url": "https://fussballgucken.info/match/200723/a-league-australien/sydney-fc-macarthur-fc",
+          "name": "Übertragungsdetails"
+        },
+        {
+          "url": "https://start.sportdigital.de/tvprogramm/sdf",
+          "name": "Sportdigital: bestätigtes Liveprogramm am 28. Dezember 2026"
+        }
+      ],
+      "verifiedAt": "2026-12-20T23:01:11.507181+00:00"
+    },
+    "dataUpdated": "2026-12-21"
+  },
+  "2026-12-28|Maritimo Funchal|Sporting Braga": {
+    "path": "spiel/maritimo-funchal-sporting-braga-2026-12-28",
+    "game": {
+      "date": "2026-12-28",
+      "time": "19:00",
+      "competition": "Liga Portugal",
+      "country": "Portugal",
+      "home": "Maritimo Funchal",
+      "away": "Sporting Braga",
+      "channels": [
+        "blue Sport (CH)",
+        "Sportdigital Fussball",
+        "Sportdigital.de (Livestream)",
+        "Sportdigital+",
+        "Sportdigital Fussball (MagentaSport)",
+        "Sportdigital Fussball (MagentaTV)",
+        "Sportdigital Fussball (via DAZN)",
+        "Sportdigital Fussball HD (Sky)"
+      ],
+      "groups": [
+        "other",
+        "dazn",
+        "sky"
+      ],
+      "sources": [
+        {
+          "url": "https://fussballgucken.info/fussball-heute?date=2026-12-28",
+          "name": "fußballgucken.info – Tagesplan 2026-12-28"
+        },
+        {
+          "url": "https://fussballgucken.info/match/200601/liga-portugal/maritimo-funchal-sporting-braga",
+          "name": "Übertragungsdetails"
+        },
+        {
+          "url": "https://start.sportdigital.de/tvprogramm/sdf",
+          "name": "Sportdigital: bestätigtes Liveprogramm am 28. Dezember 2026"
+        }
+      ],
+      "verifiedAt": "2026-12-20T23:01:11.448162+00:00"
+    },
+    "dataUpdated": "2026-12-21"
+  },
+  "2026-12-28|FC Porto|CD Nacional Funchal": {
+    "path": "spiel/fc-porto-cd-nacional-funchal-2026-12-28",
+    "game": {
+      "date": "2026-12-28",
+      "time": "21:45",
+      "competition": "Liga Portugal",
+      "country": "Portugal",
+      "home": "FC Porto",
+      "away": "CD Nacional Funchal",
+      "channels": [
+        "blue Sport (CH)",
+        "Sportdigital Fussball",
+        "Sportdigital.de (Livestream)",
+        "Sportdigital+",
+        "Sportdigital Fussball (MagentaSport)",
+        "Sportdigital Fussball (MagentaTV)",
+        "Sportdigital Fussball (via DAZN)",
+        "Sportdigital Fussball HD (Sky)"
+      ],
+      "groups": [
+        "other",
+        "dazn",
+        "sky"
+      ],
+      "sources": [
+        {
+          "url": "https://fussballgucken.info/fussball-heute?date=2026-12-28",
+          "name": "fußballgucken.info – Tagesplan 2026-12-28"
+        },
+        {
+          "url": "https://fussballgucken.info/match/200599/liga-portugal/fc-porto-cd-nacional-funchal",
+          "name": "Übertragungsdetails"
+        },
+        {
+          "url": "https://start.sportdigital.de/tvprogramm/sdf",
+          "name": "Sportdigital: bestätigtes Liveprogramm am 28. Dezember 2026"
+        }
+      ],
+      "verifiedAt": "2026-12-20T23:01:11.402839+00:00"
+    },
+    "dataUpdated": "2026-12-21"
   }
 }
