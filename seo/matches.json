@@ -1,41 +1,4 @@
 {
-  "2026-12-14|FC Obolon Kiew|Epitsentr Kamianets-Podilskyi": {
-    "path": "spiel/fc-obolon-kiew-epitsentr-kamianets-podilskyi-2026-12-14",
-    "game": {
-      "date": "2026-12-14",
-      "time": "12:00",
-      "competition": "Premjer Liha (Ukraine)",
-      "country": "Ukraine",
-      "home": "FC Obolon Kiew",
-      "away": "Epitsentr Kamianets-Podilskyi",
-      "channels": [
-        "OneFootball"
-      ],
-      "groups": [
-        "other"
-      ],
-      "sources": [
-        {
-          "url": "https://fussballgucken.info/fussball-heute?date=2026-12-14",
-          "name": "fußballgucken.info – Tagesplan 2026-12-14"
-        },
-        {
-          "url": "https://fussballgucken.info/match/200013/premjer-liha-ukraine/fc-obolon-kiew-epitsentr-kamianets-podilskyi",
-          "name": "Übertragungsdetails"
-        },
-        {
-          "url": "https://upl.ua/ua/report/view/16009",
-          "name": "Offizielle Anstoßzeit (Europe/Berlin)"
-        },
-        {
-          "url": "https://fussballgucken.info/fussball-heute?date=2026-12-12",
-          "name": "fußballgucken.info – Tagesplan 2026-12-12"
-        }
-      ],
-      "verifiedAt": "2026-12-14T10:45:46.054882+00:00"
-    },
-    "dataUpdated": "2026-12-14"
-  },
   "2026-12-14|Karpaty Lwiw|Krywbas Krywyj Rih": {
     "path": "spiel/karpaty-lwiw-krywbas-krywyj-rih-2026-12-14",
     "game": {
@@ -6622,18 +6585,18 @@
       "home": "VfL Wolfsburg ♀",
       "away": "1. FC Union Berlin ♀",
       "channels": [
+        "DAZN",
         "MagentaSport",
         "Sport1",
-        "DAZN",
         "OneFootball",
         "Sport1 Livestream",
         "Sport1 App",
         "Sport1 (Joyn)"
       ],
       "groups": [
+        "dazn",
         "other",
-        "free",
-        "dazn"
+        "free"
       ],
       "sources": [
         {
@@ -6653,7 +6616,7 @@
           "name": "SPORT1: bestätigter kostenloser Livestream, Sendestart 17:40 Uhr"
         }
       ],
-      "verifiedAt": "2026-12-21T05:28:56.417608+00:00",
+      "verifiedAt": "2026-12-21T17:52:50.958875+00:00",
       "channelLinks": {
         "Sport1 Livestream": "https://wp.sport1.de/tv-video/stream/frauen-bundesliga-live-vfl-wolfsburg-1-fc-union-berlin-13-spieltag__2378316"
       }
@@ -6688,7 +6651,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-21T05:28:56.392966+00:00"
+      "verifiedAt": "2026-12-21T17:52:50.782262+00:00"
     },
     "dataUpdated": "2026-12-21"
   },
@@ -6721,7 +6684,7 @@
           "name": "Athletic Club: offizieller Termin am 21. Dezember 2026, 21:00 Uhr"
         }
       ],
-      "verifiedAt": "2026-12-21T05:28:56.435005+00:00"
+      "verifiedAt": "2026-12-21T17:52:51.498736+00:00"
     },
     "dataUpdated": "2026-12-21"
   },
@@ -6783,7 +6746,7 @@
           "name": "WOW: aktuelles Anbieterprogramm und Live-Streamingangebot"
         }
       ],
-      "verifiedAt": "2026-12-21T05:28:56.427171+00:00",
+      "verifiedAt": "2026-12-21T17:52:50.950647+00:00",
       "channelLinks": {
         "WOW": "https://www.wowtv.de/live-sport/premier-league",
         "Canal+ (via blue Sport, CH)": "https://www.blueplus.ch/de/sport"
@@ -6830,7 +6793,7 @@
           "name": "Sportdigital FUSSBALL: bestätigte Liveübertragung am 21. Dezember, Sendestart 21:40 Uhr"
         }
       ],
-      "verifiedAt": "2026-12-21T05:28:57.036273+00:00",
+      "verifiedAt": "2026-12-21T17:52:51.647705+00:00",
       "channelLinks": {
         "Sportdigital Fussball": "https://start.sportdigital.de/tvprogramm/sdf/51792/FC%2BFamalicao%2B-%2BFC%2BPorto",
         "Sportdigital.de (Livestream)": "https://start.sportdigital.de/tvprogramm/sdf/51792/FC%2BFamalicao%2B-%2BFC%2BPorto",
@@ -6878,7 +6841,7 @@
           "name": "Sportdigital: bestätigte Liveübertragung am 22.12.2026"
         }
       ],
-      "verifiedAt": "2026-12-21T05:28:56.769613+00:00",
+      "verifiedAt": "2026-12-21T17:52:50.844188+00:00",
       "channelLinks": {
         "Sportdigital Fussball": "https://start.sportdigital.de/tvprogramm/sdf/52438/Konyaspor%2B-%2BUemraniyespor",
         "Sportdigital.de (Livestream)": "https://start.sportdigital.de/tvprogramm/sdf/52438/Konyaspor%2B-%2BUemraniyespor",
@@ -6926,7 +6889,7 @@
           "name": "Sportdigital: bestätigte Liveübertragung am 22.12.2026"
         }
       ],
-      "verifiedAt": "2026-12-21T05:28:56.764348+00:00",
+      "verifiedAt": "2026-12-21T17:52:50.897726+00:00",
       "channelLinks": {
         "Sportdigital Fussball": "https://start.sportdigital.de/tvprogramm/sdf/52437/Adana%2B01%2BFK%2B-%2BAmed%2BSK",
         "Sportdigital.de (Livestream)": "https://start.sportdigital.de/tvprogramm/sdf/52437/Adana%2B01%2BFK%2B-%2BAmed%2BSK",
@@ -6975,7 +6938,7 @@
           "name": "Sportdigital: bestätigte Liveübertragung am 22.12.2026"
         }
       ],
-      "verifiedAt": "2026-12-21T07:00:49.670609+00:00",
+      "verifiedAt": "2026-12-21T17:52:50.912972+00:00",
       "channelLinks": {
         "Sportdigital Fussball": "https://start.sportdigital.de/tvprogramm/sdf/51795/Fenerbahce%2B-%2BErzincanspor",
         "Sportdigital.de (Livestream)": "https://start.sportdigital.de/tvprogramm/sdf/51795/Fenerbahce%2B-%2BErzincanspor",
@@ -6994,7 +6957,6 @@
       "home": "Sporting Lissabon",
       "away": "GD Estoril Praia",
       "channels": [
-        "blue Sport (CH)",
         "Sportdigital Fussball",
         "DAZN",
         "OneFootball",
@@ -7024,7 +6986,7 @@
           "name": "Sportdigital: bestätigte Liveübertragung am 22.12.2026"
         }
       ],
-      "verifiedAt": "2026-12-21T05:28:56.744297+00:00",
+      "verifiedAt": "2026-12-21T17:52:51.447371+00:00",
       "channelLinks": {
         "Sportdigital Fussball": "https://start.sportdigital.de/tvprogramm/sdf/51793/Sporting%2BLissabon%2B-%2BGD%2BEstoril%2BPraia",
         "Sportdigital.de (Livestream)": "https://start.sportdigital.de/tvprogramm/sdf/51793/Sporting%2BLissabon%2B-%2BGD%2BEstoril%2BPraia",
@@ -7187,7 +7149,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-21T05:28:56.437100+00:00"
+      "verifiedAt": "2026-12-21T17:52:50.762477+00:00"
     },
     "dataUpdated": "2026-12-21"
   },
@@ -7217,7 +7179,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-21T05:28:56.627037+00:00"
+      "verifiedAt": "2026-12-21T17:52:50.677690+00:00"
     },
     "dataUpdated": "2026-12-21"
   },
@@ -7260,7 +7222,7 @@
           "name": "Sportdigital: bestätigte Liveübertragung am 23. Dezember 2026"
         }
       ],
-      "verifiedAt": "2026-12-21T05:28:58.877846+00:00",
+      "verifiedAt": "2026-12-21T17:52:52.882189+00:00",
       "channelLinks": {
         "Sportdigital Fussball": "https://start.sportdigital.de/tvprogramm/sdf/52462/Bandirmaspor%2B-%2BGen%C3%A7lerbirligi",
         "Sportdigital.de (Livestream)": "https://start.sportdigital.de/tvprogramm/sdf/52462/Bandirmaspor%2B-%2BGen%C3%A7lerbirligi",
@@ -7307,7 +7269,7 @@
           "name": "Sportdigital: bestätigte Liveübertragung am 23. Dezember 2026"
         }
       ],
-      "verifiedAt": "2026-12-21T05:28:58.892298+00:00",
+      "verifiedAt": "2026-12-21T17:52:52.861323+00:00",
       "channelLinks": {
         "Sportdigital Fussball": "https://start.sportdigital.de/tvprogramm/sdf/52463/Sivasspor%2B-%2BSamsunspor",
         "Sportdigital.de (Livestream)": "https://start.sportdigital.de/tvprogramm/sdf/52463/Sivasspor%2B-%2BSamsunspor",
@@ -7360,7 +7322,7 @@
           "name": "Sportdigital FUSSBALL2: Live ab 18:25 Uhr am 23. Dezember"
         }
       ],
-      "verifiedAt": "2026-12-21T05:28:58.902662+00:00",
+      "verifiedAt": "2026-12-21T17:52:53.484219+00:00",
       "channelLinks": {
         "Sportdigital Fussball": "https://start.sportdigital.de/tvprogramm/sdf/52464/Galatasaray%2B-%2BMusspor",
         "Sportdigital.de (Livestream)": "https://start.sportdigital.de/tvprogramm/sdf/52464/Galatasaray%2B-%2BMusspor",
@@ -7406,7 +7368,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-21T07:00:58.905874+00:00"
+      "verifiedAt": "2026-12-21T17:52:53.071295+00:00"
     },
     "dataUpdated": "2026-12-21"
   },
@@ -7446,7 +7408,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-21T07:00:58.915239+00:00"
+      "verifiedAt": "2026-12-21T17:52:53.109161+00:00"
     },
     "dataUpdated": "2026-12-21"
   },
@@ -7780,7 +7742,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-21T05:28:56.382191+00:00"
+      "verifiedAt": "2026-12-21T17:52:50.850513+00:00"
     },
     "dataUpdated": "2026-12-21"
   },
@@ -7809,7 +7771,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-21T05:28:56.720123+00:00"
+      "verifiedAt": "2026-12-21T17:52:51.318184+00:00"
     },
     "dataUpdated": "2026-12-21"
   },
@@ -8307,7 +8269,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-21T05:29:00.563690+00:00"
+      "verifiedAt": "2026-12-21T17:52:54.946900+00:00"
     },
     "dataUpdated": "2026-12-21"
   },
@@ -8348,7 +8310,7 @@
           "name": "Sky: bestätigte individuelle Livekanäle am Boxing Day; Stream bei WOW"
         }
       ],
-      "verifiedAt": "2026-12-21T05:29:00.602290+00:00",
+      "verifiedAt": "2026-12-21T17:52:54.920558+00:00",
       "channelLinks": {
         "WOW": "https://www.wowtv.de/live-sport/premier-league"
       }
@@ -8380,7 +8342,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-21T05:29:00.582152+00:00"
+      "verifiedAt": "2026-12-21T17:52:54.890601+00:00"
     },
     "dataUpdated": "2026-12-21"
   },
@@ -8394,13 +8356,17 @@
       "home": "FC Everton",
       "away": "AFC Sunderland",
       "channels": [
-        "Sky (CH)",
         "Sky Sport 2",
-        "WOW"
+        "Sky Sport Austria 1 (AT)",
+        "Sky Sport Premier League",
+        "Sky Sport Top Event",
+        "Sky (CH)",
+        "WOW",
+        "WOW (AT)"
       ],
       "groups": [
-        "other",
-        "sky"
+        "sky",
+        "other"
       ],
       "sources": [
         {
@@ -8416,7 +8382,7 @@
           "name": "Sky: bestätigte individuelle Livekanäle am Boxing Day; Stream bei WOW"
         }
       ],
-      "verifiedAt": "2026-12-21T05:29:00.899459+00:00",
+      "verifiedAt": "2026-12-21T17:52:55.627009+00:00",
       "channelLinks": {
         "WOW": "https://www.wowtv.de/live-sport/premier-league"
       }
@@ -8433,9 +8399,15 @@
       "home": "FC Fulham",
       "away": "Brighton and Hove Albion",
       "channels": [
-        "Sky (CH)",
+        "Sky Sport Austria 1 (AT)",
         "Sky Sport Mix",
-        "WOW"
+        "Sky Sport Premier League",
+        "Sky Sport Top Event",
+        "Sky Sport UHD",
+        "Sky (CH)",
+        "WOW",
+        "WOW (AT)",
+        "Sky Sport UHD (Sky Q)"
       ],
       "groups": [
         "other",
@@ -8455,7 +8427,7 @@
           "name": "Sky: bestätigte individuelle Livekanäle am Boxing Day; Stream bei WOW"
         }
       ],
-      "verifiedAt": "2026-12-21T05:29:00.460706+00:00",
+      "verifiedAt": "2026-12-21T17:52:54.972489+00:00",
       "channelLinks": {
         "WOW": "https://www.wowtv.de/live-sport/premier-league"
       }
@@ -8472,13 +8444,17 @@
       "home": "Ipswich Town",
       "away": "Brentford FC",
       "channels": [
-        "Sky (CH)",
         "Sky Sport 3",
-        "WOW"
+        "Sky Sport Austria 1 (AT)",
+        "Sky Sport Premier League",
+        "Sky Sport Top Event",
+        "Sky (CH)",
+        "WOW",
+        "WOW (AT)"
       ],
       "groups": [
-        "other",
-        "sky"
+        "sky",
+        "other"
       ],
       "sources": [
         {
@@ -8494,7 +8470,7 @@
           "name": "Sky: bestätigte individuelle Livekanäle am Boxing Day; Stream bei WOW"
         }
       ],
-      "verifiedAt": "2026-12-21T05:29:00.491759+00:00",
+      "verifiedAt": "2026-12-21T17:52:55.012006+00:00",
       "channelLinks": {
         "WOW": "https://www.wowtv.de/live-sport/premier-league"
       }
@@ -8512,9 +8488,13 @@
       "away": "AFC Bournemouth",
       "channels": [
         "Canal+ (via blue Sport, CH)",
-        "Sky (CH)",
         "Sky Sport 1",
-        "WOW"
+        "Sky Sport Austria 1 (AT)",
+        "Sky Sport Premier League",
+        "Sky Sport Top Event",
+        "Sky (CH)",
+        "WOW",
+        "WOW (AT)"
       ],
       "groups": [
         "other",
@@ -8534,7 +8514,7 @@
           "name": "Sky: bestätigte individuelle Livekanäle am Boxing Day; Stream bei WOW"
         }
       ],
-      "verifiedAt": "2026-12-21T05:29:00.420770+00:00",
+      "verifiedAt": "2026-12-21T17:52:55.013639+00:00",
       "channelLinks": {
         "WOW": "https://www.wowtv.de/live-sport/premier-league"
       }
@@ -8566,7 +8546,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-21T05:29:01.142632+00:00"
+      "verifiedAt": "2026-12-21T17:52:55.522421+00:00"
     },
     "dataUpdated": "2026-12-21"
   },
@@ -8581,9 +8561,14 @@
       "away": "FC Liverpool",
       "channels": [
         "Canal+ (via blue Sport, CH)",
-        "Sky (CH)",
+        "Sky Sport Austria 1 (AT)",
         "Sky Sport Premier League",
-        "WOW"
+        "Sky Sport Top Event",
+        "Sky Sport UHD",
+        "Sky (CH)",
+        "WOW",
+        "WOW (AT)",
+        "Sky Sport UHD (Sky Q)"
       ],
       "groups": [
         "other",
@@ -8603,7 +8588,7 @@
           "name": "Sky: bestätigte individuelle Livekanäle am Boxing Day; Stream bei WOW"
         }
       ],
-      "verifiedAt": "2026-12-21T05:29:01.008576+00:00",
+      "verifiedAt": "2026-12-21T17:52:55.700947+00:00",
       "channelLinks": {
         "WOW": "https://www.wowtv.de/live-sport/premier-league"
       }
@@ -8643,7 +8628,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-21T05:29:01.186397+00:00"
+      "verifiedAt": "2026-12-21T17:52:55.779254+00:00"
     },
     "dataUpdated": "2026-12-21"
   },
@@ -8658,9 +8643,14 @@
       "away": "Manchester City",
       "channels": [
         "Canal+ (via blue Sport, CH)",
-        "Sky (CH)",
+        "Sky Sport Austria 1 (AT)",
         "Sky Sport Premier League",
-        "WOW"
+        "Sky Sport Top Event",
+        "Sky Sport UHD",
+        "Sky (CH)",
+        "WOW",
+        "WOW (AT)",
+        "Sky Sport UHD (Sky Q)"
       ],
       "groups": [
         "other",
@@ -8680,7 +8670,7 @@
           "name": "Sky: bestätigte individuelle Livekanäle am Boxing Day; Stream bei WOW"
         }
       ],
-      "verifiedAt": "2026-12-21T05:29:01.152082+00:00",
+      "verifiedAt": "2026-12-21T17:52:55.806972+00:00",
       "channelLinks": {
         "WOW": "https://www.wowtv.de/live-sport/premier-league"
       }
@@ -8712,7 +8702,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-21T05:29:03.109898+00:00"
+      "verifiedAt": "2026-12-21T17:52:57.249362+00:00"
     },
     "dataUpdated": "2026-12-21"
   },
@@ -8749,7 +8739,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-21T05:29:03.075649+00:00"
+      "verifiedAt": "2026-12-21T17:52:57.404522+00:00"
     },
     "dataUpdated": "2026-12-21"
   },
@@ -8778,7 +8768,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-21T05:29:03.070391+00:00"
+      "verifiedAt": "2026-12-21T17:52:57.374097+00:00"
     },
     "dataUpdated": "2026-12-21"
   },
@@ -8807,7 +8797,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-21T05:29:03.093083+00:00"
+      "verifiedAt": "2026-12-21T17:52:57.204713+00:00"
     },
     "dataUpdated": "2026-12-21"
   },
@@ -8822,9 +8812,12 @@
       "away": "FC Chelsea",
       "channels": [
         "Canal+ (via blue Sport, CH)",
-        "Sky (CH)",
+        "Sky Sport Austria 1 (AT)",
         "Sky Sport Premier League",
-        "WOW"
+        "Sky Sport Top Event",
+        "Sky (CH)",
+        "WOW",
+        "WOW (AT)"
       ],
       "groups": [
         "other",
@@ -8844,7 +8837,7 @@
           "name": "Sky: bestätigte Liveübertragung am 27. Dezember, auch bei WOW"
         }
       ],
-      "verifiedAt": "2026-12-21T05:29:02.933489+00:00",
+      "verifiedAt": "2026-12-21T17:52:57.422642+00:00",
       "channelLinks": {
         "WOW": "https://www.wowtv.de/live-sport/premier-league"
       }
@@ -8876,7 +8869,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-21T05:29:03.095516+00:00"
+      "verifiedAt": "2026-12-21T17:52:57.244485+00:00"
     },
     "dataUpdated": "2026-12-21"
   },
@@ -8905,7 +8898,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-21T05:29:03.654369+00:00"
+      "verifiedAt": "2026-12-21T17:52:57.795409+00:00"
     },
     "dataUpdated": "2026-12-21"
   },
@@ -8934,7 +8927,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-21T05:29:03.798149+00:00"
+      "verifiedAt": "2026-12-21T17:52:57.994238+00:00"
     },
     "dataUpdated": "2026-12-21"
   },
@@ -8963,7 +8956,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-21T05:29:03.756728+00:00"
+      "verifiedAt": "2026-12-21T17:52:57.853563+00:00"
     },
     "dataUpdated": "2026-12-21"
   },
@@ -8992,7 +8985,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-21T05:29:03.795305+00:00"
+      "verifiedAt": "2026-12-21T17:52:57.833309+00:00"
     },
     "dataUpdated": "2026-12-21"
   },
@@ -9030,7 +9023,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-21T05:29:03.774664+00:00"
+      "verifiedAt": "2026-12-21T17:52:58.160132+00:00"
     },
     "dataUpdated": "2026-12-21"
   },
@@ -9064,7 +9057,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-21T05:29:03.792385+00:00"
+      "verifiedAt": "2026-12-21T17:52:57.973493+00:00"
     },
     "dataUpdated": "2026-12-21"
   },
@@ -9093,7 +9086,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-21T05:29:04.274638+00:00"
+      "verifiedAt": "2026-12-21T17:52:58.388783+00:00"
     },
     "dataUpdated": "2026-12-21"
   },
@@ -9108,9 +9101,12 @@
       "away": "Nottingham Forest",
       "channels": [
         "Canal+ (via blue Sport, CH)",
-        "Sky (CH)",
+        "Sky Sport Austria 1 (AT)",
         "Sky Sport Premier League",
-        "WOW"
+        "Sky Sport Top Event",
+        "Sky (CH)",
+        "WOW",
+        "WOW (AT)"
       ],
       "groups": [
         "other",
@@ -9130,7 +9126,7 @@
           "name": "Sky: bestätigte Liveübertragung am 27. Dezember, auch bei WOW"
         }
       ],
-      "verifiedAt": "2026-12-21T05:29:04.288817+00:00",
+      "verifiedAt": "2026-12-21T17:52:58.572000+00:00",
       "channelLinks": {
         "WOW": "https://www.wowtv.de/live-sport/premier-league"
       }
@@ -9162,7 +9158,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-21T05:29:04.361233+00:00"
+      "verifiedAt": "2026-12-21T17:52:58.554506+00:00"
     },
     "dataUpdated": "2026-12-21"
   },
@@ -9191,7 +9187,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-21T05:29:04.430748+00:00"
+      "verifiedAt": "2026-12-21T17:52:58.530125+00:00"
     },
     "dataUpdated": "2026-12-21"
   },
@@ -9206,18 +9202,22 @@
       "away": "FC Arsenal",
       "channels": [
         "Canal+ (via blue Sport, CH)",
+        "Sky Sport Austria 1 (AT)",
+        "Sky Sport Premier League",
+        "Sky Sport UHD",
         "RTL+",
         "Sky (CH)",
+        "WOW",
+        "WOW (AT)",
         "RTL+ (MagentaTV)",
         "RTL+ (Prime Video)",
         "RTL+ (Sky Q)",
-        "Sky Sport Premier League",
-        "WOW"
+        "Sky Sport UHD (Sky Q)"
       ],
       "groups": [
         "other",
-        "prime",
-        "sky"
+        "sky",
+        "prime"
       ],
       "sources": [
         {
@@ -9233,7 +9233,7 @@
           "name": "Sky: bestätigte Liveübertragung am 27. Dezember, auch bei WOW"
         }
       ],
-      "verifiedAt": "2026-12-21T05:29:04.409575+00:00",
+      "verifiedAt": "2026-12-21T17:52:58.728300+00:00",
       "channelLinks": {
         "WOW": "https://www.wowtv.de/live-sport/premier-league"
       }
@@ -9277,7 +9277,7 @@
           "name": "Sportdigital: bestätigtes Liveprogramm am 28. Dezember 2026"
         }
       ],
-      "verifiedAt": "2026-12-21T05:29:06.020996+00:00"
+      "verifiedAt": "2026-12-21T17:53:00.434482+00:00"
     },
     "dataUpdated": "2026-12-21"
   },
@@ -9319,7 +9319,7 @@
           "name": "Sportdigital: bestätigtes Liveprogramm am 28. Dezember 2026"
         }
       ],
-      "verifiedAt": "2026-12-21T05:29:05.976400+00:00"
+      "verifiedAt": "2026-12-21T17:53:00.425633+00:00"
     },
     "dataUpdated": "2026-12-21"
   },
@@ -9361,7 +9361,7 @@
           "name": "Sportdigital: bestätigtes Liveprogramm am 28. Dezember 2026"
         }
       ],
-      "verifiedAt": "2026-12-21T05:29:06.015834+00:00"
+      "verifiedAt": "2026-12-21T17:53:00.377606+00:00"
     },
     "dataUpdated": "2026-12-21"
   },
@@ -9389,9 +9389,13 @@
         {
           "url": "https://fussballgucken.info/match/196089/saudi-professional-league/al-riyadh-sc-al-hilal-riad",
           "name": "Übertragungsdetails"
+        },
+        {
+          "url": "https://fussballgucken.info/match/196089/saudi-professional-league/al-riyadh-sc-al-hilal-riad",
+          "name": "FuGu-Übertragungsdetails: DAZN 1 und DAZN, am 21. Dezember bestätigt"
         }
       ],
-      "verifiedAt": "2026-12-21T06:00:42.286235+00:00"
+      "verifiedAt": "2026-12-21T17:52:50.820497+00:00"
     },
     "dataUpdated": "2026-12-21"
   },
@@ -9425,7 +9429,7 @@
           "name": "Sportdigital+: bestätigter kostenpflichtiger Einzelstream mit Datum und Anstoßzeit"
         }
       ],
-      "verifiedAt": "2026-12-21T07:00:49.699311+00:00",
+      "verifiedAt": "2026-12-21T17:52:50.624643+00:00",
       "channelLinks": {
         "Sportdigital.de (Livestream)": "https://start.sportdigital.de/mediathek/37222/Kasimpasa+SK+-+Malatya+Yesilyurtspor",
         "Sportdigital+": "https://start.sportdigital.de/mediathek/37222/Kasimpasa+SK+-+Malatya+Yesilyurtspor"
@@ -9463,7 +9467,7 @@
           "name": "Sportdigital+: bestätigter kostenpflichtiger Einzelstream mit Datum und Anstoßzeit"
         }
       ],
-      "verifiedAt": "2026-12-21T07:00:49.516606+00:00",
+      "verifiedAt": "2026-12-21T17:52:50.654071+00:00",
       "channelLinks": {
         "Sportdigital.de (Livestream)": "https://start.sportdigital.de/mediathek/37224/Istanbul+Basaksehir+-+Bursaspor",
         "Sportdigital+": "https://start.sportdigital.de/mediathek/37224/Istanbul+Basaksehir+-+Bursaspor"
@@ -9501,7 +9505,7 @@
           "name": "Sportdigital+: bestätigter kostenpflichtiger Einzelstream mit Datum und Anstoßzeit"
         }
       ],
-      "verifiedAt": "2026-12-21T07:00:58.901611+00:00",
+      "verifiedAt": "2026-12-21T17:52:52.752386+00:00",
       "channelLinks": {
         "Sportdigital.de (Livestream)": "https://start.sportdigital.de/mediathek/37230/Erzurumspor+-+Antalyaspor",
         "Sportdigital+": "https://start.sportdigital.de/mediathek/37230/Erzurumspor+-+Antalyaspor"
@@ -9539,7 +9543,7 @@
           "name": "Sportdigital+: bestätigter kostenpflichtiger Einzelstream mit Datum und Anstoßzeit"
         }
       ],
-      "verifiedAt": "2026-12-21T07:00:58.955194+00:00",
+      "verifiedAt": "2026-12-21T17:52:52.730257+00:00",
       "channelLinks": {
         "Sportdigital.de (Livestream)": "https://start.sportdigital.de/mediathek/37231/Karag%C3%BCmr%C3%BCk+-+Caykur+Rizespor",
         "Sportdigital+": "https://start.sportdigital.de/mediathek/37231/Karag%C3%BCmr%C3%BCk+-+Caykur+Rizespor"
@@ -9579,9 +9583,13 @@
         {
           "url": "https://fussballgucken.info/match/200364/saudi-super-cup/al-ahli-sfc-al-nassr-fc",
           "name": "Übertragungsdetails"
+        },
+        {
+          "url": "https://webook.com/en/page/saudi-super-cup-2026",
+          "name": "Offizielle Anstoßzeit (Europe/Berlin)"
         }
       ],
-      "verifiedAt": "2026-12-21T07:00:58.819899+00:00"
+      "verifiedAt": "2026-12-21T17:52:52.934443+00:00"
     },
     "dataUpdated": "2026-12-21"
   },
@@ -9615,7 +9623,7 @@
           "name": "Sportdigital+: bestätigter kostenpflichtiger Einzelstream mit Datum und Anstoßzeit"
         }
       ],
-      "verifiedAt": "2026-12-21T07:00:58.863350+00:00",
+      "verifiedAt": "2026-12-21T17:52:52.770437+00:00",
       "channelLinks": {
         "Sportdigital.de (Livestream)": "https://start.sportdigital.de/mediathek/37232/Alanyaspor+-+1461+Trabzon+FK",
         "Sportdigital+": "https://start.sportdigital.de/mediathek/37232/Alanyaspor+-+1461+Trabzon+FK"
@@ -9653,7 +9661,7 @@
           "name": "Sportdigital+: bestätigter kostenpflichtiger Einzelstream mit Datum und Anstoßzeit"
         }
       ],
-      "verifiedAt": "2026-12-21T07:00:58.840377+00:00",
+      "verifiedAt": "2026-12-21T17:52:52.912000+00:00",
       "channelLinks": {
         "Sportdigital.de (Livestream)": "https://start.sportdigital.de/mediathek/37234/Gaziantep+-+Balikesirspor",
         "Sportdigital+": "https://start.sportdigital.de/mediathek/37234/Gaziantep+-+Balikesirspor"
@@ -9691,7 +9699,7 @@
           "name": "Sportdigital+: bestätigter kostenpflichtiger Einzelstream mit Datum und Anstoßzeit"
         }
       ],
-      "verifiedAt": "2026-12-21T07:00:58.929615+00:00",
+      "verifiedAt": "2026-12-21T17:52:53.088840+00:00",
       "channelLinks": {
         "Sportdigital.de (Livestream)": "https://start.sportdigital.de/mediathek/37235/Keci%C3%B6reng%C3%BCc%C3%BC+-+Kocaelispor",
         "Sportdigital+": "https://start.sportdigital.de/mediathek/37235/Keci%C3%B6reng%C3%BCc%C3%BC+-+Kocaelispor"
@@ -9729,7 +9737,7 @@
           "name": "Sportdigital+: bestätigter kostenpflichtiger Einzelstream mit Datum und Anstoßzeit"
         }
       ],
-      "verifiedAt": "2026-12-21T07:00:58.849465+00:00",
+      "verifiedAt": "2026-12-21T17:52:52.958581+00:00",
       "channelLinks": {
         "Sportdigital.de (Livestream)": "https://start.sportdigital.de/mediathek/37236/G%C3%B6ztepe+-+Corum+FK",
         "Sportdigital+": "https://start.sportdigital.de/mediathek/37236/G%C3%B6ztepe+-+Corum+FK"
