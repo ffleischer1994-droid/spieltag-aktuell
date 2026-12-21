@@ -2280,6 +2280,19 @@ for _id, _slug in [(193596, 'coventry-city-fc-chelsea'),
         'name': 'Sky: bestätigte Liveübertragung am 27. Dezember, auch bei WOW',
     }
 
+
+# Preserve the confirmed linear DAZN feed when the source's daily cache lags
+# behind its live detail page (checked on 21 December).
+VERIFIED_BROADCASTS[('2026-12-21', 'https://fussballgucken.info/match/196089/saudi-professional-league/al-riyadh-sc-al-hilal-riad')] = {
+    'channels': ['DAZN', 'DAZN 1'],
+    'url': 'https://fussballgucken.info/match/196089/saudi-professional-league/al-riyadh-sc-al-hilal-riad',
+    'name': 'FuGu-Übertragungsdetails: DAZN 1 und DAZN, am 21. Dezember bestätigt',
+}
+# The final now has named teams and a new source slug; its confirmed kickoff
+# remains 19:00 Kuwait / 17:00 Europe/Berlin.
+VERIFIED_KICKOFFS['https://fussballgucken.info/match/200364/saudi-super-cup/al-ahli-sfc-al-nassr-fc'] = (
+    '2026-12-23', '17:00', 'https://webook.com/en/page/saudi-super-cup-2026')
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--today')
