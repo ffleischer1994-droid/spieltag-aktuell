@@ -9415,5 +9415,35 @@
       "verifiedAt": "2026-12-21T05:29:06.015834+00:00"
     },
     "dataUpdated": "2026-12-21"
+  },
+  "2026-12-21|Al-Riyadh SC|Al-Hilal Riad": {
+    "path": "spiel/al-riyadh-sc-al-hilal-riad-2026-12-21",
+    "game": {
+      "date": "2026-12-21",
+      "time": "15:45",
+      "competition": "Saudi Professional League",
+      "country": "Saudi-Arabien",
+      "home": "Al-Riyadh SC",
+      "away": "Al-Hilal Riad",
+      "channels": [
+        "DAZN",
+        "DAZN 1"
+      ],
+      "groups": [
+        "dazn"
+      ],
+      "sources": [
+        {
+          "url": "https://fussballgucken.info/fussball-heute?date=2026-12-21",
+          "name": "fußballgucken.info – Tagesplan 2026-12-21"
+        },
+        {
+          "url": "https://fussballgucken.info/match/196089/saudi-professional-league/al-riyadh-sc-al-hilal-riad",
+          "name": "Übertragungsdetails"
+        }
+      ],
+      "verifiedAt": "2026-12-21T06:00:42.286235+00:00"
+    },
+    "dataUpdated": "2026-12-21"
   }
 }
