@@ -2293,6 +2293,15 @@ VERIFIED_BROADCASTS[('2026-12-21', 'https://fussballgucken.info/match/196089/sau
 VERIFIED_KICKOFFS['https://fussballgucken.info/match/200364/saudi-super-cup/al-ahli-sfc-al-nassr-fc'] = (
     '2026-12-23', '17:00', 'https://webook.com/en/page/saudi-super-cup-2026')
 
+
+# Sky's dated Boxing Day schedule assigns these simultaneous individual games
+# to Mix/1/2/3. Do not copy the guide's generic Premier League feed to each game.
+for _id, _slug in [(193598, 'fc-everton-afc-sunderland'),
+                   (193599, 'fc-fulham-brighton-and-hove-albion'),
+                   (193601, 'ipswich-town-brentford-fc'),
+                   (193604, 'tottenham-hotspur-afc-bournemouth')]:
+    EXCLUDED_BROADCASTS[('2026-12-26', f'https://fussballgucken.info/match/{_id}/premier-league-england/{_slug}')] = {'Sky Sport Premier League'}
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--today')
