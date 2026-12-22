@@ -1506,38 +1506,6 @@
     },
     "dataUpdated": "2026-12-18"
   },
-  "2026-12-15|Aston Villa (U21)|Borussia Dortmund (U21)": {
-    "path": "spiel/aston-villa-u21-borussia-dortmund-u21-2026-12-15",
-    "game": {
-      "date": "2026-12-15",
-      "time": "20:00",
-      "competition": "Premier League International Cup",
-      "country": "International",
-      "home": "Aston Villa (U21)",
-      "away": "Borussia Dortmund (U21)",
-      "channels": [
-        "BVB-TV"
-      ],
-      "channelLinks": {
-        "BVB-TV": "https://tv.bvb.de/"
-      },
-      "sources": [
-        {
-          "url": "https://www.bvb.de/de/de/aktuelles/news/news.html/Alle-BVB-Uebertragungen-auf-einen-Blick.html",
-          "name": "BVB: bestätigter Livestream und Anstoß um 20 Uhr Europe/Berlin"
-        },
-        {
-          "url": "https://www.bvb.de/de/de/aktuelles/news/news.html/2026/12/3/U23-mit-Rueckenwind-in-den-Jahresendspurt-U17-steht-als-Gruppensieger-fest.html",
-          "name": "BVB: Gegner und Termine im Premier League International Cup"
-        }
-      ],
-      "groups": [
-        "other"
-      ],
-      "verifiedAt": "2026-12-15T16:50:31.717763+00:00"
-    },
-    "dataUpdated": "2026-12-15"
-  },
   "2026-12-17|AS Monaco|Lincoln Red Imps FC": {
     "path": "spiel/as-monaco-lincoln-red-imps-fc-2026-12-17",
     "game": {
@@ -4098,43 +4066,6 @@
       }
     },
     "dataUpdated": "2026-12-19"
-  },
-  "2026-12-15|Zamora CF|Real Betis Balompié": {
-    "path": "spiel/zamora-cf-real-betis-balompie-2026-12-15",
-    "game": {
-      "date": "2026-12-15",
-      "time": "19:00",
-      "competition": "Copa del Rey (Spanien)",
-      "country": "Spanien",
-      "home": "Zamora CF",
-      "away": "Real Betis Balompié",
-      "channels": [
-        "DAZN"
-      ],
-      "groups": [
-        "dazn"
-      ],
-      "sources": [
-        {
-          "url": "https://fussballgucken.info/fussball-heute?date=2026-12-15",
-          "name": "fußballgucken.info – Tagesplan 2026-12-15"
-        },
-        {
-          "url": "https://fussballgucken.info/match/200519/copa-del-rey-spanien/zamora-cf-real-betis-balompie",
-          "name": "Übertragungsdetails"
-        },
-        {
-          "url": "https://rfef.es/es/noticias/fechas-horarios-y-televisiones-de-los-dieciseisavos-de-copa",
-          "name": "RFEF: offizielle Paarung, Wettbewerb und Anstoßzeit"
-        },
-        {
-          "url": "https://dazngroup.com/press-room/copa-del-rey/",
-          "name": "DAZN: bestätigte Copa-del-Rey-Rechte für Deutschland, Österreich und Schweiz bis 2028/29"
-        }
-      ],
-      "verifiedAt": "2026-12-15T16:50:15.787014+00:00"
-    },
-    "dataUpdated": "2026-12-15"
   },
   "2026-12-15|Antequera CF|FC Villarreal": {
     "path": "spiel/antequera-cf-fc-villarreal-2026-12-15",
@@ -8220,6 +8151,7 @@
       "home": "Kilmarnock FC",
       "away": "Glasgow Rangers",
       "channels": [
+        "blue Sport (CH)",
         "Sportdigital Fussball",
         "Sportdigital.de (Livestream)",
         "Sportdigital+",
@@ -8243,7 +8175,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-22T19:15:33.748717+00:00"
+      "verifiedAt": "2026-12-22T22:01:16.833766+00:00"
     },
     "dataUpdated": "2026-12-22"
   },
@@ -8302,6 +8234,7 @@
       "home": "Modena FC",
       "away": "FC Palermo",
       "channels": [
+        "blue Sport (CH)",
         "OneFootball"
       ],
       "groups": [
@@ -8317,7 +8250,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-22T19:15:35.529694+00:00"
+      "verifiedAt": "2026-12-22T22:01:20.139467+00:00"
     },
     "dataUpdated": "2026-12-22"
   },
@@ -8331,6 +8264,7 @@
       "home": "Heart of Midlothian FC",
       "away": "Hibernian FC Edinburgh",
       "channels": [
+        "blue Sport (CH)",
         "Sportdigital Fussball",
         "Sportdigital.de (Livestream)",
         "Sportdigital+",
@@ -8354,7 +8288,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-22T19:15:35.704989+00:00"
+      "verifiedAt": "2026-12-22T22:01:20.186515+00:00"
     },
     "dataUpdated": "2026-12-22"
   },
@@ -8652,6 +8586,7 @@
       "home": "Al-Nassr FC",
       "away": "al-Wasl",
       "channels": [
+        "blue Sport (CH)",
         "Sportdigital1+",
         "Sportdigital1+ (Livestream)",
         "Sportdigital+",
@@ -8672,7 +8607,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-22T19:15:36.239456+00:00"
+      "verifiedAt": "2026-12-22T22:01:23.309022+00:00"
     },
     "dataUpdated": "2026-12-22"
   },
@@ -8686,6 +8621,7 @@
       "home": "FC Cesena",
       "away": "Pisa Sporting Club",
       "channels": [
+        "blue Sport (CH)",
         "OneFootball"
       ],
       "groups": [
@@ -8701,7 +8637,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-22T19:15:36.585293+00:00"
+      "verifiedAt": "2026-12-22T22:01:26.749711+00:00"
     },
     "dataUpdated": "2026-12-22"
   },
@@ -8787,6 +8723,7 @@
       "home": "Sampdoria Genua",
       "away": "Hellas Verona",
       "channels": [
+        "blue Sport (CH)",
         "OneFootball"
       ],
       "groups": [
@@ -8802,7 +8739,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-22T19:15:36.652298+00:00"
+      "verifiedAt": "2026-12-22T22:01:26.737248+00:00"
     },
     "dataUpdated": "2026-12-22"
   },
@@ -8865,6 +8802,7 @@
       "home": "Sydney FC",
       "away": "Macarthur FC",
       "channels": [
+        "blue Sport (CH)",
         "Sportdigital Fussball",
         "Sportdigital.de (Livestream)",
         "Sportdigital+",
@@ -8892,7 +8830,7 @@
           "name": "Sportdigital: bestätigtes Liveprogramm am 28. Dezember 2026"
         }
       ],
-      "verifiedAt": "2026-12-22T19:15:37.434235+00:00"
+      "verifiedAt": "2026-12-22T22:01:23.393520+00:00"
     },
     "dataUpdated": "2026-12-22"
   },
@@ -9370,6 +9308,7 @@
       "home": "Melbourne Victory",
       "away": "Wellington Phoenix",
       "channels": [
+        "blue Sport (CH)",
         "Sportdigital Fussball",
         "Sportdigital.de (Livestream)",
         "Sportdigital+",
@@ -9397,7 +9336,7 @@
           "name": "Sportdigital: bestätigte Liveübertragung am 29. Dezember"
         }
       ],
-      "verifiedAt": "2026-12-22T19:15:38.475373+00:00"
+      "verifiedAt": "2026-12-22T22:01:29.340604+00:00"
     },
     "dataUpdated": "2026-12-22"
   },
@@ -9477,6 +9416,7 @@
       "home": "FC Everton",
       "away": "Manchester City",
       "channels": [
+        "Canal+ (via blue Sport, CH)",
         "Sky Sport Austria 1 (AT)",
         "Sky Sport Premier League",
         "Sky Sport Top Event",
@@ -9505,7 +9445,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-22T19:15:38.540519+00:00"
+      "verifiedAt": "2026-12-22T22:01:29.272728+00:00"
     },
     "dataUpdated": "2026-12-22"
   },
