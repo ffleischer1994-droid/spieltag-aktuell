@@ -2302,6 +2302,13 @@ for _id, _slug in [(193598, 'fc-everton-afc-sunderland'),
                    (193604, 'tottenham-hotspur-afc-bournemouth')]:
     EXCLUDED_BROADCASTS[('2026-12-26', f'https://fussballgucken.info/match/{_id}/premier-league-england/{_slug}')] = {'Sky Sport Premier League'}
 
+# FuGu detail checked on 24 December: linear DAZN 1 video feed in addition to streaming.
+VERIFIED_BROADCASTS[('2026-12-31', 'https://fussballgucken.info/match/200828/saudi-professional-league/al-ittihad-al-taawoun-fc')] = {
+    'channels': ['DAZN', 'DAZN 1'],
+    'url': 'https://fussballgucken.info/match/200828/saudi-professional-league/al-ittihad-al-taawoun-fc',
+    'name': 'FuGu: DAZN und DAZN 1 für Al-Ittihad – Al-Taawoun am 31. Dezember bestätigt',
+}
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--today')
