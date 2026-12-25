@@ -2309,6 +2309,15 @@ VERIFIED_BROADCASTS[('2026-12-31', 'https://fussballgucken.info/match/200828/sau
     'name': 'FuGu: DAZN und DAZN 1 für Al-Ittihad – Al-Taawoun am 31. Dezember bestätigt',
 }
 
+# Sky confirms all seven January 2 games live; FuGu has only CH feeds so far.
+VERIFIED_BROADCASTS[('2027-01-02', 'https://fussballgucken.info/match/193618/premier-league-england/brighton-and-hove-albion-manchester-united')] = {'channels': ['WOW', 'Sky Sport UHD'], 'url': 'https://sport.sky.de/fussball/artikel/premier-league-am-boxing-day-2026-sky-sport-zeigt-bis-anfang-2027-40-spiele-live-alle-termine-konferenzen-und-highlights/13626428/34174', 'name': 'Sky: bestätigte Liveübertragung am 2. Januar'}
+VERIFIED_BROADCASTS[('2027-01-02', 'https://fussballgucken.info/match/193624/premier-league-england/afc-sunderland-hull-city-afc')] = {'channels': ['WOW'], 'url': 'https://sport.sky.de/fussball/artikel/premier-league-am-boxing-day-2026-sky-sport-zeigt-bis-anfang-2027-40-spiele-live-alle-termine-konferenzen-und-highlights/13626428/34174', 'name': 'Sky: bestätigte Liveübertragung am 2. Januar'}
+VERIFIED_BROADCASTS[('2027-01-02', 'https://fussballgucken.info/match/193617/premier-league-england/brentford-fc-crystal-palace')] = {'channels': ['WOW'], 'url': 'https://sport.sky.de/fussball/artikel/premier-league-am-boxing-day-2026-sky-sport-zeigt-bis-anfang-2027-40-spiele-live-alle-termine-konferenzen-und-highlights/13626428/34174', 'name': 'Sky: bestätigte Liveübertragung am 2. Januar'}
+VERIFIED_BROADCASTS[('2027-01-02', 'https://fussballgucken.info/match/193616/premier-league-england/fc-arsenal-ipswich-town')] = {'channels': ['WOW'], 'url': 'https://sport.sky.de/fussball/artikel/premier-league-am-boxing-day-2026-sky-sport-zeigt-bis-anfang-2027-40-spiele-live-alle-termine-konferenzen-und-highlights/13626428/34174', 'name': 'Sky: bestätigte Liveübertragung am 2. Januar'}
+VERIFIED_BROADCASTS[('2027-01-02', 'https://fussballgucken.info/match/193621/premier-league-england/fc-liverpool-coventry-city')] = {'channels': ['WOW', 'Sky Sport UHD'], 'url': 'https://sport.sky.de/fussball/artikel/premier-league-am-boxing-day-2026-sky-sport-zeigt-bis-anfang-2027-40-spiele-live-alle-termine-konferenzen-und-highlights/13626428/34174', 'name': 'Sky: bestätigte Liveübertragung am 2. Januar'}
+VERIFIED_BROADCASTS[('2027-01-02', 'https://fussballgucken.info/match/193623/premier-league-england/nottingham-forest-fc-fulham')] = {'channels': ['WOW'], 'url': 'https://sport.sky.de/fussball/artikel/premier-league-am-boxing-day-2026-sky-sport-zeigt-bis-anfang-2027-40-spiele-live-alle-termine-konferenzen-und-highlights/13626428/34174', 'name': 'Sky: bestätigte Liveübertragung am 2. Januar'}
+VERIFIED_BROADCASTS[('2027-01-02', 'https://fussballgucken.info/match/193615/premier-league-england/afc-bournemouth-aston-villa')] = {'channels': ['WOW', 'Sky Sport UHD'], 'url': 'https://sport.sky.de/fussball/artikel/premier-league-am-boxing-day-2026-sky-sport-zeigt-bis-anfang-2027-40-spiele-live-alle-termine-konferenzen-und-highlights/13626428/34174', 'name': 'Sky: bestätigte Liveübertragung am 2. Januar'}
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--today')
