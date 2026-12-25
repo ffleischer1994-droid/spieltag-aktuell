@@ -1576,6 +1576,31 @@
   },
   {
     "date": "2027-01-01",
+    "time": "13:30",
+    "home": "FC Millwall",
+    "away": "Wolverhampton Wanderers",
+    "competition": "Championship (England)",
+    "country": "England",
+    "channels": [
+      "WOW"
+    ],
+    "sources": [
+      {
+        "url": "https://sport.sky.de/fussball/artikel/premier-league-am-boxing-day-2026-sky-sport-zeigt-bis-anfang-2027-40-spiele-live-alle-termine-konferenzen-und-highlights/13626428/34174",
+        "name": "Sky: bestätigte Liveübertragung am Neujahrstag"
+      },
+      {
+        "url": "https://sport.sky.de/fussball/millwall-vs-wolverhampton/560791",
+        "name": "Sky: Anstoßzeit und Partie bestätigt"
+      }
+    ],
+    "groups": [
+      "sky"
+    ],
+    "verifiedAt": "2026-12-25T23:04:05.064782+00:00"
+  },
+  {
+    "date": "2027-01-01",
     "time": "15:00",
     "competition": "Saudi Professional League",
     "country": "Saudi-Arabien",
@@ -1606,6 +1631,31 @@
       }
     ],
     "verifiedAt": "2026-12-25T21:18:16.263830+00:00"
+  },
+  {
+    "date": "2027-01-01",
+    "time": "16:00",
+    "home": "AFC Wrexham",
+    "away": "Bolton Wanderers",
+    "competition": "Championship (England)",
+    "country": "England",
+    "channels": [
+      "WOW"
+    ],
+    "sources": [
+      {
+        "url": "https://sport.sky.de/fussball/artikel/premier-league-am-boxing-day-2026-sky-sport-zeigt-bis-anfang-2027-40-spiele-live-alle-termine-konferenzen-und-highlights/13626428/34174",
+        "name": "Sky: bestätigte Liveübertragung am Neujahrstag"
+      },
+      {
+        "url": "https://sport.sky.de/fussball/wrexham-vs-bolton/tabelle/560797",
+        "name": "Sky: Anstoßzeit und Partie bestätigt"
+      }
+    ],
+    "groups": [
+      "sky"
+    ],
+    "verifiedAt": "2026-12-25T23:04:05.064806+00:00"
   },
   {
     "date": "2027-01-01",
@@ -1640,6 +1690,31 @@
       }
     ],
     "verifiedAt": "2026-12-25T21:18:16.253075+00:00"
+  },
+  {
+    "date": "2027-01-01",
+    "time": "18:30",
+    "home": "FC Burnley",
+    "away": "Sheffield United",
+    "competition": "Championship (England)",
+    "country": "England",
+    "channels": [
+      "WOW"
+    ],
+    "sources": [
+      {
+        "url": "https://sport.sky.de/fussball/artikel/premier-league-am-boxing-day-2026-sky-sport-zeigt-bis-anfang-2027-40-spiele-live-alle-termine-konferenzen-und-highlights/13626428/34174",
+        "name": "Sky: bestätigte Liveübertragung am Neujahrstag"
+      },
+      {
+        "url": "https://sport.sky.de/fussball/burnley-vs-sheff-utd/560788",
+        "name": "Sky: Anstoßzeit und Partie bestätigt"
+      }
+    ],
+    "groups": [
+      "sky"
+    ],
+    "verifiedAt": "2026-12-25T23:04:05.064809+00:00"
   },
   {
     "date": "2027-01-01",
