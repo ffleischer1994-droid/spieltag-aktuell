@@ -1,400 +1,5 @@
 [
   {
-    "date": "2026-12-26",
-    "time": "09:40",
-    "competition": "A-League (Australien)",
-    "country": "Australien",
-    "home": "Western Sydney Wanderers",
-    "away": "Newcastle United Jets",
-    "channels": [
-      "blue Sport (CH)",
-      "Sportdigital Fussball",
-      "Sportdigital.de (Livestream)",
-      "Sportdigital+",
-      "Sportdigital Fussball (MagentaSport)",
-      "Sportdigital Fussball (MagentaTV)",
-      "Sportdigital Fussball (via DAZN)",
-      "Sportdigital Fussball HD (Sky)"
-    ],
-    "groups": [
-      "other",
-      "dazn",
-      "sky"
-    ],
-    "sources": [
-      {
-        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-26",
-        "name": "fußballgucken.info – Tagesplan 2026-12-26"
-      },
-      {
-        "url": "https://fussballgucken.info/match/200376/a-league-australien/western-sydney-wanderers-newcastle-united-jets",
-        "name": "Übertragungsdetails"
-      }
-    ],
-    "verifiedAt": "2026-12-26T20:06:19.026826+00:00"
-  },
-  {
-    "date": "2026-12-26",
-    "time": "13:30",
-    "competition": "Premier League (England)",
-    "country": "England",
-    "home": "Aston Villa",
-    "away": "Leeds United",
-    "channels": [
-      "Canal+ (via blue Sport, CH)",
-      "Sky Sport Austria 1 (AT)",
-      "Sky Sport Premier League",
-      "Sky Sport Top Event",
-      "Sky Sport UHD",
-      "Sky (CH)",
-      "WOW",
-      "WOW (AT)"
-    ],
-    "groups": [
-      "other",
-      "sky"
-    ],
-    "sources": [
-      {
-        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-26",
-        "name": "fußballgucken.info – Tagesplan 2026-12-26"
-      },
-      {
-        "url": "https://fussballgucken.info/match/193595/premier-league-england/aston-villa-leeds-united",
-        "name": "Übertragungsdetails"
-      },
-      {
-        "url": "https://sport.sky.de/fussball/artikel/premier-league-boxing-day-live-uebertragung-im-tv-stream/12500687/34356",
-        "name": "Sky: bestätigte individuelle Livekanäle am Boxing Day; Stream bei WOW"
-      }
-    ],
-    "verifiedAt": "2026-12-26T20:06:19.075812+00:00",
-    "channelLinks": {
-      "WOW": "https://www.wowtv.de/live-sport/premier-league"
-    }
-  },
-  {
-    "date": "2026-12-26",
-    "time": "13:30",
-    "competition": "Jupiler Pro League (Belgien)",
-    "country": "Belgien",
-    "home": "Club Brügge",
-    "away": "Sporting Charleroi",
-    "channels": [
-      "DAZN"
-    ],
-    "groups": [
-      "dazn"
-    ],
-    "sources": [
-      {
-        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-26",
-        "name": "fußballgucken.info – Tagesplan 2026-12-26"
-      },
-      {
-        "url": "https://fussballgucken.info/match/200671/jupiler-pro-league-belgien/club-bruegge-sporting-charleroi",
-        "name": "Übertragungsdetails"
-      }
-    ],
-    "verifiedAt": "2026-12-26T20:06:18.946975+00:00"
-  },
-  {
-    "date": "2026-12-26",
-    "time": "16:00",
-    "competition": "Premier League (England)",
-    "country": "England",
-    "home": "FC Everton",
-    "away": "AFC Sunderland",
-    "channels": [
-      "Sky Sport 2",
-      "Sky Sport Austria 1 (AT)",
-      "Sky Sport Top Event",
-      "Sky (CH)",
-      "WOW",
-      "WOW (AT)"
-    ],
-    "groups": [
-      "sky",
-      "other"
-    ],
-    "sources": [
-      {
-        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-26",
-        "name": "fußballgucken.info – Tagesplan 2026-12-26"
-      },
-      {
-        "url": "https://fussballgucken.info/match/193598/premier-league-england/fc-everton-afc-sunderland",
-        "name": "Übertragungsdetails"
-      },
-      {
-        "url": "https://sport.sky.de/fussball/artikel/premier-league-boxing-day-live-uebertragung-im-tv-stream/12500687/34356",
-        "name": "Sky: bestätigte individuelle Livekanäle am Boxing Day; Stream bei WOW"
-      }
-    ],
-    "verifiedAt": "2026-12-26T20:06:19.503545+00:00",
-    "channelLinks": {
-      "WOW": "https://www.wowtv.de/live-sport/premier-league"
-    }
-  },
-  {
-    "date": "2026-12-26",
-    "time": "16:00",
-    "competition": "Premier League (England)",
-    "country": "England",
-    "home": "FC Fulham",
-    "away": "Brighton and Hove Albion",
-    "channels": [
-      "Sky Sport Austria 1 (AT)",
-      "Sky Sport Mix",
-      "Sky Sport Top Event",
-      "Sky Sport UHD",
-      "Sky (CH)",
-      "WOW",
-      "WOW (AT)",
-      "Sky Sport UHD (Sky Q)"
-    ],
-    "groups": [
-      "other",
-      "sky"
-    ],
-    "sources": [
-      {
-        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-26",
-        "name": "fußballgucken.info – Tagesplan 2026-12-26"
-      },
-      {
-        "url": "https://fussballgucken.info/match/193599/premier-league-england/fc-fulham-brighton-and-hove-albion",
-        "name": "Übertragungsdetails"
-      },
-      {
-        "url": "https://sport.sky.de/fussball/artikel/premier-league-boxing-day-live-uebertragung-im-tv-stream/12500687/34356",
-        "name": "Sky: bestätigte individuelle Livekanäle am Boxing Day; Stream bei WOW"
-      }
-    ],
-    "verifiedAt": "2026-12-26T20:06:19.056472+00:00",
-    "channelLinks": {
-      "WOW": "https://www.wowtv.de/live-sport/premier-league"
-    }
-  },
-  {
-    "date": "2026-12-26",
-    "time": "16:00",
-    "competition": "Premier League (England)",
-    "country": "England",
-    "home": "Ipswich Town",
-    "away": "Brentford FC",
-    "channels": [
-      "Sky Sport 3",
-      "Sky Sport Austria 1 (AT)",
-      "Sky Sport Top Event",
-      "Sky (CH)",
-      "WOW",
-      "WOW (AT)"
-    ],
-    "groups": [
-      "sky",
-      "other"
-    ],
-    "sources": [
-      {
-        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-26",
-        "name": "fußballgucken.info – Tagesplan 2026-12-26"
-      },
-      {
-        "url": "https://fussballgucken.info/match/193601/premier-league-england/ipswich-town-brentford-fc",
-        "name": "Übertragungsdetails"
-      },
-      {
-        "url": "https://sport.sky.de/fussball/artikel/premier-league-boxing-day-live-uebertragung-im-tv-stream/12500687/34356",
-        "name": "Sky: bestätigte individuelle Livekanäle am Boxing Day; Stream bei WOW"
-      }
-    ],
-    "verifiedAt": "2026-12-26T20:06:19.102092+00:00",
-    "channelLinks": {
-      "WOW": "https://www.wowtv.de/live-sport/premier-league"
-    }
-  },
-  {
-    "date": "2026-12-26",
-    "time": "16:00",
-    "competition": "Premier League (England)",
-    "country": "England",
-    "home": "Tottenham Hotspur",
-    "away": "AFC Bournemouth",
-    "channels": [
-      "Canal+ (via blue Sport, CH)",
-      "Sky Sport 1",
-      "Sky Sport Austria 1 (AT)",
-      "Sky Sport Top Event",
-      "Sky (CH)",
-      "WOW",
-      "WOW (AT)"
-    ],
-    "groups": [
-      "other",
-      "sky"
-    ],
-    "sources": [
-      {
-        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-26",
-        "name": "fußballgucken.info – Tagesplan 2026-12-26"
-      },
-      {
-        "url": "https://fussballgucken.info/match/193604/premier-league-england/tottenham-hotspur-afc-bournemouth",
-        "name": "Übertragungsdetails"
-      },
-      {
-        "url": "https://sport.sky.de/fussball/artikel/premier-league-boxing-day-live-uebertragung-im-tv-stream/12500687/34356",
-        "name": "Sky: bestätigte individuelle Livekanäle am Boxing Day; Stream bei WOW"
-      }
-    ],
-    "verifiedAt": "2026-12-26T20:06:19.125330+00:00",
-    "channelLinks": {
-      "WOW": "https://www.wowtv.de/live-sport/premier-league"
-    }
-  },
-  {
-    "date": "2026-12-26",
-    "time": "17:15",
-    "competition": "Serie B (Italien)",
-    "country": "Italien",
-    "home": "US Avellino 1912",
-    "away": "SS Juve Stabia",
-    "channels": [
-      "OneFootball"
-    ],
-    "groups": [
-      "other"
-    ],
-    "sources": [
-      {
-        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-26",
-        "name": "fußballgucken.info – Tagesplan 2026-12-26"
-      },
-      {
-        "url": "https://fussballgucken.info/match/199592/serie-b-italien/us-avellino-1912-ss-juve-stabia",
-        "name": "Übertragungsdetails"
-      }
-    ],
-    "verifiedAt": "2026-12-26T20:06:19.601303+00:00"
-  },
-  {
-    "date": "2026-12-26",
-    "time": "18:30",
-    "competition": "Premier League (England)",
-    "country": "England",
-    "home": "Hull City AFC",
-    "away": "FC Liverpool",
-    "channels": [
-      "Canal+ (via blue Sport, CH)",
-      "Sky Sport Austria 1 (AT)",
-      "Sky Sport Premier League",
-      "Sky Sport Top Event",
-      "Sky Sport UHD",
-      "Sky (CH)",
-      "WOW",
-      "WOW (AT)",
-      "Sky Sport UHD (Sky Q)"
-    ],
-    "groups": [
-      "other",
-      "sky"
-    ],
-    "sources": [
-      {
-        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-26",
-        "name": "fußballgucken.info – Tagesplan 2026-12-26"
-      },
-      {
-        "url": "https://fussballgucken.info/match/193600/premier-league-england/hull-city-afc-fc-liverpool",
-        "name": "Übertragungsdetails"
-      },
-      {
-        "url": "https://sport.sky.de/fussball/artikel/premier-league-boxing-day-live-uebertragung-im-tv-stream/12500687/34356",
-        "name": "Sky: bestätigte individuelle Livekanäle am Boxing Day; Stream bei WOW"
-      }
-    ],
-    "verifiedAt": "2026-12-26T20:06:19.669279+00:00",
-    "channelLinks": {
-      "WOW": "https://www.wowtv.de/live-sport/premier-league"
-    }
-  },
-  {
-    "date": "2026-12-26",
-    "time": "18:45",
-    "competition": "Scottish Premiership",
-    "country": "Schottland",
-    "home": "Kilmarnock FC",
-    "away": "Glasgow Rangers",
-    "channels": [
-      "blue Sport (CH)",
-      "Sportdigital Fussball",
-      "Sportdigital.de (Livestream)",
-      "Sportdigital+",
-      "Sportdigital Fussball (MagentaSport)",
-      "Sportdigital Fussball (MagentaTV)",
-      "Sportdigital Fussball (via DAZN)",
-      "Sportdigital Fussball HD (Sky)"
-    ],
-    "groups": [
-      "other",
-      "dazn",
-      "sky"
-    ],
-    "sources": [
-      {
-        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-26",
-        "name": "fußballgucken.info – Tagesplan 2026-12-26"
-      },
-      {
-        "url": "https://fussballgucken.info/match/200377/scottish-premiership/kilmarnock-fc-glasgow-rangers",
-        "name": "Übertragungsdetails"
-      }
-    ],
-    "verifiedAt": "2026-12-26T20:06:19.696839+00:00"
-  },
-  {
-    "date": "2026-12-26",
-    "time": "21:00",
-    "competition": "Premier League (England)",
-    "country": "England",
-    "home": "Newcastle United",
-    "away": "Manchester City",
-    "channels": [
-      "Canal+ (via blue Sport, CH)",
-      "Sky Sport Austria 1 (AT)",
-      "Sky Sport Premier League",
-      "Sky Sport Top Event",
-      "Sky Sport UHD",
-      "Sky (CH)",
-      "WOW",
-      "WOW (AT)",
-      "Sky Sport UHD (Sky Q)"
-    ],
-    "groups": [
-      "other",
-      "sky"
-    ],
-    "sources": [
-      {
-        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-26",
-        "name": "fußballgucken.info – Tagesplan 2026-12-26"
-      },
-      {
-        "url": "https://fussballgucken.info/match/193603/premier-league-england/newcastle-united-manchester-city",
-        "name": "Übertragungsdetails"
-      },
-      {
-        "url": "https://sport.sky.de/fussball/artikel/premier-league-boxing-day-live-uebertragung-im-tv-stream/12500687/34356",
-        "name": "Sky: bestätigte individuelle Livekanäle am Boxing Day; Stream bei WOW"
-      }
-    ],
-    "verifiedAt": "2026-12-26T20:06:19.777205+00:00",
-    "channelLinks": {
-      "WOW": "https://www.wowtv.de/live-sport/premier-league"
-    }
-  },
-  {
     "date": "2026-12-27",
     "time": "12:30",
     "competition": "Serie B (Italien)",
@@ -2419,5 +2024,364 @@
       }
     ],
     "verifiedAt": "2026-12-26T20:06:26.649985+00:00"
+  },
+  {
+    "date": "2027-01-03",
+    "time": "12:30",
+    "competition": "Serie A (Italien)",
+    "country": "Italien",
+    "home": "Inter Mailand",
+    "away": "US Sassuolo Calcio",
+    "channels": [
+      "DAZN"
+    ],
+    "groups": [
+      "dazn"
+    ],
+    "sources": [
+      {
+        "url": "https://fussballgucken.info/fussball-heute?date=2027-01-03",
+        "name": "fußballgucken.info – Tagesplan 2027-01-03"
+      },
+      {
+        "url": "https://fussballgucken.info/match/200753/serie-a-italien/inter-mailand-us-sassuolo-calcio",
+        "name": "Übertragungsdetails"
+      }
+    ],
+    "verifiedAt": "2026-12-26T23:02:18.210663+00:00"
+  },
+  {
+    "date": "2027-01-03",
+    "time": "13:00",
+    "competition": "Scottish Premiership",
+    "country": "Schottland",
+    "home": "Glasgow Rangers",
+    "away": "Celtic Glasgow",
+    "channels": [
+      "blue Sport (CH)",
+      "Sportdigital Fussball",
+      "Sportdigital.de (Livestream)",
+      "Sportdigital+",
+      "Sportdigital Fussball (MagentaSport)",
+      "Sportdigital Fussball (MagentaTV)",
+      "Sportdigital Fussball (via DAZN)",
+      "Sportdigital Fussball HD (Sky)"
+    ],
+    "groups": [
+      "other",
+      "dazn",
+      "sky"
+    ],
+    "sources": [
+      {
+        "url": "https://fussballgucken.info/fussball-heute?date=2027-01-03",
+        "name": "fußballgucken.info – Tagesplan 2027-01-03"
+      },
+      {
+        "url": "https://fussballgucken.info/match/200719/scottish-premiership/glasgow-rangers-celtic-glasgow",
+        "name": "Übertragungsdetails"
+      }
+    ],
+    "verifiedAt": "2026-12-26T23:02:18.349873+00:00"
+  },
+  {
+    "date": "2027-01-03",
+    "time": "15:00",
+    "competition": "Serie A (Italien)",
+    "country": "Italien",
+    "home": "Como 1907",
+    "away": "US Lecce",
+    "channels": [
+      "DAZN"
+    ],
+    "groups": [
+      "dazn"
+    ],
+    "sources": [
+      {
+        "url": "https://fussballgucken.info/fussball-heute?date=2027-01-03",
+        "name": "fußballgucken.info – Tagesplan 2027-01-03"
+      },
+      {
+        "url": "https://fussballgucken.info/match/200751/serie-a-italien/como-1907-us-lecce",
+        "name": "Übertragungsdetails"
+      }
+    ],
+    "verifiedAt": "2026-12-26T23:02:18.586634+00:00"
+  },
+  {
+    "date": "2027-01-03",
+    "time": "15:00",
+    "competition": "Premier League (England)",
+    "country": "England",
+    "home": "FC Chelsea",
+    "away": "Newcastle United",
+    "channels": [
+      "Canal+ (via blue Sport, CH)",
+      "Sky (CH)",
+      "WOW",
+      "Sky Sport UHD"
+    ],
+    "groups": [
+      "other",
+      "sky"
+    ],
+    "sources": [
+      {
+        "url": "https://fussballgucken.info/fussball-heute?date=2027-01-03",
+        "name": "fußballgucken.info – Tagesplan 2027-01-03"
+      },
+      {
+        "url": "https://fussballgucken.info/match/193619/premier-league-england/fc-chelsea-newcastle-united",
+        "name": "Übertragungsdetails"
+      },
+      {
+        "url": "https://sport.sky.de/fussball/artikel/premier-league-am-boxing-day-2026-sky-sport-zeigt-bis-anfang-2027-40-spiele-live-alle-termine-konferenzen-und-highlights/13626428/34174",
+        "name": "Sky: bestätigte Liveübertragung in UHD am 3. Januar"
+      }
+    ],
+    "verifiedAt": "2026-12-26T23:02:18.535512+00:00"
+  },
+  {
+    "date": "2027-01-03",
+    "time": "15:00",
+    "competition": "Ligue 1 (Frankreich)",
+    "country": "Frankreich",
+    "home": "Le Mans FC",
+    "away": "Olympique Lyon",
+    "channels": [
+      "DAZN"
+    ],
+    "groups": [
+      "dazn"
+    ],
+    "sources": [
+      {
+        "url": "https://fussballgucken.info/fussball-heute?date=2027-01-03",
+        "name": "fußballgucken.info – Tagesplan 2027-01-03"
+      },
+      {
+        "url": "https://fussballgucken.info/match/200696/ligue-1-frankreich/le-mans-fc-olympique-lyon",
+        "name": "Übertragungsdetails"
+      }
+    ],
+    "verifiedAt": "2026-12-26T23:02:18.362388+00:00"
+  },
+  {
+    "date": "2027-01-03",
+    "time": "15:00",
+    "competition": "Serie A (Italien)",
+    "country": "Italien",
+    "home": "Udinese Calcio",
+    "away": "Atalanta Bergamo",
+    "channels": [
+      "DAZN"
+    ],
+    "groups": [
+      "dazn"
+    ],
+    "sources": [
+      {
+        "url": "https://fussballgucken.info/fussball-heute?date=2027-01-03",
+        "name": "fußballgucken.info – Tagesplan 2027-01-03"
+      },
+      {
+        "url": "https://fussballgucken.info/match/200757/serie-a-italien/udinese-calcio-atalanta-bergamo",
+        "name": "Übertragungsdetails"
+      }
+    ],
+    "verifiedAt": "2026-12-26T23:02:18.376461+00:00"
+  },
+  {
+    "date": "2027-01-03",
+    "time": "15:30",
+    "competition": "Scottish Premiership",
+    "country": "Schottland",
+    "home": "St. Mirren FC",
+    "away": "FC Aberdeen",
+    "channels": [
+      "blue Sport (CH)",
+      "Sportdigital Fussball",
+      "Sportdigital.de (Livestream)",
+      "Sportdigital+",
+      "Sportdigital Fussball (MagentaSport)",
+      "Sportdigital Fussball (MagentaTV)",
+      "Sportdigital Fussball (via DAZN)",
+      "Sportdigital Fussball HD (Sky)"
+    ],
+    "groups": [
+      "other",
+      "dazn",
+      "sky"
+    ],
+    "sources": [
+      {
+        "url": "https://fussballgucken.info/fussball-heute?date=2027-01-03",
+        "name": "fußballgucken.info – Tagesplan 2027-01-03"
+      },
+      {
+        "url": "https://fussballgucken.info/match/200720/scottish-premiership/st-mirren-fc-fc-aberdeen",
+        "name": "Übertragungsdetails"
+      }
+    ],
+    "verifiedAt": "2026-12-26T23:02:18.510099+00:00"
+  },
+  {
+    "date": "2027-01-03",
+    "time": "17:15",
+    "competition": "Ligue 1 (Frankreich)",
+    "country": "Frankreich",
+    "home": "OSC Lille",
+    "away": "Racing Straßburg",
+    "channels": [
+      "DAZN"
+    ],
+    "groups": [
+      "dazn"
+    ],
+    "sources": [
+      {
+        "url": "https://fussballgucken.info/fussball-heute?date=2027-01-03",
+        "name": "fußballgucken.info – Tagesplan 2027-01-03"
+      },
+      {
+        "url": "https://fussballgucken.info/match/200698/ligue-1-frankreich/osc-lille-racing-strassburg",
+        "name": "Übertragungsdetails"
+      }
+    ],
+    "verifiedAt": "2026-12-26T23:02:18.637148+00:00"
+  },
+  {
+    "date": "2027-01-03",
+    "time": "17:15",
+    "competition": "Ligue 1 (Frankreich)",
+    "country": "Frankreich",
+    "home": "Paris FC",
+    "away": "Le Havre AC",
+    "channels": [
+      "DAZN"
+    ],
+    "groups": [
+      "dazn"
+    ],
+    "sources": [
+      {
+        "url": "https://fussballgucken.info/fussball-heute?date=2027-01-03",
+        "name": "fußballgucken.info – Tagesplan 2027-01-03"
+      },
+      {
+        "url": "https://fussballgucken.info/match/200701/ligue-1-frankreich/paris-fc-le-havre-ac",
+        "name": "Übertragungsdetails"
+      }
+    ],
+    "verifiedAt": "2026-12-26T23:02:18.627614+00:00"
+  },
+  {
+    "date": "2027-01-03",
+    "time": "17:30",
+    "competition": "Premier League (England)",
+    "country": "England",
+    "home": "Manchester City",
+    "away": "Tottenham Hotspur",
+    "channels": [
+      "Canal+ (via blue Sport, CH)",
+      "Sky (CH)",
+      "WOW",
+      "Sky Sport UHD"
+    ],
+    "groups": [
+      "other",
+      "sky"
+    ],
+    "sources": [
+      {
+        "url": "https://fussballgucken.info/fussball-heute?date=2027-01-03",
+        "name": "fußballgucken.info – Tagesplan 2027-01-03"
+      },
+      {
+        "url": "https://fussballgucken.info/match/193622/premier-league-england/manchester-city-tottenham-hotspur",
+        "name": "Übertragungsdetails"
+      },
+      {
+        "url": "https://sport.sky.de/fussball/artikel/premier-league-am-boxing-day-2026-sky-sport-zeigt-bis-anfang-2027-40-spiele-live-alle-termine-konferenzen-und-highlights/13626428/34174",
+        "name": "Sky: bestätigte Liveübertragung in UHD am 3. Januar"
+      }
+    ],
+    "verifiedAt": "2026-12-26T23:02:18.635972+00:00"
+  },
+  {
+    "date": "2027-01-03",
+    "time": "18:00",
+    "competition": "Serie A (Italien)",
+    "country": "Italien",
+    "home": "Parma Calcio 1913",
+    "away": "SSC Neapel",
+    "channels": [
+      "DAZN"
+    ],
+    "groups": [
+      "dazn"
+    ],
+    "sources": [
+      {
+        "url": "https://fussballgucken.info/fussball-heute?date=2027-01-03",
+        "name": "fußballgucken.info – Tagesplan 2027-01-03"
+      },
+      {
+        "url": "https://fussballgucken.info/match/200755/serie-a-italien/parma-calcio-1913-ssc-neapel",
+        "name": "Übertragungsdetails"
+      }
+    ],
+    "verifiedAt": "2026-12-26T23:02:18.677515+00:00"
+  },
+  {
+    "date": "2027-01-03",
+    "time": "20:45",
+    "competition": "Serie A (Italien)",
+    "country": "Italien",
+    "home": "FC Bologna",
+    "away": "Juventus Turin",
+    "channels": [
+      "DAZN"
+    ],
+    "groups": [
+      "dazn"
+    ],
+    "sources": [
+      {
+        "url": "https://fussballgucken.info/fussball-heute?date=2027-01-03",
+        "name": "fußballgucken.info – Tagesplan 2027-01-03"
+      },
+      {
+        "url": "https://fussballgucken.info/match/200749/serie-a-italien/fc-bologna-juventus-turin",
+        "name": "Übertragungsdetails"
+      }
+    ],
+    "verifiedAt": "2026-12-26T23:02:18.706752+00:00"
+  },
+  {
+    "date": "2027-01-03",
+    "time": "20:45",
+    "competition": "Ligue 1 (Frankreich)",
+    "country": "Frankreich",
+    "home": "RC Lens",
+    "away": "Paris Saint-Germain",
+    "channels": [
+      "DAZN"
+    ],
+    "groups": [
+      "dazn"
+    ],
+    "sources": [
+      {
+        "url": "https://fussballgucken.info/fussball-heute?date=2027-01-03",
+        "name": "fußballgucken.info – Tagesplan 2027-01-03"
+      },
+      {
+        "url": "https://fussballgucken.info/match/200697/ligue-1-frankreich/rc-lens-paris-st-germain",
+        "name": "Übertragungsdetails"
+      }
+    ],
+    "verifiedAt": "2026-12-26T23:02:18.660548+00:00"
   }
 ]
