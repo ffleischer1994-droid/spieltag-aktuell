@@ -1,130 +1,4 @@
 {
-  "2026-12-20|AC Florenz|FC Bologna": {
-    "path": "spiel/ac-florenz-fc-bologna-2026-12-20",
-    "game": {
-      "date": "2026-12-20",
-      "time": "12:30",
-      "competition": "Serie A (Italien)",
-      "country": "Italien",
-      "home": "AC Florenz",
-      "away": "FC Bologna",
-      "channels": [
-        "DAZN"
-      ],
-      "groups": [
-        "dazn"
-      ],
-      "sources": [
-        {
-          "url": "https://fussballgucken.info/fussball-heute?date=2026-12-20",
-          "name": "fußballgucken.info – Tagesplan 2026-12-20"
-        },
-        {
-          "url": "https://fussballgucken.info/match/199786/serie-a-italien/ac-florenz-fc-bologna",
-          "name": "Übertragungsdetails"
-        }
-      ],
-      "verifiedAt": "2026-12-20T20:00:15.131427+00:00"
-    },
-    "dataUpdated": "2026-12-20"
-  },
-  "2026-12-20|FC Aberdeen|Celtic Glasgow": {
-    "path": "spiel/fc-aberdeen-celtic-glasgow-2026-12-20",
-    "game": {
-      "date": "2026-12-20",
-      "time": "13:00",
-      "competition": "Scottish Premiership",
-      "country": "Schottland",
-      "home": "FC Aberdeen",
-      "away": "Celtic Glasgow",
-      "channels": [
-        "blue Sport (CH)",
-        "Sportdigital Fussball 2",
-        "Sportdigital.de (Livestream)",
-        "Sportdigital+"
-      ],
-      "groups": [
-        "other"
-      ],
-      "sources": [
-        {
-          "url": "https://fussballgucken.info/fussball-heute?date=2026-12-20",
-          "name": "fußballgucken.info – Tagesplan 2026-12-20"
-        },
-        {
-          "url": "https://fussballgucken.info/match/200366/scottish-premiership/fc-aberdeen-celtic-glasgow",
-          "name": "Übertragungsdetails"
-        }
-      ],
-      "verifiedAt": "2026-12-20T20:00:15.105343+00:00"
-    },
-    "dataUpdated": "2026-12-20"
-  },
-  "2026-12-20|FC Arsenal (U21)|Manchester City (U21)": {
-    "path": "spiel/fc-arsenal-u21-manchester-city-u21-2026-12-20",
-    "game": {
-      "date": "2026-12-20",
-      "time": "13:00",
-      "competition": "Premier League 2 (England)",
-      "country": "England",
-      "home": "FC Arsenal (U21)",
-      "away": "Manchester City (U21)",
-      "channels": [
-        "OneFootball"
-      ],
-      "groups": [
-        "other"
-      ],
-      "sources": [
-        {
-          "url": "https://fussballgucken.info/fussball-heute?date=2026-12-20",
-          "name": "fußballgucken.info – Tagesplan 2026-12-20"
-        },
-        {
-          "url": "https://fussballgucken.info/match/200175/premier-league-2-england/fc-arsenal-u21-manchester-city-u21",
-          "name": "Übertragungsdetails"
-        }
-      ],
-      "verifiedAt": "2026-12-20T20:00:15.098290+00:00"
-    },
-    "dataUpdated": "2026-12-20"
-  },
-  "2026-12-20|Manchester City ♀|LFC Everton ♀": {
-    "path": "spiel/manchester-city-frauen-lfc-everton-frauen-2026-12-20",
-    "game": {
-      "date": "2026-12-20",
-      "time": "13:00",
-      "competition": "WSL - Women's Super League (England)",
-      "country": "England",
-      "home": "Manchester City ♀",
-      "away": "LFC Everton ♀",
-      "channels": [
-        "blue Sport (CH)",
-        "Sportdigital1+",
-        "OneFootball",
-        "Sportdigital1+ (Livestream)",
-        "Sportdigital+",
-        "Sportdigital1+ HD (MagentaTV)",
-        "Sportdigital1+ HD (Sky)"
-      ],
-      "groups": [
-        "other",
-        "sky"
-      ],
-      "sources": [
-        {
-          "url": "https://fussballgucken.info/fussball-heute?date=2026-12-20",
-          "name": "fußballgucken.info – Tagesplan 2026-12-20"
-        },
-        {
-          "url": "https://fussballgucken.info/match/199815/wsl-women-s-super-league-england/manchester-city-frauen-lfc-everton-frauen",
-          "name": "Übertragungsdetails"
-        }
-      ],
-      "verifiedAt": "2026-12-20T20:00:15.081764+00:00"
-    },
-    "dataUpdated": "2026-12-20"
-  },
   "2026-12-20|1. FC Heidenheim 1846|Eintracht Braunschweig": {
     "path": "spiel/1-fc-heidenheim-1846-eintracht-braunschweig-2026-12-20",
     "game": {
@@ -2632,44 +2506,6 @@
     },
     "dataUpdated": "2026-12-20"
   },
-  "2026-12-20|Charlton Athletic ♀|FC Arsenal WFC ♀": {
-    "path": "spiel/charlton-athletic-frauen-fc-arsenal-wfc-frauen-2026-12-20",
-    "game": {
-      "date": "2026-12-20",
-      "time": "13:00",
-      "competition": "WSL - Women's Super League (England)",
-      "country": "England",
-      "home": "Charlton Athletic ♀",
-      "away": "FC Arsenal WFC ♀",
-      "channels": [
-        "Sportdigital1+ (Livestream)",
-        "Sportdigital+"
-      ],
-      "groups": [
-        "other"
-      ],
-      "sources": [
-        {
-          "url": "https://fussballgucken.info/fussball-heute?date=2026-12-20",
-          "name": "fußballgucken.info – Tagesplan 2026-12-20"
-        },
-        {
-          "url": "https://fussballgucken.info/match/199811/wsl-women-s-super-league-england/charlton-athletic-frauen-fc-arsenal-wfc-frauen",
-          "name": "Übertragungsdetails"
-        },
-        {
-          "url": "https://start.sportdigital.de/mediathek/37192/Charlton+Athletic+-+Arsenal+FC",
-          "name": "SPORTDIGITAL+: bestätigter Live-Videostream, 20. Dezember 13:00 Uhr"
-        }
-      ],
-      "verifiedAt": "2026-12-20T20:00:15.065020+00:00",
-      "channelLinks": {
-        "Sportdigital1+ (Livestream)": "https://start.sportdigital.de/mediathek/37192/Charlton+Athletic+-+Arsenal+FC",
-        "Sportdigital+": "https://start.sportdigital.de/mediathek/37192/Charlton+Athletic+-+Arsenal+FC"
-      }
-    },
-    "dataUpdated": "2026-12-20"
-  },
   "2026-12-20|FC Liverpool ♀|Crystal Palace ♀": {
     "path": "spiel/fc-liverpool-frauen-crystal-palace-frauen-2026-12-20",
     "game": {
@@ -3211,7 +3047,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-27T05:37:42.808665+00:00"
+      "verifiedAt": "2026-12-27T15:17:49.322306+00:00"
     },
     "dataUpdated": "2026-12-27"
   },
@@ -3249,7 +3085,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-27T05:37:42.820597+00:00"
+      "verifiedAt": "2026-12-27T15:17:49.418418+00:00"
     },
     "dataUpdated": "2026-12-27"
   },
@@ -3278,7 +3114,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-27T05:37:42.796294+00:00"
+      "verifiedAt": "2026-12-27T15:17:49.319187+00:00"
     },
     "dataUpdated": "2026-12-27"
   },
@@ -3307,7 +3143,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-27T05:37:42.680004+00:00"
+      "verifiedAt": "2026-12-27T15:17:49.251745+00:00"
     },
     "dataUpdated": "2026-12-27"
   },
@@ -3347,7 +3183,7 @@
           "name": "Sky: bestätigte Liveübertragung am 27. Dezember, auch bei WOW"
         }
       ],
-      "verifiedAt": "2026-12-27T05:37:42.834517+00:00",
+      "verifiedAt": "2026-12-27T15:17:49.437581+00:00",
       "channelLinks": {
         "WOW": "https://www.wowtv.de/live-sport/premier-league"
       }
@@ -3379,7 +3215,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-27T05:37:42.652234+00:00"
+      "verifiedAt": "2026-12-27T15:17:49.297202+00:00"
     },
     "dataUpdated": "2026-12-27"
   },
@@ -3408,7 +3244,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-27T05:37:43.234471+00:00"
+      "verifiedAt": "2026-12-27T15:17:49.908599+00:00"
     },
     "dataUpdated": "2026-12-27"
   },
@@ -3437,7 +3273,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-27T05:37:43.414815+00:00"
+      "verifiedAt": "2026-12-27T15:17:49.964271+00:00"
     },
     "dataUpdated": "2026-12-27"
   },
@@ -3466,7 +3302,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-27T05:37:43.427068+00:00"
+      "verifiedAt": "2026-12-27T15:17:49.975942+00:00"
     },
     "dataUpdated": "2026-12-27"
   },
@@ -3495,7 +3331,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-27T05:37:43.221891+00:00"
+      "verifiedAt": "2026-12-27T15:17:49.951963+00:00"
     },
     "dataUpdated": "2026-12-27"
   },
@@ -3533,7 +3369,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-27T05:37:43.560705+00:00"
+      "verifiedAt": "2026-12-27T15:17:50.215833+00:00"
     },
     "dataUpdated": "2026-12-27"
   },
@@ -3568,7 +3404,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-27T05:37:43.548196+00:00"
+      "verifiedAt": "2026-12-27T15:17:50.234283+00:00"
     },
     "dataUpdated": "2026-12-27"
   },
@@ -3598,7 +3434,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-27T05:37:43.915873+00:00"
+      "verifiedAt": "2026-12-27T15:17:50.687746+00:00"
     },
     "dataUpdated": "2026-12-27"
   },
@@ -3638,7 +3474,7 @@
           "name": "Sky: bestätigte Liveübertragung am 27. Dezember, auch bei WOW"
         }
       ],
-      "verifiedAt": "2026-12-27T05:37:44.024290+00:00",
+      "verifiedAt": "2026-12-27T15:17:50.763921+00:00",
       "channelLinks": {
         "WOW": "https://www.wowtv.de/live-sport/premier-league"
       }
@@ -3670,7 +3506,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-27T05:37:44.188439+00:00"
+      "verifiedAt": "2026-12-27T15:17:50.591269+00:00"
     },
     "dataUpdated": "2026-12-27"
   },
@@ -3700,7 +3536,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-27T05:37:44.185593+00:00"
+      "verifiedAt": "2026-12-27T15:17:50.787402+00:00"
     },
     "dataUpdated": "2026-12-27"
   },
@@ -3746,7 +3582,7 @@
           "name": "Sky: bestätigte Liveübertragung am 27. Dezember, auch bei WOW"
         }
       ],
-      "verifiedAt": "2026-12-27T05:37:44.288360+00:00",
+      "verifiedAt": "2026-12-27T15:17:51.022800+00:00",
       "channelLinks": {
         "WOW": "https://www.wowtv.de/live-sport/premier-league"
       }
@@ -3791,7 +3627,7 @@
           "name": "Sportdigital: bestätigtes Liveprogramm am 28. Dezember 2026"
         }
       ],
-      "verifiedAt": "2026-12-27T05:37:42.708174+00:00"
+      "verifiedAt": "2026-12-27T15:17:49.295079+00:00"
     },
     "dataUpdated": "2026-12-27"
   },
@@ -3833,7 +3669,7 @@
           "name": "Sportdigital: bestätigtes Liveprogramm am 28. Dezember 2026"
         }
       ],
-      "verifiedAt": "2026-12-27T05:37:42.696475+00:00"
+      "verifiedAt": "2026-12-27T15:17:49.266275+00:00"
     },
     "dataUpdated": "2026-12-27"
   },
@@ -3875,7 +3711,7 @@
           "name": "Sportdigital: bestätigtes Liveprogramm am 28. Dezember 2026"
         }
       ],
-      "verifiedAt": "2026-12-27T05:37:42.677606+00:00"
+      "verifiedAt": "2026-12-27T15:17:49.273827+00:00"
     },
     "dataUpdated": "2026-12-27"
   },
@@ -4297,7 +4133,7 @@
           "name": "Sportdigital: bestätigte Liveübertragung am 29. Dezember"
         }
       ],
-      "verifiedAt": "2026-12-27T05:37:44.209399+00:00"
+      "verifiedAt": "2026-12-27T15:17:50.939595+00:00"
     },
     "dataUpdated": "2026-12-27"
   },
@@ -4330,7 +4166,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-27T05:37:44.191738+00:00"
+      "verifiedAt": "2026-12-27T15:17:50.976910+00:00"
     },
     "dataUpdated": "2026-12-27"
   },
@@ -4363,7 +4199,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-27T05:37:44.157103+00:00"
+      "verifiedAt": "2026-12-27T15:17:50.964567+00:00"
     },
     "dataUpdated": "2026-12-27"
   },
@@ -4406,7 +4242,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-27T05:37:44.240841+00:00"
+      "verifiedAt": "2026-12-27T15:17:50.990928+00:00"
     },
     "dataUpdated": "2026-12-27"
   },
@@ -4449,7 +4285,7 @@
           "name": "Sportdigital: bestätigte Liveübertragung am 29. Dezember"
         }
       ],
-      "verifiedAt": "2026-12-27T05:37:44.222052+00:00"
+      "verifiedAt": "2026-12-27T15:17:50.961552+00:00"
     },
     "dataUpdated": "2026-12-27"
   },
@@ -4491,7 +4327,7 @@
           "name": "Sportdigital: bestätigte Liveübertragung am 30. Dezember ab 09:35 Uhr"
         }
       ],
-      "verifiedAt": "2026-12-27T05:37:46.013384+00:00"
+      "verifiedAt": "2026-12-27T15:17:53.004407+00:00"
     },
     "dataUpdated": "2026-12-27"
   },
@@ -4531,7 +4367,7 @@
           "name": "Sky Sport: alle sieben Spiele am 30. Dezember einzeln und in Konferenz live"
         }
       ],
-      "verifiedAt": "2026-12-27T05:37:46.046163+00:00"
+      "verifiedAt": "2026-12-27T15:17:52.962173+00:00"
     },
     "dataUpdated": "2026-12-27"
   },
@@ -4571,7 +4407,7 @@
           "name": "Sky Sport: alle sieben Spiele am 30. Dezember einzeln und in Konferenz live"
         }
       ],
-      "verifiedAt": "2026-12-27T05:37:46.060120+00:00"
+      "verifiedAt": "2026-12-27T15:17:52.970544+00:00"
     },
     "dataUpdated": "2026-12-27"
   },
@@ -4611,7 +4447,7 @@
           "name": "Sky Sport: alle sieben Spiele am 30. Dezember einzeln und in Konferenz live"
         }
       ],
-      "verifiedAt": "2026-12-27T05:37:46.072993+00:00"
+      "verifiedAt": "2026-12-27T15:17:52.938485+00:00"
     },
     "dataUpdated": "2026-12-27"
   },
@@ -4651,7 +4487,7 @@
           "name": "Sky Sport: alle sieben Spiele am 30. Dezember einzeln und in Konferenz live"
         }
       ],
-      "verifiedAt": "2026-12-27T05:37:46.085575+00:00"
+      "verifiedAt": "2026-12-27T15:17:52.999101+00:00"
     },
     "dataUpdated": "2026-12-27"
   },
@@ -4692,7 +4528,7 @@
           "name": "Sky Sport: alle sieben Spiele am 30. Dezember einzeln und in Konferenz live"
         }
       ],
-      "verifiedAt": "2026-12-27T05:37:46.028034+00:00"
+      "verifiedAt": "2026-12-27T15:17:53.002856+00:00"
     },
     "dataUpdated": "2026-12-27"
   },
@@ -4734,7 +4570,7 @@
           "name": "Dundee United: Gegner Celtic und Anstoß am 30. Dezember, 19:45 Uhr GMT bestätigt"
         }
       ],
-      "verifiedAt": "2026-12-27T05:37:46.861848+00:00"
+      "verifiedAt": "2026-12-27T15:17:53.751553+00:00"
     },
     "dataUpdated": "2026-12-27"
   },
@@ -4773,7 +4609,7 @@
           "name": "Sky Sport: alle sieben Spiele am 30. Dezember einzeln und in Konferenz live"
         }
       ],
-      "verifiedAt": "2026-12-27T05:37:46.826486+00:00"
+      "verifiedAt": "2026-12-27T15:17:53.768251+00:00"
     },
     "dataUpdated": "2026-12-27"
   },
@@ -4809,7 +4645,7 @@
           "name": "Sky Sport: alle sieben Spiele am 30. Dezember einzeln und in Konferenz live"
         }
       ],
-      "verifiedAt": "2026-12-27T05:37:46.868863+00:00"
+      "verifiedAt": "2026-12-27T15:17:53.785023+00:00"
     },
     "dataUpdated": "2026-12-27"
   },
@@ -4851,7 +4687,7 @@
           "name": "Sportdigital: bestätigte Liveübertragung am 31. Dezember ab 08:55 Uhr"
         }
       ],
-      "verifiedAt": "2026-12-27T05:37:45.608553+00:00"
+      "verifiedAt": "2026-12-27T15:17:52.847145+00:00"
     },
     "dataUpdated": "2026-12-27"
   },
@@ -4885,7 +4721,7 @@
           "name": "FuGu: DAZN und DAZN 1 für Al-Ittihad – Al-Taawoun am 31. Dezember bestätigt"
         }
       ],
-      "verifiedAt": "2026-12-27T05:37:45.638753+00:00"
+      "verifiedAt": "2026-12-27T15:17:52.840167+00:00"
     },
     "dataUpdated": "2026-12-27"
   },
@@ -4922,7 +4758,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-27T05:37:46.982178+00:00"
+      "verifiedAt": "2026-12-27T15:17:54.785521+00:00"
     },
     "dataUpdated": "2026-12-27"
   },
@@ -4960,7 +4796,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-27T05:37:46.970982+00:00"
+      "verifiedAt": "2026-12-27T15:17:54.770206+00:00"
     },
     "dataUpdated": "2026-12-27"
   },
@@ -4996,7 +4832,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-27T05:37:46.958660+00:00"
+      "verifiedAt": "2026-12-27T15:17:54.757779+00:00"
     },
     "dataUpdated": "2026-12-27"
   },
@@ -5034,7 +4870,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-27T05:37:48.459955+00:00"
+      "verifiedAt": "2026-12-27T15:17:55.423404+00:00"
     },
     "dataUpdated": "2026-12-27"
   },
@@ -5063,7 +4899,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-27T05:37:48.423232+00:00"
+      "verifiedAt": "2026-12-27T15:17:55.239078+00:00"
     },
     "dataUpdated": "2026-12-27"
   },
@@ -5104,7 +4940,7 @@
           "name": "Sky: alle sieben Partien am 2. Januar live, drei davon UHD"
         }
       ],
-      "verifiedAt": "2026-12-27T05:37:48.293180+00:00"
+      "verifiedAt": "2026-12-27T15:17:55.226021+00:00"
     },
     "dataUpdated": "2026-12-27"
   },
@@ -5143,7 +4979,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-27T11:01:44.550166+00:00"
+      "verifiedAt": "2026-12-27T15:17:55.427613+00:00"
     },
     "dataUpdated": "2026-12-27"
   },
@@ -5172,7 +5008,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-27T05:37:48.410539+00:00"
+      "verifiedAt": "2026-12-27T15:17:55.269458+00:00"
     },
     "dataUpdated": "2026-12-27"
   },
@@ -5201,7 +5037,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-27T05:37:48.472286+00:00"
+      "verifiedAt": "2026-12-27T15:17:55.257451+00:00"
     },
     "dataUpdated": "2026-12-27"
   },
@@ -5241,7 +5077,7 @@
           "name": "Sky: alle sieben Partien am 2. Januar live, drei davon UHD"
         }
       ],
-      "verifiedAt": "2026-12-27T05:37:48.892405+00:00"
+      "verifiedAt": "2026-12-27T15:17:55.872759+00:00"
     },
     "dataUpdated": "2026-12-27"
   },
@@ -5281,7 +5117,7 @@
           "name": "Sky: alle sieben Partien am 2. Januar live, drei davon UHD"
         }
       ],
-      "verifiedAt": "2026-12-27T05:37:49.016533+00:00"
+      "verifiedAt": "2026-12-27T15:17:55.911724+00:00"
     },
     "dataUpdated": "2026-12-27"
   },
@@ -5321,7 +5157,7 @@
           "name": "Sky: alle sieben Partien am 2. Januar live, drei davon UHD"
         }
       ],
-      "verifiedAt": "2026-12-27T05:37:49.000606+00:00"
+      "verifiedAt": "2026-12-27T15:17:56.057535+00:00"
     },
     "dataUpdated": "2026-12-27"
   },
@@ -5367,7 +5203,7 @@
           "name": "Sky: alle sieben Partien am 2. Januar live, drei davon UHD"
         }
       ],
-      "verifiedAt": "2026-12-27T05:37:49.143367+00:00"
+      "verifiedAt": "2026-12-27T15:17:55.905820+00:00"
     },
     "dataUpdated": "2026-12-27"
   },
@@ -5407,7 +5243,7 @@
           "name": "Sky: alle sieben Partien am 2. Januar live, drei davon UHD"
         }
       ],
-      "verifiedAt": "2026-12-27T05:37:48.956890+00:00"
+      "verifiedAt": "2026-12-27T15:17:55.885281+00:00"
     },
     "dataUpdated": "2026-12-27"
   },
@@ -5436,7 +5272,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-27T05:37:49.191398+00:00"
+      "verifiedAt": "2026-12-27T15:17:56.046475+00:00"
     },
     "dataUpdated": "2026-12-27"
   },
@@ -5474,7 +5310,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-27T05:37:49.557580+00:00"
+      "verifiedAt": "2026-12-27T15:17:56.685273+00:00"
     },
     "dataUpdated": "2026-12-27"
   },
@@ -5504,7 +5340,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-27T05:37:49.514894+00:00"
+      "verifiedAt": "2026-12-27T15:17:56.531205+00:00"
     },
     "dataUpdated": "2026-12-27"
   },
@@ -5533,7 +5369,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-27T05:37:49.710637+00:00"
+      "verifiedAt": "2026-12-27T15:17:56.552260+00:00"
     },
     "dataUpdated": "2026-12-27"
   },
@@ -5574,7 +5410,7 @@
           "name": "Sky: alle sieben Partien am 2. Januar live, drei davon UHD"
         }
       ],
-      "verifiedAt": "2026-12-27T05:37:49.574376+00:00"
+      "verifiedAt": "2026-12-27T15:17:56.554509+00:00"
     },
     "dataUpdated": "2026-12-27"
   },
@@ -5603,7 +5439,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-27T05:37:49.728828+00:00"
+      "verifiedAt": "2026-12-27T15:17:56.668686+00:00"
     },
     "dataUpdated": "2026-12-27"
   },
@@ -5632,7 +5468,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-27T05:37:50.234010+00:00"
+      "verifiedAt": "2026-12-27T15:17:57.186980+00:00"
     },
     "dataUpdated": "2026-12-27"
   },
@@ -5661,7 +5497,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-27T05:37:49.877559+00:00"
+      "verifiedAt": "2026-12-27T15:17:56.696532+00:00"
     },
     "dataUpdated": "2026-12-27"
   },
@@ -5690,7 +5526,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-27T05:37:50.278421+00:00"
+      "verifiedAt": "2026-12-27T15:17:57.161854+00:00"
     },
     "dataUpdated": "2026-12-27"
   },
@@ -5719,7 +5555,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-27T05:37:50.201282+00:00"
+      "verifiedAt": "2026-12-27T15:17:57.175655+00:00"
     },
     "dataUpdated": "2026-12-27"
   },
@@ -5757,7 +5593,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-27T05:37:50.473429+00:00"
+      "verifiedAt": "2026-12-27T15:17:57.464392+00:00"
     },
     "dataUpdated": "2026-12-27"
   },
@@ -5786,7 +5622,7 @@
       "groups": [
         "sky"
       ],
-      "verifiedAt": "2026-12-27T05:37:50.475199+00:00"
+      "verifiedAt": "2026-12-27T15:17:57.480309+00:00"
     },
     "dataUpdated": "2026-12-27"
   },
@@ -5815,7 +5651,7 @@
       "groups": [
         "sky"
       ],
-      "verifiedAt": "2026-12-27T05:37:50.475219+00:00"
+      "verifiedAt": "2026-12-27T15:17:57.480327+00:00"
     },
     "dataUpdated": "2026-12-27"
   },
@@ -5844,7 +5680,7 @@
       "groups": [
         "sky"
       ],
-      "verifiedAt": "2026-12-27T05:37:50.475229+00:00"
+      "verifiedAt": "2026-12-27T15:17:57.480335+00:00"
     },
     "dataUpdated": "2026-12-27"
   },
@@ -5873,7 +5709,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-27T05:37:48.728545+00:00"
+      "verifiedAt": "2026-12-27T15:17:56.247386+00:00"
     },
     "dataUpdated": "2026-12-27"
   },
@@ -5912,7 +5748,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-27T11:01:48.901738+00:00"
+      "verifiedAt": "2026-12-27T15:17:56.430674+00:00"
     },
     "dataUpdated": "2026-12-27"
   },
@@ -5941,7 +5777,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-27T05:37:48.754109+00:00"
+      "verifiedAt": "2026-12-27T15:17:56.235217+00:00"
     },
     "dataUpdated": "2026-12-27"
   },
@@ -5978,7 +5814,7 @@
           "name": "Sky: bestätigte Liveübertragung in UHD am 3. Januar"
         }
       ],
-      "verifiedAt": "2026-12-27T05:37:48.561368+00:00"
+      "verifiedAt": "2026-12-27T15:17:56.260037+00:00"
     },
     "dataUpdated": "2026-12-27"
   },
@@ -6007,7 +5843,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-27T05:37:48.716043+00:00"
+      "verifiedAt": "2026-12-27T15:17:56.221904+00:00"
     },
     "dataUpdated": "2026-12-27"
   },
@@ -6036,7 +5872,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-27T05:37:48.746045+00:00"
+      "verifiedAt": "2026-12-27T15:17:56.277901+00:00"
     },
     "dataUpdated": "2026-12-27"
   },
@@ -6074,7 +5910,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-27T05:37:49.284700+00:00"
+      "verifiedAt": "2026-12-27T15:17:57.033876+00:00"
     },
     "dataUpdated": "2026-12-27"
   },
@@ -6103,7 +5939,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-27T05:37:49.443203+00:00"
+      "verifiedAt": "2026-12-27T15:17:56.865663+00:00"
     },
     "dataUpdated": "2026-12-27"
   },
@@ -6132,7 +5968,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-27T05:37:49.467172+00:00"
+      "verifiedAt": "2026-12-27T15:17:56.888205+00:00"
     },
     "dataUpdated": "2026-12-27"
   },
@@ -6169,7 +6005,7 @@
           "name": "Sky: bestätigte Liveübertragung in UHD am 3. Januar"
         }
       ],
-      "verifiedAt": "2026-12-27T05:37:49.297568+00:00"
+      "verifiedAt": "2026-12-27T15:17:56.876752+00:00"
     },
     "dataUpdated": "2026-12-27"
   },
@@ -6198,7 +6034,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-27T05:37:49.437079+00:00"
+      "verifiedAt": "2026-12-27T15:17:56.905714+00:00"
     },
     "dataUpdated": "2026-12-27"
   },
@@ -6227,7 +6063,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-27T05:37:49.991586+00:00"
+      "verifiedAt": "2026-12-27T15:17:57.478916+00:00"
     },
     "dataUpdated": "2026-12-27"
   },
@@ -6256,7 +6092,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-27T05:37:49.459434+00:00"
+      "verifiedAt": "2026-12-27T15:17:57.045525+00:00"
     },
     "dataUpdated": "2026-12-27"
   }
