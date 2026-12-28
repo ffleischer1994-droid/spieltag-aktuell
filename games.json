@@ -684,7 +684,7 @@
     "time": "13:30",
     "home": "FC Millwall",
     "away": "Wolverhampton Wanderers",
-    "competition": "Championship (England)",
+    "competition": "EFL Championship (England)",
     "country": "England",
     "channels": [
       "WOW"
@@ -702,7 +702,7 @@
     "groups": [
       "sky"
     ],
-    "verifiedAt": "2026-12-28T06:15:39.691641+00:00"
+    "verifiedAt": "2026-12-28T11:01:56.508978+00:00"
   },
   {
     "date": "2027-01-01",
@@ -740,14 +740,29 @@
   {
     "date": "2027-01-01",
     "time": "16:00",
+    "competition": "EFL Championship (England)",
+    "country": "England",
     "home": "AFC Wrexham",
     "away": "Bolton Wanderers",
-    "competition": "Championship (England)",
-    "country": "England",
     "channels": [
-      "WOW"
+      "Sky Sport Premier League",
+      "Sky Sport Top Event",
+      "WOW",
+      "WOW (AT)"
+    ],
+    "groups": [
+      "sky",
+      "other"
     ],
     "sources": [
+      {
+        "url": "https://fussballgucken.info/fussball-heute?date=2027-01-01",
+        "name": "fußballgucken.info – Tagesplan 2027-01-01"
+      },
+      {
+        "url": "https://fussballgucken.info/match/200907/efl-championship-england/wrexham-a-f-c-bolton-wanderers",
+        "name": "Übertragungsdetails"
+      },
       {
         "url": "https://sport.sky.de/fussball/artikel/premier-league-am-boxing-day-2026-sky-sport-zeigt-bis-anfang-2027-40-spiele-live-alle-termine-konferenzen-und-highlights/13626428/34174",
         "name": "Sky: bestätigte Liveübertragung am Neujahrstag"
@@ -757,10 +772,7 @@
         "name": "Sky: Anstoßzeit und Partie bestätigt"
       }
     ],
-    "groups": [
-      "sky"
-    ],
-    "verifiedAt": "2026-12-28T06:15:39.691663+00:00"
+    "verifiedAt": "2026-12-28T11:01:55.876811+00:00"
   },
   {
     "date": "2027-01-01",
@@ -799,14 +811,29 @@
   {
     "date": "2027-01-01",
     "time": "18:30",
+    "competition": "EFL Championship (England)",
+    "country": "England",
     "home": "FC Burnley",
     "away": "Sheffield United",
-    "competition": "Championship (England)",
-    "country": "England",
     "channels": [
-      "WOW"
+      "Sky Sport Premier League",
+      "Sky Sport Top Event",
+      "WOW",
+      "WOW (AT)"
+    ],
+    "groups": [
+      "sky",
+      "other"
     ],
     "sources": [
+      {
+        "url": "https://fussballgucken.info/fussball-heute?date=2027-01-01",
+        "name": "fußballgucken.info – Tagesplan 2027-01-01"
+      },
+      {
+        "url": "https://fussballgucken.info/match/200906/efl-championship-england/fc-burnley-sheffield-united",
+        "name": "Übertragungsdetails"
+      },
       {
         "url": "https://sport.sky.de/fussball/artikel/premier-league-am-boxing-day-2026-sky-sport-zeigt-bis-anfang-2027-40-spiele-live-alle-termine-konferenzen-und-highlights/13626428/34174",
         "name": "Sky: bestätigte Liveübertragung am Neujahrstag"
@@ -816,10 +843,7 @@
         "name": "Sky: Anstoßzeit und Partie bestätigt"
       }
     ],
-    "groups": [
-      "sky"
-    ],
-    "verifiedAt": "2026-12-28T06:15:39.691671+00:00"
+    "verifiedAt": "2026-12-28T11:01:55.888501+00:00"
   },
   {
     "date": "2027-01-01",
