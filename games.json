@@ -1,180 +1,5 @@
 [
   {
-    "date": "2026-12-29",
-    "time": "09:45",
-    "competition": "A-League (Australien)",
-    "country": "Australien",
-    "home": "Melbourne Victory",
-    "away": "Wellington Phoenix",
-    "channels": [
-      "blue Sport (CH)",
-      "Sportdigital Fussball",
-      "Sportdigital.de (Livestream)",
-      "Sportdigital+",
-      "Sportdigital Fussball (MagentaSport)",
-      "Sportdigital Fussball (MagentaTV)",
-      "Sportdigital Fussball (via DAZN)",
-      "Sportdigital Fussball HD (Sky)"
-    ],
-    "groups": [
-      "other",
-      "dazn",
-      "sky"
-    ],
-    "sources": [
-      {
-        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-29",
-        "name": "fußballgucken.info – Tagesplan 2026-12-29"
-      },
-      {
-        "url": "https://fussballgucken.info/match/200724/a-league-australien/melbourne-victory-wellington-phoenix",
-        "name": "Übertragungsdetails"
-      },
-      {
-        "url": "https://melbournevictory.com.au/news/victory-womens-fixture-with-phoenix-postponed/",
-        "name": "Offizielle Anstoßzeit (Europe/Berlin)"
-      }
-    ],
-    "verifiedAt": "2026-12-29T22:12:13.858611+00:00"
-  },
-  {
-    "date": "2026-12-29",
-    "time": "20:30",
-    "competition": "Premier League (England)",
-    "country": "England",
-    "home": "Hull City AFC",
-    "away": "Leeds United",
-    "channels": [
-      "Sky Sport 1",
-      "Sky (CH)",
-      "WOW",
-      "WOW (AT)"
-    ],
-    "groups": [
-      "sky",
-      "other"
-    ],
-    "sources": [
-      {
-        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-29",
-        "name": "fußballgucken.info – Tagesplan 2026-12-29"
-      },
-      {
-        "url": "https://fussballgucken.info/match/193610/premier-league-england/hull-city-afc-leeds-united",
-        "name": "Übertragungsdetails"
-      }
-    ],
-    "verifiedAt": "2026-12-29T22:12:13.831755+00:00"
-  },
-  {
-    "date": "2026-12-29",
-    "time": "20:30",
-    "competition": "Premier League (England)",
-    "country": "England",
-    "home": "Tottenham Hotspur",
-    "away": "Brighton and Hove Albion",
-    "channels": [
-      "Sky Sport Mix",
-      "Sky (CH)",
-      "WOW",
-      "WOW (AT)"
-    ],
-    "groups": [
-      "sky",
-      "other"
-    ],
-    "sources": [
-      {
-        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-29",
-        "name": "fußballgucken.info – Tagesplan 2026-12-29"
-      },
-      {
-        "url": "https://fussballgucken.info/match/193614/premier-league-england/tottenham-hotspur-brighton-and-hove-albion",
-        "name": "Übertragungsdetails"
-      }
-    ],
-    "verifiedAt": "2026-12-29T22:12:13.839357+00:00"
-  },
-  {
-    "date": "2026-12-29",
-    "time": "21:15",
-    "competition": "Premier League (England)",
-    "country": "England",
-    "home": "FC Everton",
-    "away": "Manchester City",
-    "channels": [
-      "Canal+ (via blue Sport, CH)",
-      "Sky Sport Austria 1 (AT)",
-      "Sky Sport Premier League",
-      "Sky Sport Top Event",
-      "Sky Sport UHD",
-      "RTL+",
-      "Sky (CH)",
-      "WOW",
-      "WOW (AT)",
-      "RTL+ (MagentaTV)",
-      "RTL+ (Prime Video)",
-      "RTL+ (Sky Q)",
-      "Sky Sport UHD (Sky Q)"
-    ],
-    "groups": [
-      "other",
-      "sky",
-      "prime"
-    ],
-    "sources": [
-      {
-        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-29",
-        "name": "fußballgucken.info – Tagesplan 2026-12-29"
-      },
-      {
-        "url": "https://fussballgucken.info/match/193608/premier-league-england/fc-everton-manchester-city",
-        "name": "Übertragungsdetails"
-      }
-    ],
-    "verifiedAt": "2026-12-29T22:12:13.802765+00:00"
-  },
-  {
-    "date": "2026-12-29",
-    "time": "21:45",
-    "competition": "Liga Portugal",
-    "country": "Portugal",
-    "home": "Benfica Lissabon",
-    "away": "Sporting Lissabon",
-    "channels": [
-      "blue Sport (CH)",
-      "Sportdigital Fussball",
-      "DAZN",
-      "OneFootball",
-      "Sportdigital.de (Livestream)",
-      "Sportdigital+",
-      "Sportdigital Fussball (MagentaSport)",
-      "Sportdigital Fussball (MagentaTV)",
-      "Sportdigital Fussball (via DAZN)",
-      "Sportdigital Fussball HD (Sky)"
-    ],
-    "groups": [
-      "other",
-      "dazn",
-      "sky"
-    ],
-    "sources": [
-      {
-        "url": "https://fussballgucken.info/fussball-heute?date=2026-12-29",
-        "name": "fußballgucken.info – Tagesplan 2026-12-29"
-      },
-      {
-        "url": "https://fussballgucken.info/match/200704/liga-portugal/benfica-lissabon-sporting-lissabon",
-        "name": "Übertragungsdetails"
-      },
-      {
-        "url": "https://start.sportdigital.de/tvprogramm/sdf",
-        "name": "Sportdigital: bestätigte Liveübertragung am 29. Dezember"
-      }
-    ],
-    "verifiedAt": "2026-12-29T22:12:13.995828+00:00"
-  },
-  {
     "date": "2026-12-30",
     "time": "09:40",
     "competition": "A-League (Australien)",
@@ -626,6 +451,7 @@
     "home": "Neom SC",
     "away": "Al-Ahli SFC",
     "channels": [
+      "blue Sport (CH)",
       "Sportdigital Fussball",
       "OneFootball",
       "Sportdigital.de (Livestream)",
@@ -650,7 +476,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-29T22:12:16.079945+00:00"
+    "verifiedAt": "2026-12-29T23:00:50.167005+00:00"
   },
   {
     "date": "2027-01-01",
@@ -697,6 +523,7 @@
     "home": "Al-Nassr FC",
     "away": "Al-Hilal Riad",
     "channels": [
+      "blue Sport (CH)",
       "DAZN",
       "Sportdigital Fussball",
       "OneFootball",
@@ -708,8 +535,8 @@
       "Sportdigital Fussball HD (Sky)"
     ],
     "groups": [
-      "dazn",
       "other",
+      "dazn",
       "sky"
     ],
     "sources": [
@@ -722,7 +549,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-29T22:12:16.100385+00:00"
+    "verifiedAt": "2026-12-29T23:00:50.150412+00:00"
   },
   {
     "date": "2027-01-01",
@@ -1283,6 +1110,7 @@
     "home": "Al-Qadisiya FC",
     "away": "Al-Khaleej",
     "channels": [
+      "blue Sport (CH)",
       "Sportdigital Fussball",
       "DAZN",
       "OneFootball",
@@ -1308,7 +1136,7 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-29T22:12:17.765945+00:00"
+    "verifiedAt": "2026-12-29T23:00:59.497628+00:00"
   },
   {
     "date": "2027-01-02",
@@ -2694,6 +2522,7 @@
     "home": "FC Porto",
     "away": "Benfica Lissabon",
     "channels": [
+      "blue Sport (CH)",
       "Sportdigital Fussball",
       "DAZN",
       "OneFootball",
@@ -2719,6 +2548,419 @@
         "name": "Übertragungsdetails"
       }
     ],
-    "verifiedAt": "2026-12-29T22:12:20.982777+00:00"
+    "verifiedAt": "2026-12-29T23:01:14.264137+00:00"
+  },
+  {
+    "date": "2027-01-06",
+    "time": "12:30",
+    "competition": "Serie A (Italien)",
+    "country": "Italien",
+    "home": "Juventus Turin",
+    "away": "FC Turin",
+    "channels": [
+      "DAZN"
+    ],
+    "groups": [
+      "dazn"
+    ],
+    "sources": [
+      {
+        "url": "https://fussballgucken.info/fussball-heute?date=2027-01-06",
+        "name": "fußballgucken.info – Tagesplan 2027-01-06"
+      },
+      {
+        "url": "https://fussballgucken.info/match/200762/serie-a-italien/juventus-turin-fc-turin",
+        "name": "Übertragungsdetails"
+      },
+      {
+        "url": "https://dazngroup.com/press-room/nur-auf-dazn-die-komplette-serie-a-weitere-drei-jahre-bis-2027-ab-sofort-auch-in-der-schweiz/",
+        "name": "DAZN: alle Spiele der Serie A in DACH"
+      }
+    ],
+    "verifiedAt": "2026-12-29T23:01:14.306646+00:00"
+  },
+  {
+    "date": "2027-01-06",
+    "time": "15:00",
+    "competition": "Serie A (Italien)",
+    "country": "Italien",
+    "home": "Frosinone Calcio",
+    "away": "FC Bologna",
+    "channels": [
+      "DAZN"
+    ],
+    "groups": [
+      "dazn"
+    ],
+    "sources": [
+      {
+        "url": "https://fussballgucken.info/fussball-heute?date=2027-01-06",
+        "name": "fußballgucken.info – Tagesplan 2027-01-06"
+      },
+      {
+        "url": "https://fussballgucken.info/match/200760/serie-a-italien/frosinone-calcio-fc-bologna",
+        "name": "Übertragungsdetails"
+      },
+      {
+        "url": "https://dazngroup.com/press-room/nur-auf-dazn-die-komplette-serie-a-weitere-drei-jahre-bis-2027-ab-sofort-auch-in-der-schweiz/",
+        "name": "DAZN: alle Spiele der Serie A in DACH"
+      }
+    ],
+    "verifiedAt": "2026-12-29T23:01:14.180062+00:00"
+  },
+  {
+    "date": "2027-01-06",
+    "time": "15:00",
+    "competition": "Serie A (Italien)",
+    "country": "Italien",
+    "home": "US Lecce",
+    "away": "Parma Calcio 1913",
+    "channels": [
+      "DAZN"
+    ],
+    "groups": [
+      "dazn"
+    ],
+    "sources": [
+      {
+        "url": "https://fussballgucken.info/fussball-heute?date=2027-01-06",
+        "name": "fußballgucken.info – Tagesplan 2027-01-06"
+      },
+      {
+        "url": "https://fussballgucken.info/match/200764/serie-a-italien/us-lecce-parma-calcio-1913",
+        "name": "Übertragungsdetails"
+      },
+      {
+        "url": "https://dazngroup.com/press-room/nur-auf-dazn-die-komplette-serie-a-weitere-drei-jahre-bis-2027-ab-sofort-auch-in-der-schweiz/",
+        "name": "DAZN: alle Spiele der Serie A in DACH"
+      }
+    ],
+    "verifiedAt": "2026-12-29T23:01:14.333551+00:00"
+  },
+  {
+    "date": "2027-01-06",
+    "time": "16:30",
+    "competition": "Copa del Rey (Spanien)",
+    "country": "Spanien",
+    "home": "Antequera CF",
+    "away": "Real Sociedad",
+    "channels": [
+      "DAZN"
+    ],
+    "groups": [
+      "dazn"
+    ],
+    "sources": [
+      {
+        "url": "https://fussballgucken.info/fussball-heute?date=2027-01-06",
+        "name": "fußballgucken.info – Tagesplan 2027-01-06"
+      },
+      {
+        "url": "https://fussballgucken.info/match/201370/copa-del-rey-spanien/antequera-cf-real-sociedad",
+        "name": "Übertragungsdetails"
+      },
+      {
+        "url": "https://dazngroup.com/press-room/copa-del-rey/",
+        "name": "DAZN: exklusive Copa-del-Rey-Rechte in DACH bis 2028/29"
+      }
+    ],
+    "verifiedAt": "2026-12-29T23:01:14.353536+00:00"
+  },
+  {
+    "date": "2027-01-06",
+    "time": "18:00",
+    "competition": "Serie A (Italien)",
+    "country": "Italien",
+    "home": "Atalanta Bergamo",
+    "away": "Como 1907",
+    "channels": [
+      "DAZN"
+    ],
+    "groups": [
+      "dazn"
+    ],
+    "sources": [
+      {
+        "url": "https://fussballgucken.info/fussball-heute?date=2027-01-06",
+        "name": "fußballgucken.info – Tagesplan 2027-01-06"
+      },
+      {
+        "url": "https://fussballgucken.info/match/200759/serie-a-italien/atalanta-bergamo-como-1907",
+        "name": "Übertragungsdetails"
+      },
+      {
+        "url": "https://dazngroup.com/press-room/nur-auf-dazn-die-komplette-serie-a-weitere-drei-jahre-bis-2027-ab-sofort-auch-in-der-schweiz/",
+        "name": "DAZN: alle Spiele der Serie A in DACH"
+      }
+    ],
+    "verifiedAt": "2026-12-29T23:01:14.347708+00:00"
+  },
+  {
+    "date": "2027-01-06",
+    "time": "18:45",
+    "competition": "Copa del Rey (Spanien)",
+    "country": "Spanien",
+    "home": "Athletic Bilbao",
+    "away": "Deportivo La Coruña",
+    "channels": [
+      "DAZN"
+    ],
+    "groups": [
+      "dazn"
+    ],
+    "sources": [
+      {
+        "url": "https://fussballgucken.info/fussball-heute?date=2027-01-06",
+        "name": "fußballgucken.info – Tagesplan 2027-01-06"
+      },
+      {
+        "url": "https://fussballgucken.info/match/201375/copa-del-rey-spanien/athletic-bilbao-deportivo-la-coruna",
+        "name": "Übertragungsdetails"
+      },
+      {
+        "url": "https://dazngroup.com/press-room/copa-del-rey/",
+        "name": "DAZN: exklusive Copa-del-Rey-Rechte in DACH bis 2028/29"
+      }
+    ],
+    "verifiedAt": "2026-12-29T23:01:14.269823+00:00"
+  },
+  {
+    "date": "2027-01-06",
+    "time": "20:30",
+    "competition": "Premier League (England)",
+    "country": "England",
+    "home": "Crystal Palace",
+    "away": "FC Chelsea",
+    "channels": [
+      "Sky Sport 1",
+      "Sky Sport Premier League",
+      "Sky Sport Top Event",
+      "Sky (CH)",
+      "WOW",
+      "WOW (AT)"
+    ],
+    "groups": [
+      "sky",
+      "other"
+    ],
+    "sources": [
+      {
+        "url": "https://fussballgucken.info/fussball-heute?date=2027-01-06",
+        "name": "fußballgucken.info – Tagesplan 2027-01-06"
+      },
+      {
+        "url": "https://fussballgucken.info/match/201376/premier-league-england/crystal-palace-fc-chelsea",
+        "name": "Übertragungsdetails"
+      },
+      {
+        "url": "https://sport.sky.de/fussball/artikel/premier-league-am-boxing-day-2026-sky-sport-zeigt-bis-anfang-2027-40-spiele-live-alle-termine-konferenzen-und-highlights/13626428/34174",
+        "name": "Sky: alle Spiele am 6. Januar live; Leeds–Manchester City auch UHD"
+      }
+    ],
+    "verifiedAt": "2026-12-29T23:01:17.245795+00:00"
+  },
+  {
+    "date": "2027-01-06",
+    "time": "20:30",
+    "competition": "Premier League (England)",
+    "country": "England",
+    "home": "FC Fulham",
+    "away": "Tottenham Hotspur",
+    "channels": [
+      "Sky Sport 2",
+      "Sky Sport Premier League",
+      "Sky Sport Top Event",
+      "Sky (CH)",
+      "WOW",
+      "WOW (AT)"
+    ],
+    "groups": [
+      "sky",
+      "other"
+    ],
+    "sources": [
+      {
+        "url": "https://fussballgucken.info/fussball-heute?date=2027-01-06",
+        "name": "fußballgucken.info – Tagesplan 2027-01-06"
+      },
+      {
+        "url": "https://fussballgucken.info/match/201377/premier-league-england/fc-fulham-tottenham-hotspur",
+        "name": "Übertragungsdetails"
+      },
+      {
+        "url": "https://sport.sky.de/fussball/artikel/premier-league-am-boxing-day-2026-sky-sport-zeigt-bis-anfang-2027-40-spiele-live-alle-termine-konferenzen-und-highlights/13626428/34174",
+        "name": "Sky: alle Spiele am 6. Januar live; Leeds–Manchester City auch UHD"
+      }
+    ],
+    "verifiedAt": "2026-12-29T23:01:17.200032+00:00"
+  },
+  {
+    "date": "2027-01-06",
+    "time": "20:30",
+    "competition": "Premier League (England)",
+    "country": "England",
+    "home": "Ipswich Town",
+    "away": "Coventry City",
+    "channels": [
+      "Sky Sport 3",
+      "Sky Sport Premier League",
+      "Sky Sport Top Event",
+      "Sky (CH)",
+      "WOW",
+      "WOW (AT)"
+    ],
+    "groups": [
+      "sky",
+      "other"
+    ],
+    "sources": [
+      {
+        "url": "https://fussballgucken.info/fussball-heute?date=2027-01-06",
+        "name": "fußballgucken.info – Tagesplan 2027-01-06"
+      },
+      {
+        "url": "https://fussballgucken.info/match/201378/premier-league-england/ipswich-town-coventry-city",
+        "name": "Übertragungsdetails"
+      },
+      {
+        "url": "https://sport.sky.de/fussball/artikel/premier-league-am-boxing-day-2026-sky-sport-zeigt-bis-anfang-2027-40-spiele-live-alle-termine-konferenzen-und-highlights/13626428/34174",
+        "name": "Sky: alle Spiele am 6. Januar live; Leeds–Manchester City auch UHD"
+      }
+    ],
+    "verifiedAt": "2026-12-29T23:01:17.212882+00:00"
+  },
+  {
+    "date": "2027-01-06",
+    "time": "20:45",
+    "competition": "Serie A (Italien)",
+    "country": "Italien",
+    "home": "Lazio Rom",
+    "away": "Inter Mailand",
+    "channels": [
+      "DAZN"
+    ],
+    "groups": [
+      "dazn"
+    ],
+    "sources": [
+      {
+        "url": "https://fussballgucken.info/fussball-heute?date=2027-01-06",
+        "name": "fußballgucken.info – Tagesplan 2027-01-06"
+      },
+      {
+        "url": "https://fussballgucken.info/match/200763/serie-a-italien/lazio-rom-inter-mailand",
+        "name": "Übertragungsdetails"
+      },
+      {
+        "url": "https://dazngroup.com/press-room/nur-auf-dazn-die-komplette-serie-a-weitere-drei-jahre-bis-2027-ab-sofort-auch-in-der-schweiz/",
+        "name": "DAZN: alle Spiele der Serie A in DACH"
+      }
+    ],
+    "verifiedAt": "2026-12-29T23:01:17.234949+00:00"
+  },
+  {
+    "date": "2027-01-06",
+    "time": "21:00",
+    "competition": "Copa del Rey (Spanien)",
+    "country": "Spanien",
+    "home": "CE Europa",
+    "away": "Real Madrid",
+    "channels": [
+      "DAZN"
+    ],
+    "groups": [
+      "dazn"
+    ],
+    "sources": [
+      {
+        "url": "https://fussballgucken.info/fussball-heute?date=2027-01-06",
+        "name": "fußballgucken.info – Tagesplan 2027-01-06"
+      },
+      {
+        "url": "https://fussballgucken.info/match/201369/copa-del-rey-spanien/ce-europa-real-madrid",
+        "name": "Übertragungsdetails"
+      },
+      {
+        "url": "https://dazngroup.com/press-room/copa-del-rey/",
+        "name": "DAZN: exklusive Copa-del-Rey-Rechte in DACH bis 2028/29"
+      }
+    ],
+    "verifiedAt": "2026-12-29T23:01:17.187542+00:00"
+  },
+  {
+    "date": "2027-01-06",
+    "time": "21:15",
+    "competition": "Premier League (England)",
+    "country": "England",
+    "home": "Leeds United",
+    "away": "Manchester City",
+    "channels": [
+      "Sky Sport Austria 1 (AT)",
+      "Sky Sport Mix",
+      "Sky Sport UHD",
+      "Sky (CH)",
+      "WOW",
+      "WOW (AT)",
+      "Sky Sport UHD (Sky Q)"
+    ],
+    "groups": [
+      "other",
+      "sky"
+    ],
+    "sources": [
+      {
+        "url": "https://fussballgucken.info/fussball-heute?date=2027-01-06",
+        "name": "fußballgucken.info – Tagesplan 2027-01-06"
+      },
+      {
+        "url": "https://fussballgucken.info/match/201379/premier-league-england/leeds-united-manchester-city",
+        "name": "Übertragungsdetails"
+      },
+      {
+        "url": "https://sport.sky.de/fussball/artikel/premier-league-am-boxing-day-2026-sky-sport-zeigt-bis-anfang-2027-40-spiele-live-alle-termine-konferenzen-und-highlights/13626428/34174",
+        "name": "Sky: alle Spiele am 6. Januar live; Leeds–Manchester City auch UHD"
+      }
+    ],
+    "verifiedAt": "2026-12-29T23:01:17.229197+00:00"
+  },
+  {
+    "date": "2027-01-06",
+    "time": "21:15",
+    "competition": "Taça da Liga",
+    "country": "Portugal",
+    "home": "Sporting Lissabon",
+    "away": "FC Famalicao",
+    "channels": [
+      "blue Sport (CH)",
+      "Sportdigital Fussball",
+      "DAZN",
+      "OneFootball",
+      "Sportdigital.de (Livestream)",
+      "Sportdigital+",
+      "Sportdigital Fussball (MagentaSport)",
+      "Sportdigital Fussball (MagentaTV)",
+      "Sportdigital Fussball (via DAZN)",
+      "Sportdigital Fussball HD (Sky)"
+    ],
+    "groups": [
+      "other",
+      "dazn",
+      "sky"
+    ],
+    "sources": [
+      {
+        "url": "https://fussballgucken.info/fussball-heute?date=2027-01-06",
+        "name": "fußballgucken.info – Tagesplan 2027-01-06"
+      },
+      {
+        "url": "https://fussballgucken.info/match/200787/taca-da-liga/sporting-lissabon-fc-famalicao",
+        "name": "Übertragungsdetails"
+      },
+      {
+        "url": "https://start.sportdigital.de/mediathek",
+        "name": "Sportdigital: Sporting–Famalicao am 6. Januar, 21:15 Uhr live"
+      }
+    ],
+    "verifiedAt": "2026-12-29T23:01:20.115653+00:00"
   }
 ]
