@@ -1,52 +1,4 @@
 {
-  "2026-12-21|FC Famalicao|FC Porto": {
-    "path": "spiel/fc-famalicao-fc-porto-2026-12-21",
-    "game": {
-      "date": "2026-12-21",
-      "time": "21:45",
-      "competition": "Liga Portugal",
-      "country": "Portugal",
-      "home": "FC Famalicao",
-      "away": "FC Porto",
-      "channels": [
-        "blue Sport (CH)",
-        "Sportdigital Fussball",
-        "OneFootball",
-        "Sportdigital.de (Livestream)",
-        "Sportdigital+",
-        "Sportdigital Fussball (MagentaSport)",
-        "Sportdigital Fussball (MagentaTV)",
-        "Sportdigital Fussball (via DAZN)",
-        "Sportdigital Fussball HD (Sky)"
-      ],
-      "groups": [
-        "other",
-        "dazn",
-        "sky"
-      ],
-      "sources": [
-        {
-          "url": "https://fussballgucken.info/fussball-heute?date=2026-12-21",
-          "name": "fußballgucken.info – Tagesplan 2026-12-21"
-        },
-        {
-          "url": "https://fussballgucken.info/match/200373/liga-portugal/fc-famalicao-fc-porto",
-          "name": "Übertragungsdetails"
-        },
-        {
-          "url": "https://start.sportdigital.de/tvprogramm/sdf/51792/FC%2BFamalicao%2B-%2BFC%2BPorto",
-          "name": "Sportdigital FUSSBALL: bestätigte Liveübertragung am 21. Dezember, Sendestart 21:40 Uhr"
-        }
-      ],
-      "verifiedAt": "2026-12-21T17:52:51.647705+00:00",
-      "channelLinks": {
-        "Sportdigital Fussball": "https://start.sportdigital.de/tvprogramm/sdf/51792/FC%2BFamalicao%2B-%2BFC%2BPorto",
-        "Sportdigital.de (Livestream)": "https://start.sportdigital.de/tvprogramm/sdf/51792/FC%2BFamalicao%2B-%2BFC%2BPorto",
-        "Sportdigital+": "https://start.sportdigital.de/tvprogramm/sdf/51792/FC%2BFamalicao%2B-%2BFC%2BPorto"
-      }
-    },
-    "dataUpdated": "2026-12-21"
-  },
   "2026-12-22|Konyaspor|Ümraniyespor": {
     "path": "spiel/konyaspor-umraniyespor-2026-12-22",
     "game": {
@@ -2012,7 +1964,7 @@
     "path": "spiel/melbourne-victory-wellington-phoenix-2026-12-29",
     "game": {
       "date": "2026-12-29",
-      "time": "09:00",
+      "time": "09:45",
       "competition": "A-League (Australien)",
       "country": "Australien",
       "home": "Melbourne Victory",
@@ -2042,11 +1994,11 @@
           "name": "Übertragungsdetails"
         },
         {
-          "url": "https://start.sportdigital.de/tvprogramm/sdf",
-          "name": "Sportdigital: bestätigte Liveübertragung am 29. Dezember"
+          "url": "https://melbournevictory.com.au/news/victory-womens-fixture-with-phoenix-postponed/",
+          "name": "Offizielle Anstoßzeit (Europe/Berlin)"
         }
       ],
-      "verifiedAt": "2026-12-28T18:57:55.939203+00:00"
+      "verifiedAt": "2026-12-29T00:03:26.151297+00:00"
     },
     "dataUpdated": "2026-12-29"
   },
