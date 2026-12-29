@@ -2608,9 +2608,13 @@
       "away": "Manchester United",
       "channels": [
         "Canal+ (via blue Sport, CH)",
+        "Sky Sport Austria 1 (AT)",
+        "Sky Sport Top Event",
+        "Sky Sport UHD",
         "Sky (CH)",
         "WOW",
-        "Sky Sport UHD"
+        "WOW (AT)",
+        "Sky Sport UHD (Sky Q)"
       ],
       "groups": [
         "other",
@@ -2634,7 +2638,7 @@
           "name": "Sky: alle sieben Partien am 2. Januar live, drei davon UHD"
         }
       ],
-      "verifiedAt": "2026-12-29T12:26:36.394264+00:00"
+      "verifiedAt": "2026-12-29T20:01:15.828663+00:00"
     },
     "dataUpdated": "2026-12-29"
   },
@@ -2746,8 +2750,10 @@
       "away": "Hull City AFC",
       "channels": [
         "Canal+ (via blue Sport, CH)",
+        "Sky Sport 4",
         "Sky (CH)",
-        "WOW"
+        "WOW",
+        "WOW (AT)"
       ],
       "groups": [
         "other",
@@ -2771,7 +2777,7 @@
           "name": "Sky: alle sieben Partien am 2. Januar live, drei davon UHD"
         }
       ],
-      "verifiedAt": "2026-12-29T12:26:36.964578+00:00"
+      "verifiedAt": "2026-12-29T20:01:21.264199+00:00"
     },
     "dataUpdated": "2026-12-29"
   },
@@ -2786,8 +2792,10 @@
       "away": "Crystal Palace",
       "channels": [
         "Canal+ (via blue Sport, CH)",
+        "Sky Sport 3",
         "Sky (CH)",
-        "WOW"
+        "WOW",
+        "WOW (AT)"
       ],
       "groups": [
         "other",
@@ -2811,7 +2819,7 @@
           "name": "Sky: alle sieben Partien am 2. Januar live, drei davon UHD"
         }
       ],
-      "verifiedAt": "2026-12-29T12:26:37.090304+00:00"
+      "verifiedAt": "2026-12-29T20:01:21.272038+00:00"
     },
     "dataUpdated": "2026-12-29"
   },
@@ -2826,8 +2834,10 @@
       "away": "Ipswich Town",
       "channels": [
         "Canal+ (via blue Sport, CH)",
+        "Sky Sport 1",
         "Sky (CH)",
-        "WOW"
+        "WOW",
+        "WOW (AT)"
       ],
       "groups": [
         "other",
@@ -2851,7 +2861,7 @@
           "name": "Sky: alle sieben Partien am 2. Januar live, drei davon UHD"
         }
       ],
-      "verifiedAt": "2026-12-29T12:26:37.067880+00:00"
+      "verifiedAt": "2026-12-29T20:01:21.230360+00:00"
     },
     "dataUpdated": "2026-12-29"
   },
@@ -2866,18 +2876,20 @@
       "away": "Coventry City",
       "channels": [
         "Canal+ (via blue Sport, CH)",
+        "Sky Sport Mix",
         "RTL+",
         "Sky (CH)",
+        "WOW",
+        "WOW (AT)",
         "RTL+ (MagentaTV)",
         "RTL+ (Prime Video)",
         "RTL+ (Sky Q)",
-        "WOW",
         "Sky Sport UHD"
       ],
       "groups": [
         "other",
-        "prime",
-        "sky"
+        "sky",
+        "prime"
       ],
       "sources": [
         {
@@ -2897,7 +2909,7 @@
           "name": "Sky: alle sieben Partien am 2. Januar live, drei davon UHD"
         }
       ],
-      "verifiedAt": "2026-12-29T12:26:36.929500+00:00"
+      "verifiedAt": "2026-12-29T20:01:21.172602+00:00"
     },
     "dataUpdated": "2026-12-29"
   },
