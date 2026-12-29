@@ -2333,6 +2333,15 @@ VERIFIED_BROADCASTS[('2027-01-05', 'https://fussballgucken.info/match/193629/pre
 
 VERIFIED_KICKOFFS['https://fussballgucken.info/match/200724/a-league-australien/melbourne-victory-wellington-phoenix'] = ('2026-12-29', '09:45', 'https://melbournevictory.com.au/news/victory-womens-fixture-with-phoenix-postponed/')
 
+
+# Sky confirms the New Year's Day EFL match as a free video stream.
+for fixture in VERIFIED_ADDITIONAL_FIXTURES:
+    if (fixture['date'], fixture['home'], fixture['away']) == ('2027-01-01', 'FC Millwall', 'Wolverhampton Wanderers'):
+        fixture['channels'] = ['WOW', 'skysport.de', 'Sky Sport (YouTube)', 'Sky Sport App']
+        fixture['freeChannels'] = ['skysport.de', 'Sky Sport (YouTube)', 'Sky Sport App']
+        fixture['sources'].append({'url': 'https://sport.sky.de/fussball/artikel/efl-live-auf-sky-sport-championship-league-one-league-two-kostenlos-im-stream/13569953/34174', 'name': 'Sky: 1. Januar 2027, 13:30 Uhr; kostenlos auf YouTube, skysport.de und Sky Sport App'})
+        fixture['channelLinks'] = {'skysport.de': 'https://sport.sky.de/fussball/artikel/efl-live-auf-sky-sport-championship-league-one-league-two-kostenlos-im-stream/13569953/34174', 'Sky Sport (YouTube)': 'https://www.youtube.com/@skysportde/streams'}
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--today')
