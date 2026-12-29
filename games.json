@@ -2420,6 +2420,7 @@
     "home": "Brighton and Hove Albion",
     "away": "AFC Bournemouth",
     "channels": [
+      "Sky Sport 2",
       "Sky Sport Premier League",
       "Sky Sport Top Event",
       "Sky (CH)",
@@ -2444,7 +2445,7 @@
         "name": "Sky: alle Spiele am 5. Januar live; Arsenal–Brentford zusätzlich in UHD"
       }
     ],
-    "verifiedAt": "2026-12-29T21:02:01.832612+00:00"
+    "verifiedAt": "2026-12-29T22:01:27.105706+00:00"
   },
   {
     "date": "2027-01-05",
@@ -2492,6 +2493,7 @@
     "home": "FC Everton",
     "away": "Aston Villa",
     "channels": [
+      "Sky Sport 3",
       "Sky Sport Premier League",
       "Sky Sport Top Event",
       "Sky (CH)",
@@ -2516,7 +2518,7 @@
         "name": "Sky: alle Spiele am 5. Januar live; Arsenal–Brentford zusätzlich in UHD"
       }
     ],
-    "verifiedAt": "2026-12-29T21:01:56.260124+00:00"
+    "verifiedAt": "2026-12-29T22:01:24.119833+00:00"
   },
   {
     "date": "2027-01-05",
@@ -2526,6 +2528,7 @@
     "home": "Nottingham Forest",
     "away": "Hull City AFC",
     "channels": [
+      "Sky Sport 4",
       "Sky Sport Premier League",
       "Sky Sport Top Event",
       "Sky (CH)",
@@ -2550,7 +2553,7 @@
         "name": "Sky: alle Spiele am 5. Januar live; Arsenal–Brentford zusätzlich in UHD"
       }
     ],
-    "verifiedAt": "2026-12-29T21:01:56.311615+00:00"
+    "verifiedAt": "2026-12-29T22:01:24.157089+00:00"
   },
   {
     "date": "2027-01-05",
@@ -2618,17 +2621,19 @@
     "home": "AFC Sunderland",
     "away": "FC Liverpool",
     "channels": [
+      "Sky Sport Mix",
       "RTL+",
       "Sky (CH)",
+      "WOW",
+      "WOW (AT)",
       "RTL+ (MagentaTV)",
       "RTL+ (Prime Video)",
-      "RTL+ (Sky Q)",
-      "WOW"
+      "RTL+ (Sky Q)"
     ],
     "groups": [
+      "sky",
       "other",
-      "prime",
-      "sky"
+      "prime"
     ],
     "sources": [
       {
@@ -2644,7 +2649,7 @@
         "name": "Sky: alle Spiele am 5. Januar live; Arsenal–Brentford zusätzlich in UHD"
       }
     ],
-    "verifiedAt": "2026-12-29T12:26:40.786054+00:00"
+    "verifiedAt": "2026-12-29T22:01:27.117620+00:00"
   },
   {
     "date": "2027-01-05",
