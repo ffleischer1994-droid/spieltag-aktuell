@@ -2519,6 +2519,39 @@
   },
   {
     "date": "2027-01-05",
+    "time": "21:00",
+    "competition": "Copa del Rey (Spanien)",
+    "country": "Spanien",
+    "home": "CF Rayo Majadahonda",
+    "away": "Atletico Madrid",
+    "channels": [
+      "DAZN"
+    ],
+    "groups": [
+      "dazn"
+    ],
+    "sources": [
+      {
+        "url": "https://fussballgucken.info/fussball-heute?date=2027-01-05",
+        "name": "fußballgucken.info – Tagesplan 2027-01-05"
+      },
+      {
+        "url": "https://fussballgucken.info/match/201368/copa-del-rey-spanien/cf-rayo-majadahonda-atletico-madrid",
+        "name": "Übertragungsdetails"
+      },
+      {
+        "url": "https://www.atleticodemadrid.com/noticias/sorteo-rival-octavos-copa-del-rey-26-27",
+        "name": "Atlético: Copa del Rey, 5. Januar 2027, 21:00 Uhr"
+      },
+      {
+        "url": "https://dazngroup.com/press-room/copa-del-rey/",
+        "name": "DAZN: exklusive Copa-del-Rey-Rechte in Deutschland, Österreich und der Schweiz bis 2028/29"
+      }
+    ],
+    "verifiedAt": "2026-12-29T19:01:17.830280+00:00"
+  },
+  {
+    "date": "2027-01-05",
     "time": "21:15",
     "competition": "Premier League (England)",
     "country": "England",
