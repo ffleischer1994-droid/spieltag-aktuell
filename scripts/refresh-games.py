@@ -2331,6 +2331,8 @@ VERIFIED_BROADCASTS[('2027-01-05', 'https://fussballgucken.info/match/193627/pre
 VERIFIED_BROADCASTS[('2027-01-05', 'https://fussballgucken.info/match/193628/premier-league-england/nottingham-forest-hull-city-afc')] = {'channels': ['WOW'], 'url': 'https://sport.sky.de/fussball/artikel/premier-league-am-boxing-day-2026-sky-sport-zeigt-bis-anfang-2027-40-spiele-live-alle-termine-konferenzen-und-highlights/13626428/34174', 'name': 'Sky: alle Spiele am 5. Januar live; Arsenal–Brentford zusätzlich in UHD'}
 VERIFIED_BROADCASTS[('2027-01-05', 'https://fussballgucken.info/match/193629/premier-league-england/afc-sunderland-fc-liverpool')] = {'channels': ['WOW'], 'url': 'https://sport.sky.de/fussball/artikel/premier-league-am-boxing-day-2026-sky-sport-zeigt-bis-anfang-2027-40-spiele-live-alle-termine-konferenzen-und-highlights/13626428/34174', 'name': 'Sky: alle Spiele am 5. Januar live; Arsenal–Brentford zusätzlich in UHD'}
 
+VERIFIED_KICKOFFS['https://fussballgucken.info/match/200724/a-league-australien/melbourne-victory-wellington-phoenix'] = ('2026-12-29', '09:45', 'https://melbournevictory.com.au/news/victory-womens-fixture-with-phoenix-postponed/')
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--today')
