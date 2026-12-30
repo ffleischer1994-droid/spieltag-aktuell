@@ -1,58 +1,4 @@
 {
-  "2026-12-23|Galatasaray Istanbul|Musspor": {
-    "path": "spiel/galatasaray-istanbul-musspor-2026-12-23",
-    "game": {
-      "date": "2026-12-23",
-      "time": "18:30",
-      "competition": "Türkischer Pokal",
-      "country": "Türkei",
-      "home": "Galatasaray Istanbul",
-      "away": "Musspor",
-      "channels": [
-        "blue Sport (CH)",
-        "Sportdigital Fussball",
-        "OneFootball",
-        "Sportdigital Fussball 2",
-        "Sportdigital.de (Livestream)",
-        "Sportdigital+",
-        "Sportdigital Fussball (MagentaSport)",
-        "Sportdigital Fussball (MagentaTV)",
-        "Sportdigital Fussball (via DAZN)",
-        "Sportdigital Fussball HD (Sky)"
-      ],
-      "groups": [
-        "other",
-        "dazn",
-        "sky"
-      ],
-      "sources": [
-        {
-          "url": "https://fussballgucken.info/fussball-heute?date=2026-12-23",
-          "name": "fußballgucken.info – Tagesplan 2026-12-23"
-        },
-        {
-          "url": "https://fussballgucken.info/match/200498/tuerkischer-pokal/galatasaray-istanbul-musspor",
-          "name": "Übertragungsdetails"
-        },
-        {
-          "url": "https://start.sportdigital.de/tvprogramm/sdf/52464/Galatasaray%2B-%2BMusspor",
-          "name": "Sportdigital: bestätigte Liveübertragung am 23. Dezember 2026"
-        },
-        {
-          "url": "https://start.sportdigital.de/tvsender/sdf2",
-          "name": "Sportdigital FUSSBALL2: Live ab 18:25 Uhr am 23. Dezember"
-        }
-      ],
-      "verifiedAt": "2026-12-23T18:58:01.362294+00:00",
-      "channelLinks": {
-        "Sportdigital Fussball": "https://start.sportdigital.de/tvprogramm/sdf/52464/Galatasaray%2B-%2BMusspor",
-        "Sportdigital.de (Livestream)": "https://start.sportdigital.de/tvprogramm/sdf/52464/Galatasaray%2B-%2BMusspor",
-        "Sportdigital+": "https://start.sportdigital.de/tvprogramm/sdf/52464/Galatasaray%2B-%2BMusspor",
-        "Sportdigital Fussball 2": "https://start.sportdigital.de/tvsender/sdf2"
-      }
-    },
-    "dataUpdated": "2026-12-23"
-  },
   "2026-12-24|Trabzonspor Kulübü|Sebat Genclik": {
     "path": "spiel/trabzonspor-kuluebue-sebat-genclik-2026-12-24",
     "game": {
@@ -1267,124 +1213,6 @@
     },
     "dataUpdated": "2026-12-28"
   },
-  "2026-12-23|Fatih Karagümrük SK|Çaykur Rizespor": {
-    "path": "spiel/fatih-karaguemruek-sk-caykur-rizespor-2026-12-23",
-    "game": {
-      "date": "2026-12-23",
-      "time": "15:00",
-      "competition": "Türkischer Pokal",
-      "country": "Türkei",
-      "home": "Fatih Karagümrük SK",
-      "away": "Çaykur Rizespor",
-      "channels": [
-        "Sportdigital.de (Livestream)",
-        "Sportdigital+"
-      ],
-      "groups": [
-        "other"
-      ],
-      "sources": [
-        {
-          "url": "https://fussballgucken.info/fussball-heute?date=2026-12-23",
-          "name": "fußballgucken.info – Tagesplan 2026-12-23"
-        },
-        {
-          "url": "https://fussballgucken.info/match/200771/tuerkischer-pokal/fatih-karaguemruek-sk-Caykur-rizespor",
-          "name": "Übertragungsdetails"
-        },
-        {
-          "url": "https://start.sportdigital.de/mediathek/37231/Karag%C3%BCmr%C3%BCk+-+Caykur+Rizespor",
-          "name": "Sportdigital+: bestätigter kostenpflichtiger Einzelstream mit Datum und Anstoßzeit"
-        }
-      ],
-      "verifiedAt": "2026-12-23T18:58:00.742706+00:00",
-      "channelLinks": {
-        "Sportdigital.de (Livestream)": "https://start.sportdigital.de/mediathek/37231/Karag%C3%BCmr%C3%BCk+-+Caykur+Rizespor",
-        "Sportdigital+": "https://start.sportdigital.de/mediathek/37231/Karag%C3%BCmr%C3%BCk+-+Caykur+Rizespor"
-      }
-    },
-    "dataUpdated": "2026-12-23"
-  },
-  "2026-12-23|Al-Ahli SFC|Al-Nassr FC": {
-    "path": "spiel/al-ahli-sfc-al-nassr-fc-2026-12-23",
-    "game": {
-      "date": "2026-12-23",
-      "time": "17:00",
-      "competition": "Saudi Super Cup",
-      "country": "Saudi-Arabien",
-      "home": "Al-Ahli SFC",
-      "away": "Al-Nassr FC",
-      "channels": [
-        "blue Sport (CH)",
-        "Sportdigital Fussball",
-        "Sportdigital.de (Livestream)",
-        "Sportdigital+",
-        "Sportdigital Fussball (MagentaSport)",
-        "Sportdigital Fussball (MagentaTV)",
-        "Sportdigital Fussball (via DAZN)",
-        "Sportdigital Fussball HD (Sky)"
-      ],
-      "groups": [
-        "other",
-        "dazn",
-        "sky"
-      ],
-      "sources": [
-        {
-          "url": "https://fussballgucken.info/fussball-heute?date=2026-12-23",
-          "name": "fußballgucken.info – Tagesplan 2026-12-23"
-        },
-        {
-          "url": "https://fussballgucken.info/match/200364/saudi-super-cup/al-ahli-sfc-al-nassr-fc",
-          "name": "Übertragungsdetails"
-        },
-        {
-          "url": "https://webook.com/en/page/saudi-super-cup-2026",
-          "name": "Offizielle Anstoßzeit (Europe/Berlin)"
-        }
-      ],
-      "verifiedAt": "2026-12-23T18:58:00.828981+00:00"
-    },
-    "dataUpdated": "2026-12-23"
-  },
-  "2026-12-23|Alanyaspor|1461 Trabzon": {
-    "path": "spiel/alanyaspor-1461-trabzon-2026-12-23",
-    "game": {
-      "date": "2026-12-23",
-      "time": "17:00",
-      "competition": "Türkischer Pokal",
-      "country": "Türkei",
-      "home": "Alanyaspor",
-      "away": "1461 Trabzon",
-      "channels": [
-        "Sportdigital.de (Livestream)",
-        "Sportdigital+"
-      ],
-      "groups": [
-        "other"
-      ],
-      "sources": [
-        {
-          "url": "https://fussballgucken.info/fussball-heute?date=2026-12-23",
-          "name": "fußballgucken.info – Tagesplan 2026-12-23"
-        },
-        {
-          "url": "https://fussballgucken.info/match/200772/tuerkischer-pokal/alanyaspor-1461-trabzon",
-          "name": "Übertragungsdetails"
-        },
-        {
-          "url": "https://start.sportdigital.de/mediathek/37232/Alanyaspor+-+1461+Trabzon+FK",
-          "name": "Sportdigital+: bestätigter kostenpflichtiger Einzelstream mit Datum und Anstoßzeit"
-        }
-      ],
-      "verifiedAt": "2026-12-23T18:58:00.744591+00:00",
-      "channelLinks": {
-        "Sportdigital.de (Livestream)": "https://start.sportdigital.de/mediathek/37232/Alanyaspor+-+1461+Trabzon+FK",
-        "Sportdigital+": "https://start.sportdigital.de/mediathek/37232/Alanyaspor+-+1461+Trabzon+FK"
-      }
-    },
-    "dataUpdated": "2026-12-23"
-  },
   "2026-12-24|Gaziantep FK|Balikesirspor": {
     "path": "spiel/gaziantep-fk-balikesirspor-2026-12-24",
     "game": {
@@ -1733,7 +1561,7 @@
           "name": "Sportdigital: bestätigte Liveübertragung am 30. Dezember ab 09:35 Uhr"
         }
       ],
-      "verifiedAt": "2026-12-30T16:01:53.339762+00:00"
+      "verifiedAt": "2026-12-30T22:02:49.827858+00:00"
     },
     "dataUpdated": "2026-12-30"
   },
@@ -1773,7 +1601,7 @@
           "name": "Sky Sport: alle sieben Spiele am 30. Dezember einzeln und in Konferenz live"
         }
       ],
-      "verifiedAt": "2026-12-30T16:01:53.342012+00:00"
+      "verifiedAt": "2026-12-30T22:02:49.988657+00:00"
     },
     "dataUpdated": "2026-12-30"
   },
@@ -1813,7 +1641,7 @@
           "name": "Sky Sport: alle sieben Spiele am 30. Dezember einzeln und in Konferenz live"
         }
       ],
-      "verifiedAt": "2026-12-30T16:01:53.257719+00:00"
+      "verifiedAt": "2026-12-30T22:02:49.948392+00:00"
     },
     "dataUpdated": "2026-12-30"
   },
@@ -1853,7 +1681,7 @@
           "name": "Sky Sport: alle sieben Spiele am 30. Dezember einzeln und in Konferenz live"
         }
       ],
-      "verifiedAt": "2026-12-30T16:01:53.378377+00:00"
+      "verifiedAt": "2026-12-30T22:02:49.918778+00:00"
     },
     "dataUpdated": "2026-12-30"
   },
@@ -1893,7 +1721,7 @@
           "name": "Sky Sport: alle sieben Spiele am 30. Dezember einzeln und in Konferenz live"
         }
       ],
-      "verifiedAt": "2026-12-30T16:01:53.356295+00:00"
+      "verifiedAt": "2026-12-30T22:02:49.976047+00:00"
     },
     "dataUpdated": "2026-12-30"
   },
@@ -1934,7 +1762,7 @@
           "name": "Sky Sport: alle sieben Spiele am 30. Dezember einzeln und in Konferenz live"
         }
       ],
-      "verifiedAt": "2026-12-30T16:01:53.337169+00:00"
+      "verifiedAt": "2026-12-30T22:02:49.962727+00:00"
     },
     "dataUpdated": "2026-12-30"
   },
@@ -1977,7 +1805,7 @@
           "name": "Dundee United: Gegner Celtic und Anstoß am 30. Dezember, 19:45 Uhr GMT bestätigt"
         }
       ],
-      "verifiedAt": "2026-12-30T16:01:53.931933+00:00"
+      "verifiedAt": "2026-12-30T22:02:50.426751+00:00"
     },
     "dataUpdated": "2026-12-30"
   },
@@ -2016,7 +1844,7 @@
           "name": "Sky Sport: alle sieben Spiele am 30. Dezember einzeln und in Konferenz live"
         }
       ],
-      "verifiedAt": "2026-12-30T16:01:54.064782+00:00"
+      "verifiedAt": "2026-12-30T22:02:50.528328+00:00"
     },
     "dataUpdated": "2026-12-30"
   },
@@ -2052,7 +1880,7 @@
           "name": "Sky Sport: alle sieben Spiele am 30. Dezember einzeln und in Konferenz live"
         }
       ],
-      "verifiedAt": "2026-12-30T16:01:54.036426+00:00"
+      "verifiedAt": "2026-12-30T22:02:50.564898+00:00"
     },
     "dataUpdated": "2026-12-30"
   },
@@ -2095,7 +1923,7 @@
           "name": "Sportdigital: bestätigte Liveübertragung am 31. Dezember ab 08:55 Uhr"
         }
       ],
-      "verifiedAt": "2026-12-30T16:01:53.222652+00:00"
+      "verifiedAt": "2026-12-30T22:02:50.218030+00:00"
     },
     "dataUpdated": "2026-12-30"
   },
@@ -2129,7 +1957,7 @@
           "name": "FuGu: DAZN und DAZN 1 für Al-Ittihad – Al-Taawoun am 31. Dezember bestätigt"
         }
       ],
-      "verifiedAt": "2026-12-30T16:01:53.207543+00:00"
+      "verifiedAt": "2026-12-30T22:02:50.228928+00:00"
     },
     "dataUpdated": "2026-12-30"
   },
@@ -2168,7 +1996,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-30T16:01:54.548360+00:00"
+      "verifiedAt": "2026-12-30T22:02:51.913213+00:00"
     },
     "dataUpdated": "2026-12-30"
   },
@@ -2208,7 +2036,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-30T16:01:54.576034+00:00"
+      "verifiedAt": "2026-12-30T22:02:51.939152+00:00"
     },
     "dataUpdated": "2026-12-30"
   },
@@ -2244,7 +2072,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-30T16:01:54.663408+00:00"
+      "verifiedAt": "2026-12-30T22:02:51.925971+00:00"
     },
     "dataUpdated": "2026-12-30"
   },
@@ -2283,7 +2111,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-30T16:01:55.416137+00:00"
+      "verifiedAt": "2026-12-30T22:02:52.228160+00:00"
     },
     "dataUpdated": "2026-12-30"
   },
@@ -2312,7 +2140,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-30T16:01:55.254746+00:00"
+      "verifiedAt": "2026-12-30T22:02:52.125765+00:00"
     },
     "dataUpdated": "2026-12-30"
   },
@@ -2357,7 +2185,7 @@
           "name": "Sky: alle sieben Partien am 2. Januar live, drei davon UHD"
         }
       ],
-      "verifiedAt": "2026-12-30T16:01:55.480393+00:00"
+      "verifiedAt": "2026-12-30T22:02:52.259161+00:00"
     },
     "dataUpdated": "2026-12-30"
   },
@@ -2397,7 +2225,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-30T16:01:55.499229+00:00"
+      "verifiedAt": "2026-12-30T22:02:52.255022+00:00"
     },
     "dataUpdated": "2026-12-30"
   },
@@ -2426,7 +2254,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-30T16:01:55.780746+00:00"
+      "verifiedAt": "2026-12-30T22:02:52.683887+00:00"
     },
     "dataUpdated": "2026-12-30"
   },
@@ -2455,7 +2283,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-30T16:01:55.337041+00:00"
+      "verifiedAt": "2026-12-30T22:02:52.137539+00:00"
     },
     "dataUpdated": "2026-12-30"
   },
@@ -2500,7 +2328,7 @@
           "name": "Sky: alle sieben Partien am 2. Januar live, drei davon UHD"
         }
       ],
-      "verifiedAt": "2026-12-30T16:01:55.952135+00:00"
+      "verifiedAt": "2026-12-30T22:02:52.785138+00:00"
     },
     "dataUpdated": "2026-12-30"
   },
@@ -2545,7 +2373,7 @@
           "name": "Sky: alle sieben Partien am 2. Januar live, drei davon UHD"
         }
       ],
-      "verifiedAt": "2026-12-30T16:01:56.186153+00:00"
+      "verifiedAt": "2026-12-30T22:02:52.869561+00:00"
     },
     "dataUpdated": "2026-12-30"
   },
@@ -2590,7 +2418,7 @@
           "name": "Sky: alle sieben Partien am 2. Januar live, drei davon UHD"
         }
       ],
-      "verifiedAt": "2026-12-30T16:01:56.237243+00:00"
+      "verifiedAt": "2026-12-30T22:02:52.900644+00:00"
     },
     "dataUpdated": "2026-12-30"
   },
@@ -2642,7 +2470,7 @@
           "name": "Sky: alle sieben Partien am 2. Januar live, drei davon UHD"
         }
       ],
-      "verifiedAt": "2026-12-30T16:01:56.188880+00:00"
+      "verifiedAt": "2026-12-30T22:02:52.856929+00:00"
     },
     "dataUpdated": "2026-12-30"
   },
@@ -2687,7 +2515,7 @@
           "name": "Sky: alle sieben Partien am 2. Januar live, drei davon UHD"
         }
       ],
-      "verifiedAt": "2026-12-30T16:01:56.138480+00:00"
+      "verifiedAt": "2026-12-30T22:02:52.882467+00:00"
     },
     "dataUpdated": "2026-12-30"
   },
@@ -2716,7 +2544,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-30T16:01:56.436874+00:00"
+      "verifiedAt": "2026-12-30T22:02:53.313552+00:00"
     },
     "dataUpdated": "2026-12-30"
   },
@@ -2756,7 +2584,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-30T16:01:56.819267+00:00"
+      "verifiedAt": "2026-12-30T22:02:53.482384+00:00"
     },
     "dataUpdated": "2026-12-30"
   },
@@ -2786,7 +2614,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-30T16:01:56.746722+00:00"
+      "verifiedAt": "2026-12-30T22:02:53.342548+00:00"
     },
     "dataUpdated": "2026-12-30"
   },
@@ -2815,7 +2643,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-30T16:01:56.790589+00:00"
+      "verifiedAt": "2026-12-30T22:02:53.330567+00:00"
     },
     "dataUpdated": "2026-12-30"
   },
@@ -2861,7 +2689,7 @@
           "name": "Sky: alle sieben Partien am 2. Januar live, drei davon UHD"
         }
       ],
-      "verifiedAt": "2026-12-30T16:01:56.867871+00:00"
+      "verifiedAt": "2026-12-30T22:02:53.469099+00:00"
     },
     "dataUpdated": "2026-12-30"
   },
@@ -2890,7 +2718,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-30T16:01:57.001540+00:00"
+      "verifiedAt": "2026-12-30T22:02:53.766819+00:00"
     },
     "dataUpdated": "2026-12-30"
   },
@@ -2923,7 +2751,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-30T16:01:57.381602+00:00"
+      "verifiedAt": "2026-12-30T22:02:54.159980+00:00"
     },
     "dataUpdated": "2026-12-30"
   },
@@ -2952,7 +2780,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-30T16:01:57.283516+00:00"
+      "verifiedAt": "2026-12-30T22:02:53.889337+00:00"
     },
     "dataUpdated": "2026-12-30"
   },
@@ -2981,7 +2809,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-30T16:01:57.357818+00:00"
+      "verifiedAt": "2026-12-30T22:02:54.031216+00:00"
     },
     "dataUpdated": "2026-12-30"
   },
@@ -3010,7 +2838,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-30T16:01:57.302474+00:00"
+      "verifiedAt": "2026-12-30T22:02:53.901399+00:00"
     },
     "dataUpdated": "2026-12-30"
   },
@@ -3049,7 +2877,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-30T16:01:57.565366+00:00"
+      "verifiedAt": "2026-12-30T22:02:54.435621+00:00"
     },
     "dataUpdated": "2026-12-30"
   },
@@ -3098,7 +2926,7 @@
           "name": "Sky: 1. Januar 2027, 13:30 Uhr; kostenlos auf YouTube, skysport.de und Sky Sport App"
         }
       ],
-      "verifiedAt": "2026-12-30T16:01:54.628096+00:00",
+      "verifiedAt": "2026-12-30T22:02:51.910531+00:00",
       "channelLinks": {
         "skysport.de": "https://sport.sky.de/fussball/artikel/efl-live-auf-sky-sport-championship-league-one-league-two-kostenlos-im-stream/13569953/34174",
         "Sky Sport (YouTube)": "https://www.youtube.com/@skysportde/streams"
@@ -3143,7 +2971,7 @@
           "name": "Sky: Anstoßzeit und Partie bestätigt"
         }
       ],
-      "verifiedAt": "2026-12-30T16:01:54.662115+00:00"
+      "verifiedAt": "2026-12-30T22:02:51.883769+00:00"
     },
     "dataUpdated": "2026-12-30"
   },
@@ -3184,7 +3012,7 @@
           "name": "Sky: Anstoßzeit und Partie bestätigt"
         }
       ],
-      "verifiedAt": "2026-12-30T16:01:54.662626+00:00"
+      "verifiedAt": "2026-12-30T22:02:51.904138+00:00"
     },
     "dataUpdated": "2026-12-30"
   },
@@ -3213,7 +3041,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-30T16:01:55.994894+00:00"
+      "verifiedAt": "2026-12-30T22:02:53.623641+00:00"
     },
     "dataUpdated": "2026-12-30"
   },
@@ -3253,7 +3081,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-30T16:01:56.245593+00:00"
+      "verifiedAt": "2026-12-30T22:02:53.830996+00:00"
     },
     "dataUpdated": "2026-12-30"
   },
@@ -3282,7 +3110,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-30T16:01:56.497821+00:00"
+      "verifiedAt": "2026-12-30T22:02:54.193603+00:00"
     },
     "dataUpdated": "2026-12-30"
   },
@@ -3324,7 +3152,7 @@
           "name": "Sky: bestätigte Liveübertragung in UHD am 3. Januar"
         }
       ],
-      "verifiedAt": "2026-12-30T16:01:56.114361+00:00"
+      "verifiedAt": "2026-12-30T22:02:53.851423+00:00"
     },
     "dataUpdated": "2026-12-30"
   },
@@ -3353,7 +3181,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-30T16:01:56.062194+00:00"
+      "verifiedAt": "2026-12-30T22:02:53.675665+00:00"
     },
     "dataUpdated": "2026-12-30"
   },
@@ -3382,7 +3210,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-30T16:01:56.035113+00:00"
+      "verifiedAt": "2026-12-30T22:02:53.687298+00:00"
     },
     "dataUpdated": "2026-12-30"
   },
@@ -3421,7 +3249,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-30T16:01:56.718550+00:00"
+      "verifiedAt": "2026-12-30T22:02:54.230310+00:00"
     },
     "dataUpdated": "2026-12-30"
   },
@@ -3450,7 +3278,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-30T16:01:56.612496+00:00"
+      "verifiedAt": "2026-12-30T22:02:54.309769+00:00"
     },
     "dataUpdated": "2026-12-30"
   },
@@ -3479,7 +3307,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-30T16:01:56.633492+00:00"
+      "verifiedAt": "2026-12-30T22:02:54.269139+00:00"
     },
     "dataUpdated": "2026-12-30"
   },
@@ -3521,7 +3349,7 @@
           "name": "Sky: bestätigte Liveübertragung in UHD am 3. Januar"
         }
       ],
-      "verifiedAt": "2026-12-30T16:01:56.843513+00:00"
+      "verifiedAt": "2026-12-30T22:02:54.399161+00:00"
     },
     "dataUpdated": "2026-12-30"
   },
@@ -3550,7 +3378,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-30T16:01:56.981643+00:00"
+      "verifiedAt": "2026-12-30T22:02:54.662687+00:00"
     },
     "dataUpdated": "2026-12-30"
   },
@@ -3579,7 +3407,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-30T16:01:57.241583+00:00"
+      "verifiedAt": "2026-12-30T22:02:54.763804+00:00"
     },
     "dataUpdated": "2026-12-30"
   },
@@ -3608,7 +3436,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-30T16:01:57.173731+00:00"
+      "verifiedAt": "2026-12-30T22:02:54.713934+00:00"
     },
     "dataUpdated": "2026-12-30"
   },
@@ -3652,7 +3480,7 @@
           "name": "Sportdigital: Halbfinale Galatasaray – Konyaspor am 4. Januar um 18:30 Uhr"
         }
       ],
-      "verifiedAt": "2026-12-30T16:01:58.819834+00:00"
+      "verifiedAt": "2026-12-30T22:02:55.975782+00:00"
     },
     "dataUpdated": "2026-12-30"
   },
@@ -3685,7 +3513,7 @@
           "name": "DAZN: alle LaLiga-Spiele 2026–2031 im DACH-Raum live"
         }
       ],
-      "verifiedAt": "2026-12-30T16:01:55.433598+00:00"
+      "verifiedAt": "2026-12-30T22:02:52.321879+00:00"
     },
     "dataUpdated": "2026-12-30"
   },
@@ -3718,7 +3546,7 @@
           "name": "DAZN: alle LaLiga-Spiele 2026–2031 im DACH-Raum live"
         }
       ],
-      "verifiedAt": "2026-12-30T16:01:56.267833+00:00"
+      "verifiedAt": "2026-12-30T22:02:53.215019+00:00"
     },
     "dataUpdated": "2026-12-30"
   },
@@ -3751,7 +3579,7 @@
           "name": "DAZN: alle LaLiga-Spiele 2026–2031 im DACH-Raum live"
         }
       ],
-      "verifiedAt": "2026-12-30T16:01:56.774668+00:00"
+      "verifiedAt": "2026-12-30T22:02:53.754914+00:00"
     },
     "dataUpdated": "2026-12-30"
   },
@@ -3784,7 +3612,7 @@
           "name": "DAZN: alle LaLiga-Spiele 2026–2031 im DACH-Raum live"
         }
       ],
-      "verifiedAt": "2026-12-30T16:01:57.530259+00:00"
+      "verifiedAt": "2026-12-30T22:02:54.329005+00:00"
     },
     "dataUpdated": "2026-12-30"
   },
@@ -3817,7 +3645,7 @@
           "name": "DAZN: alle LaLiga-Spiele 2026–2031 im DACH-Raum live"
         }
       ],
-      "verifiedAt": "2026-12-30T16:01:56.040033+00:00"
+      "verifiedAt": "2026-12-30T22:02:53.664297+00:00"
     },
     "dataUpdated": "2026-12-30"
   },
@@ -3850,7 +3678,7 @@
           "name": "DAZN: alle LaLiga-Spiele 2026–2031 im DACH-Raum live"
         }
       ],
-      "verifiedAt": "2026-12-30T16:01:56.586869+00:00"
+      "verifiedAt": "2026-12-30T22:02:54.128198+00:00"
     },
     "dataUpdated": "2026-12-30"
   },
@@ -3883,7 +3711,7 @@
           "name": "DAZN: alle LaLiga-Spiele 2026–2031 im DACH-Raum live"
         }
       ],
-      "verifiedAt": "2026-12-30T16:01:57.262677+00:00"
+      "verifiedAt": "2026-12-30T22:02:54.691656+00:00"
     },
     "dataUpdated": "2026-12-30"
   },
@@ -3916,7 +3744,7 @@
           "name": "DAZN: alle LaLiga-Spiele 2026–2031 im DACH-Raum live"
         }
       ],
-      "verifiedAt": "2026-12-30T16:01:57.207189+00:00"
+      "verifiedAt": "2026-12-30T22:02:54.752888+00:00"
     },
     "dataUpdated": "2026-12-30"
   },
@@ -3949,7 +3777,7 @@
           "name": "DAZN: alle LaLiga-Spiele 2026–2031 im DACH-Raum live"
         }
       ],
-      "verifiedAt": "2026-12-30T16:01:57.461291+00:00"
+      "verifiedAt": "2026-12-30T22:02:55.028747+00:00"
     },
     "dataUpdated": "2026-12-30"
   },
@@ -3989,7 +3817,7 @@
           "name": "Austria Lustenau: 4. Januar, 14 Uhr, live bei Sky Sport"
         }
       ],
-      "verifiedAt": "2026-12-30T16:01:58.756368+00:00"
+      "verifiedAt": "2026-12-30T22:02:56.025134+00:00"
     },
     "dataUpdated": "2026-12-30"
   },
@@ -4018,7 +3846,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-30T16:01:58.672310+00:00"
+      "verifiedAt": "2026-12-30T22:02:55.878003+00:00"
     },
     "dataUpdated": "2026-12-30"
   },
@@ -4051,7 +3879,7 @@
           "name": "DAZN: alle LaLiga-Spiele 2026–2031 im DACH-Raum live"
         }
       ],
-      "verifiedAt": "2026-12-30T16:01:58.818811+00:00"
+      "verifiedAt": "2026-12-30T22:02:56.035617+00:00"
     },
     "dataUpdated": "2026-12-30"
   },
@@ -4090,7 +3918,7 @@
           "name": "ran/Joyn: 5. Januar, Anstoß 18:15 Uhr, ProSieben und Joyn kostenlos"
         }
       ],
-      "verifiedAt": "2026-12-30T16:01:58.811417+00:00"
+      "verifiedAt": "2026-12-30T22:02:56.437915+00:00"
     },
     "dataUpdated": "2026-12-30"
   },
@@ -4119,7 +3947,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-30T16:01:58.692668+00:00"
+      "verifiedAt": "2026-12-30T22:02:56.450275+00:00"
     },
     "dataUpdated": "2026-12-30"
   },
@@ -4159,7 +3987,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-30T16:01:58.868390+00:00"
+      "verifiedAt": "2026-12-30T22:02:56.563401+00:00"
     },
     "dataUpdated": "2026-12-30"
   },
@@ -4188,7 +4016,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-30T16:01:58.757286+00:00"
+      "verifiedAt": "2026-12-30T22:02:56.480256+00:00"
     },
     "dataUpdated": "2026-12-30"
   },
@@ -4227,7 +4055,7 @@
           "name": "Sky: alle Spiele am 5. Januar live; Arsenal–Brentford zusätzlich in UHD"
         }
       ],
-      "verifiedAt": "2026-12-30T16:01:59.352893+00:00"
+      "verifiedAt": "2026-12-30T22:02:57.066643+00:00"
     },
     "dataUpdated": "2026-12-30"
   },
@@ -4269,7 +4097,7 @@
           "name": "Sky: alle Spiele am 5. Januar live; Arsenal–Brentford zusätzlich in UHD"
         }
       ],
-      "verifiedAt": "2026-12-30T16:01:59.461005+00:00"
+      "verifiedAt": "2026-12-30T22:02:57.123781+00:00"
     },
     "dataUpdated": "2026-12-30"
   },
@@ -4308,7 +4136,7 @@
           "name": "Sky: alle Spiele am 5. Januar live; Arsenal–Brentford zusätzlich in UHD"
         }
       ],
-      "verifiedAt": "2026-12-30T16:01:58.894087+00:00"
+      "verifiedAt": "2026-12-30T22:02:56.576380+00:00"
     },
     "dataUpdated": "2026-12-30"
   },
@@ -4347,7 +4175,7 @@
           "name": "Sky: alle Spiele am 5. Januar live; Arsenal–Brentford zusätzlich in UHD"
         }
       ],
-      "verifiedAt": "2026-12-30T16:01:58.859178+00:00"
+      "verifiedAt": "2026-12-30T22:02:56.589344+00:00"
     },
     "dataUpdated": "2026-12-30"
   },
@@ -4376,7 +4204,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-30T16:01:59.304042+00:00"
+      "verifiedAt": "2026-12-30T22:02:57.063509+00:00"
     },
     "dataUpdated": "2026-12-30"
   },
@@ -4418,7 +4246,7 @@
           "name": "Sky: alle Spiele am 5. Januar live; Arsenal–Brentford zusätzlich in UHD"
         }
       ],
-      "verifiedAt": "2026-12-30T16:01:59.439407+00:00"
+      "verifiedAt": "2026-12-30T22:02:57.185487+00:00"
     },
     "dataUpdated": "2026-12-30"
   },
@@ -4458,7 +4286,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-30T16:01:59.536604+00:00"
+      "verifiedAt": "2026-12-30T22:02:57.163710+00:00"
     },
     "dataUpdated": "2026-12-30"
   },
@@ -4491,7 +4319,7 @@
           "name": "AS Saint-Étienne: 4. Januar 2027, 20:45 Uhr, Ligue 2"
         }
       ],
-      "verifiedAt": "2026-12-30T16:01:58.617057+00:00"
+      "verifiedAt": "2026-12-30T22:02:55.903475+00:00"
     },
     "dataUpdated": "2026-12-30"
   },
@@ -4528,7 +4356,7 @@
           "name": "DAZN: exklusive Copa-del-Rey-Rechte in Deutschland, Österreich und der Schweiz bis 2028/29"
         }
       ],
-      "verifiedAt": "2026-12-30T16:01:59.332344+00:00"
+      "verifiedAt": "2026-12-30T22:02:57.008686+00:00"
     },
     "dataUpdated": "2026-12-30"
   },
@@ -4557,7 +4385,7 @@
           "name": "Übertragungsdetails"
         }
       ],
-      "verifiedAt": "2026-12-30T16:01:58.637723+00:00"
+      "verifiedAt": "2026-12-30T22:02:55.914664+00:00"
     },
     "dataUpdated": "2026-12-30"
   },
@@ -4590,7 +4418,7 @@
           "name": "DAZN: alle Spiele der Serie A in DACH"
         }
       ],
-      "verifiedAt": "2026-12-30T16:02:00.072686+00:00"
+      "verifiedAt": "2026-12-30T22:02:57.477711+00:00"
     },
     "dataUpdated": "2026-12-30"
   },
@@ -4623,7 +4451,7 @@
           "name": "DAZN: alle Spiele der Serie A in DACH"
         }
       ],
-      "verifiedAt": "2026-12-30T16:02:00.035099+00:00"
+      "verifiedAt": "2026-12-30T22:02:57.552495+00:00"
     },
     "dataUpdated": "2026-12-30"
   },
@@ -4656,7 +4484,7 @@
           "name": "DAZN: alle Spiele der Serie A in DACH"
         }
       ],
-      "verifiedAt": "2026-12-30T16:01:59.997072+00:00"
+      "verifiedAt": "2026-12-30T22:02:57.528880+00:00"
     },
     "dataUpdated": "2026-12-30"
   },
@@ -4689,7 +4517,7 @@
           "name": "DAZN: exklusive Copa-del-Rey-Rechte in DACH bis 2028/29"
         }
       ],
-      "verifiedAt": "2026-12-30T16:02:00.039554+00:00"
+      "verifiedAt": "2026-12-30T22:02:57.511773+00:00"
     },
     "dataUpdated": "2026-12-30"
   },
@@ -4722,7 +4550,7 @@
           "name": "DAZN: alle Spiele der Serie A in DACH"
         }
       ],
-      "verifiedAt": "2026-12-30T16:02:00.083737+00:00"
+      "verifiedAt": "2026-12-30T22:02:57.541382+00:00"
     },
     "dataUpdated": "2026-12-30"
   },
@@ -4755,7 +4583,7 @@
           "name": "DAZN: exklusive Copa-del-Rey-Rechte in DACH bis 2028/29"
         }
       ],
-      "verifiedAt": "2026-12-30T16:01:59.964444+00:00"
+      "verifiedAt": "2026-12-30T22:02:57.646913+00:00"
     },
     "dataUpdated": "2026-12-30"
   },
@@ -4794,7 +4622,7 @@
           "name": "Sky: alle Spiele am 6. Januar live; Leeds–Manchester City auch UHD"
         }
       ],
-      "verifiedAt": "2026-12-30T16:02:00.676468+00:00"
+      "verifiedAt": "2026-12-30T22:02:58.115145+00:00"
     },
     "dataUpdated": "2026-12-30"
   },
@@ -4833,7 +4661,7 @@
           "name": "Sky: alle Spiele am 6. Januar live; Leeds–Manchester City auch UHD"
         }
       ],
-      "verifiedAt": "2026-12-30T16:02:00.638419+00:00"
+      "verifiedAt": "2026-12-30T22:02:58.050388+00:00"
     },
     "dataUpdated": "2026-12-30"
   },
@@ -4872,7 +4700,7 @@
           "name": "Sky: alle Spiele am 6. Januar live; Leeds–Manchester City auch UHD"
         }
       ],
-      "verifiedAt": "2026-12-30T16:02:00.560492+00:00"
+      "verifiedAt": "2026-12-30T22:02:58.062081+00:00"
     },
     "dataUpdated": "2026-12-30"
   },
@@ -4905,7 +4733,7 @@
           "name": "DAZN: alle Spiele der Serie A in DACH"
         }
       ],
-      "verifiedAt": "2026-12-30T16:02:00.601636+00:00"
+      "verifiedAt": "2026-12-30T22:02:57.991990+00:00"
     },
     "dataUpdated": "2026-12-30"
   },
@@ -4938,7 +4766,7 @@
           "name": "DAZN: exklusive Copa-del-Rey-Rechte in DACH bis 2028/29"
         }
       ],
-      "verifiedAt": "2026-12-30T16:02:00.582197+00:00"
+      "verifiedAt": "2026-12-30T22:02:57.978958+00:00"
     },
     "dataUpdated": "2026-12-30"
   },
@@ -4978,7 +4806,7 @@
           "name": "Sky: alle Spiele am 6. Januar live; Leeds–Manchester City auch UHD"
         }
       ],
-      "verifiedAt": "2026-12-30T16:02:00.728767+00:00"
+      "verifiedAt": "2026-12-30T22:02:58.200117+00:00"
     },
     "dataUpdated": "2026-12-30"
   },
@@ -5022,7 +4850,7 @@
           "name": "Sportdigital: Sporting–Famalicao am 6. Januar, 21:15 Uhr live"
         }
       ],
-      "verifiedAt": "2026-12-30T16:02:01.198503+00:00"
+      "verifiedAt": "2026-12-30T22:02:58.531636+00:00"
     },
     "dataUpdated": "2026-12-30"
   }
