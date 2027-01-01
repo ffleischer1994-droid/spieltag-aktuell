@@ -8,6 +8,7 @@ E=lambda x:html.escape(str(x),quote=True)
 def slug(x):
  x=x.replace('♀','frauen').replace('ß','ss').replace('ä','ae').replace('ö','oe').replace('ü','ue')
  return re.sub(r'[^a-z0-9]+','-',unicodedata.normalize('NFKD',x.lower()).encode('ascii','ignore').decode()).strip('-')
+def kickoff_label(g):return 'Anstoßzeit noch offen' if g.get('timeUnconfirmed') else g['time']+' Uhr'
 def pretty(x):return dt.date.fromisoformat(x).strftime('%d.%m.%Y')
 def url(p):return BASE+'/'+p.strip('/')+'/' if p else BASE+'/'
 def key(g):return '|'.join([g['date'],g['home'],g['away']])
@@ -94,7 +95,7 @@ def main():
    ts=[(team_links[t],t.replace(' ♀',' Frauen')) for t in (g['home'],g['away']) if t in team_links]
    comp=next((c for c in config if c['kind']=='competition' and re.search(c['pattern'],g['competition'],re.I)),None)
    if comp:ts.append((comp['path'],comp['title']))
-   out.append('<article class="game"><div class="when">'+pretty(g['date'])+'<br>'+E(g['time'])+' Uhr</div><div><div class="teams">'+name+'</div><div class="meta">'+E(g['competition']+' · '+g['country'])+'</div>'+badges(g)+(links(ts) if ts else '')+'</div></article>')
+   out.append('<article class="game"><div class="when">'+pretty(g['date'])+'<br>'+E(kickoff_label(g))+'</div><div><div class="teams">'+name+'</div><div class="meta">'+E(g['competition']+' · '+g['country'])+'</div>'+badges(g)+(links(ts) if ts else '')+'</div></article>')
   return ''.join(out)
  def status():return '<p class="status">Datenstand: <time datetime="'+E(data_date)+'">'+pretty(data_date)+'</time>. Alle Anstoßzeiten in Europe/Berlin. Erfasst: '+pretty(today.isoformat())+' bis '+pretty((today+dt.timedelta(days=6)).isoformat())+'. Übertragungen können sich kurzfristig ändern. <a href="/datenquellen/">So prüfen wir die Angaben</a>.</p>'
  monday=today-dt.timedelta(days=today.weekday());sunday=monday+dt.timedelta(days=6)
@@ -147,7 +148,7 @@ def main():
  for k,v in registry.items():
   g=v['game'];current=k in known;past=g['date']<today.isoformat();name=g['home']+' – '+g['away'];title=name+': TV, Stream & Uhrzeit'
   body=('<p class="box">Archiv: Diese Partie liegt in der Vergangenheit. Die Angaben unten beziehen sich auf den damaligen Datenstand.</p>' if past else '<p class="box">Diese Partie ist im aktuellen Datenfenster nicht bestätigt. Die gespeicherten Angaben können überholt sein.</p>' if not current else '')
-  body+='<div class="box facts">'+''.join('<div class="fact"><span class="label">'+l+'</span><strong>'+E(t)+'</strong></div>' for l,t in [('Datum',pretty(g['date'])),('Anstoß',g['time']+' Uhr (Europe/Berlin)'),('Wettbewerb',g['competition']),('Region',g['country'])])+'</div><section class="box"><h2>Wo läuft '+E(name)+'?</h2><p>'+E('Laut unserem '+('aktuellen' if current else 'gespeicherten')+' Datenstand: '+', '.join(g['channels']))+'.</p>'+badges(g)+'</section><section class="box"><h2>Ist das Spiel kostenlos in Deutschland zu sehen?</h2><p>'+('Mindestens ein kostenloses Angebot in Deutschland ist in unseren Spieldaten erfasst. Die Senderliste kann zusätzlich kostenpflichtige oder regionale Angebote enthalten.' if 'free' in g.get('groups',[]) else 'In unseren Spieldaten ist kein kostenloses Angebot für Deutschland bestätigt.')+'</p></section>'
+  body+='<div class="box facts">'+''.join('<div class="fact"><span class="label">'+l+'</span><strong>'+E(t)+'</strong></div>' for l,t in [('Datum',pretty(g['date'])),('Anstoß',kickoff_label(g)+('' if g.get('timeUnconfirmed') else ' (Europe/Berlin)')),('Wettbewerb',g['competition']),('Region',g['country'])])+'</div><section class="box"><h2>Wo läuft '+E(name)+'?</h2><p>'+E('Laut unserem '+('aktuellen' if current else 'gespeicherten')+' Datenstand: '+', '.join(g['channels']))+'.</p>'+badges(g)+'</section><section class="box"><h2>Ist das Spiel kostenlos in Deutschland zu sehen?</h2><p>'+('Mindestens ein kostenloses Angebot in Deutschland ist in unseren Spieldaten erfasst. Die Senderliste kann zusätzlich kostenpflichtige oder regionale Angebote enthalten.' if 'free' in g.get('groups',[]) else 'In unseren Spieldaten ist kein kostenloses Angebot für Deutschland bestätigt.')+'</p></section>'
   if current and g.get('pageIntro'):body+='<section class="box"><p class="intro">'+E(g['pageIntro'])+'</p></section>'
   if current:
    for sec in g.get('pageSections',[]):
@@ -165,9 +166,9 @@ def main():
   sources +=[(s['url'],s.get('name','Quelle')) for s in g.get('sources',[]) if isinstance(s,dict) and s.get('url','').startswith('https://')]
   body+='<section class="source"><h2>Quellen und Datenstand</h2><p>Die Übertragungsangaben stammen aus unserem recherchierten Spielplan. <a href="/datenquellen/">Recherche und Korrekturen</a>.</p>'+''.join('<p><a href="'+E(u)+'" rel="noopener noreferrer">'+E(t)+'</a></p>' for u,t in sources)+'</section>'+links([(team_links[t],t.replace(' ♀',' Frauen')) for t in (g['home'],g['away']) if t in team_links])
   start=dt.datetime.fromisoformat(g['date']+'T'+g['time']).replace(tzinfo=ZoneInfo('Europe/Berlin')).isoformat()
-  schema={'@context':'https://schema.org','@type':'SportsEvent','name':name,'startDate':start,'sport':'Fußball','url':url(v['path']),'homeTeam':{'@type':'SportsTeam','name':g['home']},'awayTeam':{'@type':'SportsTeam','name':g['away']}}
+  schema={'@context':'https://schema.org','@type':'SportsEvent','name':name,'startDate':g['date'] if g.get('timeUnconfirmed') else start,'sport':'Fußball','url':url(v['path']),'homeTeam':{'@type':'SportsTeam','name':g['home']},'awayTeam':{'@type':'SportsTeam','name':g['away']}}
   if g.get('venue'):schema['location']={'@type':'Place','name':g['venue'].get('name',''),'address':{'@type':'PostalAddress','addressLocality':g['venue'].get('city',''),'addressCountry':g['venue'].get('country','')}}
-  page(v['path'],title,name+' am '+pretty(g['date'])+': Anstoß '+g['time']+' Uhr, TV- und Streaminganbieter sowie Informationen zum deutschen Free-TV.',body,schema,index=True)
+  page(v['path'],title,name+' am '+pretty(g['date'])+': Anstoß '+kickoff_label(g)+', TV- und Streaminganbieter sowie Informationen zum deutschen Free-TV.',body,schema,index=True)
  (ROOT/'seo/matches.json').write_text(json.dumps(registry,ensure_ascii=False,indent=2)+'\n')
  # Add generated match links without altering the interactive application.
  p=ROOT/'index.html';text=p.read_text();text=re.sub(r'const MATCH_PAGES=\{[\s\S]*?\};','const MATCH_PAGES='+json.dumps({k:'/'+p+'/' for k,p in match_links.items()},ensure_ascii=False)+';',text)
@@ -178,7 +179,7 @@ def main():
  for g in today_games:
   name=E(g['home']+' – '+g['away']);target=match_links.get(key(g))
   if target:name='<a href="/'+target+'/">'+name+'</a>'
-  initial.append('<article class="match"><div class="time">'+E(g['time'])+'</div><div><div class="teams">'+name+'</div><div class="meta">'+E(g['competition']+' · '+g['country'])+'</div></div>'+badges(g).replace('class="providers"','class="providers"')+'</article>')
+  initial.append('<article class="match"><div class="time">'+E('offen' if g.get('timeUnconfirmed') else g['time'])+'</div><div><div class="teams">'+name+'</div><div class="meta">'+E(g['competition']+' · '+g['country'])+'</div></div>'+badges(g).replace('class="providers"','class="providers"')+'</article>')
  initial_html='<div class="time-block"><div class="matches">'+''.join(initial)+'</div></div>' if initial else '<div class="empty-state">Für heute sind im aktuellen Datenstand keine Spiele erfasst.</div>'
  text=re.sub(r'<div id="game-list">[\s\S]*?</div><section id="live-area"','<div id="game-list">'+initial_html+'</div><section id="live-area"',text,count=1)
  text=re.sub(r'<h2 id="selected-date-label">.*?</h2>','<h2 id="selected-date-label">Fußball am '+pretty(today.isoformat())+'</h2>',text,count=1)

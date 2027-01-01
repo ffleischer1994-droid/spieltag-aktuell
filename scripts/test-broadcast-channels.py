@@ -59,6 +59,16 @@ class CoverageTests(unittest.TestCase):
     self.assertEqual((game['home'], game['away']), ('Sieger Halbfinale 1', 'Sieger Halbfinale 2') if home == 'N.N.' else (home, away))
     self.assertTrue(any(source['url'] == 'https://webook.com/en/page/saudi-super-cup-2026' for source in game['sources']))
 
+ def test_unconfirmed_kickoff_preserves_broadcast_without_claiming_midnight(self):
+  path='/match/200195/freundschaftsspiel/1-fc-magdeburg-msv-duisburg'
+  for note, expected in [('Anstoß noch nicht fixiert', True), ('', False)]:
+   day=BeautifulSoup(f'<h2 id="date-20270109"></h2><div class="item game"><div class="team-home">1. FC Magdeburg</div><div class="team-guest">MSV Duisburg</div><div class="meta-competition">Freundschaftsspiel</div><div class="meta-time">00:00</div><span>{note}</span><a href="{path}">Details</a></div>', 'html.parser')
+   detail=BeautifulSoup('<h1>Freundschaftsspiel 09.01.2027</h1><ul class="list-coverage"><a href="/sender/mediengruppe-mitteldeutschland">Mediengruppe Mitteldeutschland</a></ul>', 'html.parser')
+   with patch.object(refresh,'fetch',side_effect=lambda url:detail if url.endswith(path) else day):
+    game,=refresh.read_day('2027-01-09')
+   self.assertEqual(bool(game.get('timeUnconfirmed')),expected)
+   self.assertEqual(game['channels'],['Mediengruppe Mitteldeutschland'])
+
  def test_heading_classifies_whole_radio_section(self):
   soup=BeautifulSoup('''<div class="box"><h3><i class="fg-icon-radio"></i>(Web-)Radio</h3><div class="coverage"><ul class="list-coverage"><li><a href="/sender/new">New club livestream</a></li></ul></div></div><div class="box"><h3>Internet (Livestream)</h3><ul class="list-coverage"><li><a href="/sender/leagues">Leagues</a></li></ul></div>''',"html.parser")
   channels=[c for section in soup.select('.list-coverage') for c in refresh.channels_from(section)]

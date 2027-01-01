@@ -1263,6 +1263,7 @@ def read_day(date):
                                  + ([{'url':researched['url'], 'name':researched['name']}]
                                     + researched.get('additionalSources', []) if researched else []),
                          verifiedAt=dt.datetime.now(dt.timezone.utc).isoformat(),
+                         **({'timeUnconfirmed': True} if not kickoff and re.search(r'Anstoß.*(?:nicht fixiert|offen|unbekannt)', item.get_text(' ', strip=True), re.I) else {}),
                          **({'channelLinks': channel_links} if channel_links else {}))
     with ThreadPoolExecutor(max_workers=6) as pool:
         rows = [g for g in pool.map(parse_item, soup.select('.item.game')) if g]
