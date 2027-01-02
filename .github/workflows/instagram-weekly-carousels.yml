@@ -106,6 +106,7 @@ jobs:
           RECEIPT="social/published/$FORMAT-$DATE.json"
           if [ "$MANUAL_REPOST" = "true" ]; then RECEIPT="social/published/$FORMAT-$DATE-corrected.json"; fi
           if [ "$MANUAL_FINAL" = "true" ]; then RECEIPT="social/published/$FORMAT-$DATE-full-week.json"; fi
+          echo "WEEKLY_RECEIPT_PATH=$RECEIPT" >> "$GITHUB_ENV"
           if [ "$MANUAL_DRY_RUN" != "true" ] && [ -f "$RECEIPT" ] && grep -q '"id"' "$RECEIPT"; then echo "::notice::Already published $FORMAT for $DATE; duplicate post blocked"; echo "SKIP_WEEKLY=1" >> "$GITHUB_ENV"; fi
           if [ "$FORMAT" = "weekend" ]; then COVER="social/weekly-assets/weekend-keyvisual (1).png"; elif [ "$FORMAT" = "women" ]; then COVER="social/weekly-assets/women-keyvisual.png"; else COVER="social/weekly-assets/free-tv-keyvisual.png"; fi
           if [ ! -f "$COVER" ]; then
@@ -153,6 +154,10 @@ jobs:
             git -c rebase.autoStash=true pull --rebase origin main
             git push origin HEAD:main
           fi
+      - name: Verify Instagram publication receipt
+        if: success() && env.SKIP_WEEKLY != '1' && env.WEEKLY_DRY_RUN != '1'
+        run: |
+          node -e 'const fs=require("node:fs"); const path=process.env.WEEKLY_RECEIPT_PATH; if(!path || !fs.existsSync(path)) throw Error("Missing Instagram publication receipt: "+path); const receipt=JSON.parse(fs.readFileSync(path,"utf8")); if(typeof receipt.id!=="string" || !/^\d+$/.test(receipt.id)) throw Error("Missing valid Instagram media ID: "+path); console.log("Verified saved Instagram media ID: "+receipt.id);'
       - name: Upload preview
         if: always() && env.SKIP_WEEKLY != '1'
         uses: actions/upload-artifact@v4
