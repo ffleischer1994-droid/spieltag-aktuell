@@ -72,6 +72,17 @@ const score=g=>{
  else if(/^(3\. Liga|Frauen-Bundesliga|DFB-Pokal)$/.test(competition))s+=105;
  else if(/Champions League|Europa League|Conference League|Nations League|WM-Qualifikation/i.test(competition))s+=105;
  else if(/Premier League|Serie A|La Liga/i.test(competition))s+=45;
+ // In German winter breaks, verified international highlights must still qualify.
+ // Preserve the existing German and Bayern priorities and the Saudi penalty.
+ if(/Premier League|Serie A|La Liga|Ligue 1|Scottish Premiership|Liga Portugal/i.test(competition)){
+  const international=/^(?:FC Arsenal|FC Liverpool|Manchester United|Manchester City|FC Chelsea|Tottenham Hotspur|Newcastle United|FC Everton|Leeds United|FC Barcelona|Real Madrid|Atl[eé]tico Madrid|AC Mailand|Inter Mailand|Juventus(?: Turin)?|SSC Neapel|AS Rom|Paris Saint-Germain|Olympique Marseille|Olympique Lyon|Glasgow Rangers|Celtic Glasgow|Sporting Lissabon|Benfica Lissabon|FC Porto)$/i;
+  if(/Ligue 1|Scottish Premiership|Liga Portugal/i.test(competition))s+=35;
+  if(international.test(g.home.trim())||international.test(g.away.trim()))s+=60;
+  if(international.test(g.home.trim())&&international.test(g.away.trim()))s+=35;
+ }
+ // Recognisable city derbies remain highlights even outside the German season.
+ if((/^(?:Glasgow Rangers|Celtic Glasgow)$/i.test(g.home.trim())&&/^(?:Glasgow Rangers|Celtic Glasgow)$/i.test(g.away.trim()))||
+    (/^(?:Espanyol Barcelona|FC Barcelona)$/i.test(g.home.trim())&&/^(?:Espanyol Barcelona|FC Barcelona)$/i.test(g.away.trim())))s+=45;
  if(traditional.test(teams))s+=125;
  if(/Deutschland|Nationalmannschaft/i.test(teams))s+=90;
  if(/Saudi|Arabia|Al-Nassr|Al-Hilal/i.test(teams+" "+competition))s-=180;
