@@ -2912,6 +2912,34 @@
   },
   {
     "date": "2027-01-09",
+    "time": "09:30",
+    "competition": "Freundschaftsspiel",
+    "country": "International",
+    "home": "Hannover 96",
+    "away": "SV Waldhof Mannheim",
+    "channels": [
+      "96TV"
+    ],
+    "channelLinks": {
+      "96TV": "https://www.youtube.com/user/hannover96tv"
+    },
+    "sources": [
+      {
+        "url": "https://www.hannover96.de/newscenter/news/details/37867-bei-doppeltest-in-belek-hannover-96-trifft-im-trainingslager-unter-anderem-auf-oesterreichischen-champions-league-teilnehmer.html",
+        "name": "Hannover 96: Doppeltest am 9. Januar; Anstoßzeiten MEZ und geplante 96TV-Livestreams"
+      },
+      {
+        "url": "https://www.hannover96.de/96-medien/social-media-96tv",
+        "name": "Hannover 96: offizieller 96TV-Videokanal"
+      }
+    ],
+    "groups": [
+      "other"
+    ],
+    "verifiedAt": "2027-01-02T00:02:42.945667+00:00"
+  },
+  {
+    "date": "2027-01-09",
     "time": "09:40",
     "competition": "A-League (Australien)",
     "country": "Australien",
@@ -2947,6 +2975,38 @@
       }
     ],
     "verifiedAt": "2027-01-01T23:02:04.245909+00:00"
+  },
+  {
+    "date": "2027-01-09",
+    "time": "13:30",
+    "competition": "Freundschaftsspiel",
+    "country": "International",
+    "home": "Hannover 96",
+    "away": "LASK",
+    "channels": [
+      "96TV"
+    ],
+    "channelLinks": {
+      "96TV": "https://www.youtube.com/user/hannover96tv"
+    },
+    "sources": [
+      {
+        "url": "https://www.hannover96.de/newscenter/news/details/37867-bei-doppeltest-in-belek-hannover-96-trifft-im-trainingslager-unter-anderem-auf-oesterreichischen-champions-league-teilnehmer.html",
+        "name": "Hannover 96: Doppeltest am 9. Januar; Anstoßzeiten MEZ und geplante 96TV-Livestreams"
+      },
+      {
+        "url": "https://www.hannover96.de/96-medien/social-media-96tv",
+        "name": "Hannover 96: offizieller 96TV-Videokanal"
+      },
+      {
+        "url": "https://www.lask.at/de/a/matches/pros/fixtures/2026-2027",
+        "name": "LASK: offizieller Testspieltermin am 9. Januar um 13:30 Uhr"
+      }
+    ],
+    "groups": [
+      "other"
+    ],
+    "verifiedAt": "2027-01-02T00:02:42.947106+00:00"
   },
   {
     "date": "2027-01-09",
